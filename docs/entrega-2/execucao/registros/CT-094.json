@@ -1,0 +1,206 @@
+{
+ "id": "CT-094",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "financeiro: 01/01/2026 a 31/12/2026: 200"
+  },
+  {
+   "passou": false,
+   "texto": "financeiro: 01/01/2026 a 01/01/2027: 200 (esperado 400)"
+  },
+  {
+   "passou": false,
+   "texto": "financeiro: 01/01/2026 a 02/01/2027: 200 (esperado 400)"
+  },
+  {
+   "passou": true,
+   "texto": "consultas: 01/01/2026 a 31/12/2026: 200"
+  },
+  {
+   "passou": false,
+   "texto": "consultas: 01/01/2026 a 01/01/2027: 200 (esperado 400)"
+  },
+  {
+   "passou": false,
+   "texto": "consultas: 01/01/2026 a 02/01/2027: 200 (esperado 400)"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:26:25",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2026-12-31",
+   "status": 200,
+   "resposta": {
+    "periodo": {
+     "inicio": "2026-01-01",
+     "fim": "2026-12-31"
+    },
+    "receita": 40100,
+    "atendimentos": 164,
+    "ticketMedio": 244.5121951219512,
+    "porMedico": [
+     {
+      "medico": "Dra. Helena Costa",
+      "atendimentos": 86,
+      "receita": 17200
+     },
+     {
+      "medico": "Dr. Ricardo Alves",
+      "atendimentos": 34,
+      "receita": 11900
+     },
+     {
+      "medico": "Dra. Marina Duarte",
+      "atendimentos": 44,
+      "receita": 11000
+     }
+    ],
+    "porConvenio": [
+     {
+      "convenio": "Plano Saúde Vida",
+      "atendimentos": 65,
+      "receita": 15950
+     },
+     {
+      "convenio": "Particular",
+      "atendimentos": 55,
+      "receita": 13550
+     },
+     {
+      "convenio": "Bem Estar Saúde",
+      "atendimentos": 44,
+      "receita": 10600
+     }
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:25",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2027-01-01",
+   "status": 200,
+   "resposta": {
+    "periodo": {
+     "inicio": "2026-01-01",
+     "fim": "2027-01-01"
+    },
+    "receita": 40100,
+    "atendimentos": 164,
+    "ticketMedio": 244.5121951219512,
+    "porMedico": [
+     {
+      "medico": "Dra. Helena Costa",
+      "atendimentos": 86,
+      "receita": 17200
+     },
+     {
+      "medico": "Dr. Ricardo Alves",
+      "atendimentos": 34,
+      "receita": 11900
+     },
+     {
+      "medico": "Dra. Marina Duarte",
+      "atendimentos": 44,
+      "receita": 11000
+     }
+    ],
+    "porConvenio": [
+     {
+      "convenio": "Plano Saúde Vida",
+      "atendimentos": 65,
+      "receita": 15950
+     },
+     {
+      "convenio": "Particular",
+      "atendimentos": 55,
+      "receita": 13550
+     },
+     {
+      "convenio": "Bem Estar Saúde",
+      "atendimentos": 44,
+      "receita": 10600
+     }
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:25",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2027-01-02",
+   "status": 200,
+   "resposta": {
+    "periodo": {
+     "inicio": "2026-01-01",
+     "fim": "2027-01-02"
+    },
+    "receita": 40100,
+    "atendimentos": 164,
+    "ticketMedio": 244.5121951219512,
+    "porMedico": [
+     {
+      "medico": "Dra. Helena Costa",
+      "atendimentos": 86,
+      "receita": 17200
+     },
+     {
+      "medico": "Dr. Ricardo Alves",
+      "atendimentos": 34,
+      "receita": 11900
+     },
+     {
+      "medico": "Dra. Marina Duarte",
+      "atendimentos": 44,
+      "receita": 11000
+     }
+    ],
+    "porConvenio": [
+     {
+      "convenio": "Plano Saúde Vida",
+      "atendimentos": 65,
+      "receita": 15950
+     },
+     {
+      "convenio": "Particular",
+      "atendimentos": 55,
+      "receita": 13550
+     },
+     {
+      "convenio": "Bem Estar Saúde",
+      "atendimentos": 44,
+      "receita": 10600
+     }
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:25",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/consultas?inicio=2026-01-01&fim=2026-12-31",
+   "status": 200,
+   "resposta": "{\"periodo\":{\"inicio\":\"2026-01-01\",\"fim\":\"2026-12-31\"},\"total\":194,\"porStatus\":{\"AGENDADA\":7,\"CONFIRMADA\":3,\"EM_ATENDIMENTO\":0,\"REALIZADA\":128,\"CANCELADA\":26,\"FALTOU\":30},\"taxaFaltas\":0.15463917525773196,\"taxaCancelamento\":0.13402061855670103,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":101,\"realizadas\":70,\"faltas\":15},{\"medico\":\"Dra. Marina Duarte\",\"total\":52,\"realizadas\":34,\"faltas\":8},{\"medico\":\"Dr. Ricardo Alves\",\"total\":41,\"realizadas\":24,\"faltas\":7}],\"consultas\":[{\"_id\":\"6b19f1b182130f73d104fa5c\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa40\",\"nome\":\"Ana Beatriz Souza\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa36\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-12T12:30:00.000Z\",\"fim\":\"2026-10-12T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:26:25.417Z\",\"updatedAt\":\"2026-12-10T00:26:25.417Z\"},{\"_id\":\"6b19f1b182130f73d104fa5d\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa58\",\"nome\":\"Helena Vitória Ramos\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa3a\",\"nome\":\"Dra. Marina Duarte\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-12T16:40:00.000Z\",\"fim\":\"2026-10-12T17:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:26:25.417Z\",\"updatedAt\":\"2026-12-10T00:26:25.417Z\"},{\"_id\":\"6b19f1b182130f73d104fa60\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa4c\",\"nome\":\"Luíza Martins Costa\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa38\",\"nome\":\"Dr. Ricardo Alves\",\"especialidade\":\"Cardiologia\"},\"inicio\":\"2026-10-13T11:40:00.000Z\",\"fim\":\"2026-10-13T12:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":350,\"convenio\":\"Particular\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembrete…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:26:25",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/consultas?inicio=2026-01-01&fim=2027-01-01",
+   "status": 200,
+   "resposta": "{\"periodo\":{\"inicio\":\"2026-01-01\",\"fim\":\"2027-01-01\"},\"total\":194,\"porStatus\":{\"AGENDADA\":7,\"CONFIRMADA\":3,\"EM_ATENDIMENTO\":0,\"REALIZADA\":128,\"CANCELADA\":26,\"FALTOU\":30},\"taxaFaltas\":0.15463917525773196,\"taxaCancelamento\":0.13402061855670103,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":101,\"realizadas\":70,\"faltas\":15},{\"medico\":\"Dra. Marina Duarte\",\"total\":52,\"realizadas\":34,\"faltas\":8},{\"medico\":\"Dr. Ricardo Alves\",\"total\":41,\"realizadas\":24,\"faltas\":7}],\"consultas\":[{\"_id\":\"6b19f1b182130f73d104fa5c\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa40\",\"nome\":\"Ana Beatriz Souza\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa36\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-12T12:30:00.000Z\",\"fim\":\"2026-10-12T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:26:25.417Z\",\"updatedAt\":\"2026-12-10T00:26:25.417Z\"},{\"_id\":\"6b19f1b182130f73d104fa5d\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa58\",\"nome\":\"Helena Vitória Ramos\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa3a\",\"nome\":\"Dra. Marina Duarte\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-12T16:40:00.000Z\",\"fim\":\"2026-10-12T17:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:26:25.417Z\",\"updatedAt\":\"2026-12-10T00:26:25.417Z\"},{\"_id\":\"6b19f1b182130f73d104fa60\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa4c\",\"nome\":\"Luíza Martins Costa\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa38\",\"nome\":\"Dr. Ricardo Alves\",\"especialidade\":\"Cardiologia\"},\"inicio\":\"2026-10-13T11:40:00.000Z\",\"fim\":\"2026-10-13T12:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":350,\"convenio\":\"Particular\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembrete…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:26:25",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/consultas?inicio=2026-01-01&fim=2027-01-02",
+   "status": 200,
+   "resposta": "{\"periodo\":{\"inicio\":\"2026-01-01\",\"fim\":\"2027-01-02\"},\"total\":194,\"porStatus\":{\"AGENDADA\":7,\"CONFIRMADA\":3,\"EM_ATENDIMENTO\":0,\"REALIZADA\":128,\"CANCELADA\":26,\"FALTOU\":30},\"taxaFaltas\":0.15463917525773196,\"taxaCancelamento\":0.13402061855670103,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":101,\"realizadas\":70,\"faltas\":15},{\"medico\":\"Dra. Marina Duarte\",\"total\":52,\"realizadas\":34,\"faltas\":8},{\"medico\":\"Dr. Ricardo Alves\",\"total\":41,\"realizadas\":24,\"faltas\":7}],\"consultas\":[{\"_id\":\"6b19f1b182130f73d104fa5c\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa40\",\"nome\":\"Ana Beatriz Souza\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa36\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-12T12:30:00.000Z\",\"fim\":\"2026-10-12T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:26:25.417Z\",\"updatedAt\":\"2026-12-10T00:26:25.417Z\"},{\"_id\":\"6b19f1b182130f73d104fa5d\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa58\",\"nome\":\"Helena Vitória Ramos\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa3a\",\"nome\":\"Dra. Marina Duarte\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-12T16:40:00.000Z\",\"fim\":\"2026-10-12T17:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:26:25.417Z\",\"updatedAt\":\"2026-12-10T00:26:25.417Z\"},{\"_id\":\"6b19f1b182130f73d104fa60\",\"paciente\":{\"_id\":\"6b19f1b182130f73d104fa4c\",\"nome\":\"Luíza Martins Costa\"},\"medico\":{\"_id\":\"6b19f1b182130f73d104fa38\",\"nome\":\"Dr. Ricardo Alves\",\"especialidade\":\"Cardiologia\"},\"inicio\":\"2026-10-13T11:40:00.000Z\",\"fim\":\"2026-10-13T12:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":350,\"convenio\":\"Particular\",\"criadaPor\":\"6b19f1b182130f73d104fa3c\",\"motivoCancelamento\":\"\",\"lembrete…(cortado)"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "CT-077",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "admin, menu: Início, Agenda, Agendar consulta, Pacientes, Usuários, Relatórios, Assistente virtual"
+  },
+  {
+   "passou": true,
+   "texto": "admin, aba Financeiro: exibida"
+  },
+  {
+   "passou": true,
+   "texto": "secretária, menu: Início, Agenda, Agendar consulta, Pacientes, Relatórios, Assistente virtual"
+  },
+  {
+   "passou": true,
+   "texto": "secretária abrindo /usuarios: redirecionado"
+  },
+  {
+   "passou": false,
+   "texto": "secretária, aba Financeiro: exibida (esperado ausente)"
+  },
+  {
+   "passou": true,
+   "texto": "médica, menu: Início, Agenda, Pacientes, Relatórios, Assistente virtual"
+  },
+  {
+   "passou": true,
+   "texto": "médica abrindo /usuarios: redirecionado"
+  },
+  {
+   "passou": true,
+   "texto": "médica abrindo /consultas/nova: redirecionado"
+  },
+  {
+   "passou": true,
+   "texto": "médica abrindo /usuarios/novo: redirecionado"
+  },
+  {
+   "passou": false,
+   "texto": "médica, aba Financeiro: exibida (esperado ausente)"
+  },
+  {
+   "passou": true,
+   "texto": "paciente, menu: Início, Minhas consultas, Agendar consulta, Assistente virtual"
+  },
+  {
+   "passou": true,
+   "texto": "paciente abrindo /usuarios: redirecionado"
+  },
+  {
+   "passou": true,
+   "texto": "paciente abrindo /pacientes: redirecionado"
+  },
+  {
+   "passou": true,
+   "texto": "paciente abrindo /relatorios: redirecionado"
+  },
+  {
+   "passou": true,
+   "texto": "paciente abrindo /pacientes/novo: redirecionado"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

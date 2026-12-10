@@ -1,0 +1,19 @@
+{
+ "id": "CT-002",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "joana.lima@medagenda.dev: 401 “E-mail ou senha inválidos”, permanece no login, sem token"
+  },
+  {
+   "passou": true,
+   "texto": "naoexiste@medagenda.dev: 401 “E-mail ou senha inválidos”, permanece no login, sem token"
+  },
+  {
+   "passou": true,
+   "texto": "a mensagem é a mesma nos dois casos"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

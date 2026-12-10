@@ -1,0 +1,181 @@
+{
+ "id": "CT-029",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "agendamento em 10/12/2026 08:30: 201"
+  },
+  {
+   "passou": true,
+   "texto": "situação: AGENDADA"
+  },
+  {
+   "passou": true,
+   "texto": "valor: 200"
+  },
+  {
+   "passou": true,
+   "texto": "tela mostra “Agendada” e R$ 200,00"
+  },
+  {
+   "passou": true,
+   "texto": "data exibida: “Consulta de 10/12/2026, 08:30”"
+  },
+  {
+   "passou": true,
+   "texto": "08:30 saiu da lista de horários livres"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:29:21",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e44bdeeef60e6ff6e515",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e44bdeeef60e6ff6e513",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e44bdeeef60e6ff6e517",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 20:29:21",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e44bdeeef60e6ff6e51d\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1001\",\"email\":\"ana.souza@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-004512\",\"alergias\":\"Dipirona\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:15.727Z\",\"updatedAt\":\"2026-12-09T23:29:15.727Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e44bdeeef60e6ff6e521\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1002\",\"email\":\"carlos.lima@email.dev\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:15.735Z\",\"updatedAt\":\"2026-12-09T23:29:15.735Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e44bdeeef60e6ff6e525\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1003\",\"email\":\"fernanda.rocha@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-007733\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:15.743Z\",\"updatedAt\":\"2026-12-09T23:29:15.743Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e44bdeeef60e6ff6e535\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1009\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-90311\",\"alergias\":\"\",\"observacoes\":\"Responsável: Marcos Ramos (pai)\",\"createdAt\":\"2026-12-09T23:29:15.768Z\",\"updatedAt\":\"2026-12-09T23:29:15.768Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e44bdeeef60e6ff6e537\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1010\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-11002\",\"alergias\":\"Ácido acetilsalicílico\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:15.771Z\",\"updatedAt\":\"2026-12-09T23:29:15.771Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e44bdeeef60e6ff6e52…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:29:21",
+   "perfil": "sec",
+   "metodo": "GET",
+   "rota": "/medicos/6b19e44bdeeef60e6ff6e513/horarios?data=2026-12-10",
+   "status": 200,
+   "resposta": {
+    "data": "2026-12-10",
+    "duracao": 30,
+    "horarios": [
+     "2026-12-10T12:00:00.000Z",
+     "2026-12-10T12:30:00.000Z",
+     "2026-12-10T13:00:00.000Z",
+     "2026-12-10T13:30:00.000Z",
+     "2026-12-10T14:00:00.000Z",
+     "2026-12-10T14:30:00.000Z",
+     "2026-12-10T17:00:00.000Z",
+     "2026-12-10T17:30:00.000Z",
+     "2026-12-10T18:00:00.000Z",
+     "2026-12-10T18:30:00.000Z",
+     "2026-12-10T19:00:00.000Z",
+     "2026-12-10T19:30:00.000Z",
+     "2026-12-10T20:00:00.000Z",
+     "2026-12-10T20:30:00.000Z"
+    ]
+   }
+  }
+ ]
+}

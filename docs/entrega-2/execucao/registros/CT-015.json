@@ -1,0 +1,232 @@
+{
+ "id": "CT-015",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "admin desativa a própria conta: 422"
+  },
+  {
+   "passou": true,
+   "texto": "login do admin continua: 200"
+  },
+  {
+   "passou": true,
+   "texto": "desativar conta de teste: 200"
+  },
+  {
+   "passou": false,
+   "texto": "login da conta desativada: 200 (esperado 401 ou 403)"
+  },
+  {
+   "passou": true,
+   "texto": "reativar: 200"
+  },
+  {
+   "passou": true,
+   "texto": "login após reativar: 200"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/perfil",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee40fb8a40a488974eb0",
+    "nome": "Administrador do Sistema",
+    "email": "admin@medagenda.dev",
+    "perfil": "ADMIN",
+    "telefone": "(83) 3333-0000",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:44.898Z",
+    "updatedAt": "2026-12-10T00:11:44.898Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "adm",
+   "metodo": "PATCH",
+   "rota": "/usuarios/6b19ee40fb8a40a488974eb0/ativo",
+   "corpo": {
+    "ativo": false
+   },
+   "status": 422,
+   "resposta": {
+    "erro": "O administrador não pode desativar a própria conta"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "admin@medagenda.dev",
+    "senha": "Admin@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19ee40fb8a40a488974eb0",
+     "nome": "Administrador do Sistema",
+     "email": "admin@medagenda.dev",
+     "perfil": "ADMIN",
+     "telefone": "(83) 3333-0000",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-10T00:11:44.898Z",
+     "updatedAt": "2026-12-10T00:11:44.898Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Rita Teste",
+    "email": "sec.teste.mxgsy3re28@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "SECRETARIA"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Rita Teste",
+    "email": "sec.teste.mxgsy3re28@medagenda.dev",
+    "perfil": "SECRETARIA",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "_id": "6b19ee423e0bbbe7b615765d",
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:46.589Z",
+    "updatedAt": "2026-12-10T00:11:46.589Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "adm",
+   "metodo": "PATCH",
+   "rota": "/usuarios/6b19ee423e0bbbe7b615765d/ativo",
+   "corpo": {
+    "ativo": false
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee423e0bbbe7b615765d",
+    "nome": "Rita Teste",
+    "email": "sec.teste.mxgsy3re28@medagenda.dev",
+    "perfil": "SECRETARIA",
+    "telefone": "",
+    "ativo": false,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:46.589Z",
+    "updatedAt": "2026-12-10T00:11:46.596Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "sec.teste.mxgsy3re28@medagenda.dev",
+    "senha": "Senha@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19ee423e0bbbe7b615765d",
+     "nome": "Rita Teste",
+     "email": "sec.teste.mxgsy3re28@medagenda.dev",
+     "perfil": "SECRETARIA",
+     "telefone": "",
+     "ativo": false,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-10T00:11:46.589Z",
+     "updatedAt": "2026-12-10T00:11:46.596Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "adm",
+   "metodo": "PATCH",
+   "rota": "/usuarios/6b19ee423e0bbbe7b615765d/ativo",
+   "corpo": {
+    "ativo": true
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee423e0bbbe7b615765d",
+    "nome": "Rita Teste",
+    "email": "sec.teste.mxgsy3re28@medagenda.dev",
+    "perfil": "SECRETARIA",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:46.589Z",
+    "updatedAt": "2026-12-10T00:11:46.759Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:46",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "sec.teste.mxgsy3re28@medagenda.dev",
+    "senha": "Senha@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19ee423e0bbbe7b615765d",
+     "nome": "Rita Teste",
+     "email": "sec.teste.mxgsy3re28@medagenda.dev",
+     "perfil": "SECRETARIA",
+     "telefone": "",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-10T00:11:46.589Z",
+     "updatedAt": "2026-12-10T00:11:46.759Z"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "CT-005",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "login com ADMIN@MEDAGENDA.DEV: 200"
+  },
+  {
+   "passou": true,
+   "texto": "login com Admin@MedAgenda.dev: 200"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:19:23",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "ADMIN@MEDAGENDA.DEV",
+    "senha": "Admin@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1f99c33629742f8dc0a",
+     "nome": "Administrador do Sistema",
+     "email": "admin@medagenda.dev",
+     "perfil": "ADMIN",
+     "telefone": "(83) 3333-0000",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-09T23:19:21.976Z",
+     "updatedAt": "2026-12-09T23:19:21.976Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:23",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "Admin@MedAgenda.dev",
+    "senha": "Admin@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1f99c33629742f8dc0a",
+     "nome": "Administrador do Sistema",
+     "email": "admin@medagenda.dev",
+     "perfil": "ADMIN",
+     "telefone": "(83) 3333-0000",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-09T23:19:21.976Z",
+     "updatedAt": "2026-12-09T23:19:21.976Z"
+    }
+   }
+  }
+ ]
+}

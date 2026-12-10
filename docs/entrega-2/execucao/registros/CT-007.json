@@ -1,0 +1,44 @@
+{
+ "id": "CT-007",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "sem token: 401"
+  },
+  {
+   "passou": true,
+   "texto": "mensagem sem detalhes internos: “Faça login para continuar”"
+  },
+  {
+   "passou": true,
+   "texto": "assinatura adulterada: 401"
+  },
+  {
+   "passou": true,
+   "texto": "validade do token em segundos (exp − iat): 28800"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:19:32",
+   "perfil": "anônimo",
+   "metodo": "GET",
+   "rota": "/consultas",
+   "status": 401,
+   "resposta": {
+    "erro": "Faça login para continuar"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:32",
+   "perfil": "anônimo",
+   "metodo": "GET",
+   "rota": "/consultas",
+   "status": 401,
+   "resposta": {
+    "erro": "Sessão expirada. Faça login novamente"
+   }
+  }
+ ]
+}

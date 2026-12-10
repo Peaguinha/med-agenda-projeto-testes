@@ -1,0 +1,57 @@
+{
+ "login": [
+  {
+   "id": "landmark-one-main",
+   "impacto": "moderate",
+   "ajuda": "Document should have one main landmark",
+   "elementos": [
+    "html"
+   ]
+  },
+  {
+   "id": "region",
+   "impacto": "moderate",
+   "ajuda": "All page content should be contained by landmarks",
+   "elementos": [
+    ".marca > div",
+    ".login-arte > div:nth-child(2)",
+    ".login-arte > small",
+    "form > h1",
+    ".sub",
+    ".campo:nth-child(3)",
+    ".campo:nth-child(4)",
+    ".suave"
+   ]
+  }
+ ],
+ "agendar consulta": [
+  {
+   "id": "button-name",
+   "impacto": "critical",
+   "ajuda": "Buttons must have discernible text",
+   "elementos": [
+    ".sino"
+   ]
+  }
+ ],
+ "notificações": [
+  {
+   "id": "button-name",
+   "impacto": "critical",
+   "ajuda": "Buttons must have discernible text",
+   "elementos": [
+    ".sino"
+   ]
+  }
+ ],
+ "assistente virtual": [
+  {
+   "id": "button-name",
+   "impacto": "critical",
+   "ajuda": "Buttons must have discernible text",
+   "elementos": [
+    ".sino"
+   ]
+  }
+ ]
+}

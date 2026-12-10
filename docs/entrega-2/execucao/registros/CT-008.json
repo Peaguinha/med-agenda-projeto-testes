@@ -1,0 +1,23 @@
+{
+ "id": "CT-008",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "criação pela tela: 201"
+  },
+  {
+   "passou": true,
+   "texto": "resposta não traz a senha"
+  },
+  {
+   "passou": true,
+   "texto": "conta aparece na lista de usuários"
+  },
+  {
+   "passou": true,
+   "texto": "login da nova conta abre o painel da recepção"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

@@ -1,0 +1,526 @@
+{
+ "id": "CT-032",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "encaixe 07:59 (29/12/2026): 422"
+  },
+  {
+   "passou": true,
+   "texto": "encaixe 08:00 (30/12/2026): 201"
+  },
+  {
+   "passou": true,
+   "texto": "encaixe 11:30 (31/12/2026): 201"
+  },
+  {
+   "passou": false,
+   "texto": "encaixe 11:31 (01/01/2027): 201 (esperado 422)"
+  },
+  {
+   "passou": false,
+   "texto": "encaixe 12:00 (04/01/2027): 201 (esperado 422)"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19ee588e1a74d78e18f269",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19ee588e1a74d78e18f267",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19ee588e1a74d78e18f26b",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19ee598e1a74d78e18f271\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1001\",\"email\":\"ana.souza@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-004512\",\"alergias\":\"Dipirona\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:12:09.067Z\",\"updatedAt\":\"2026-12-10T00:12:09.067Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19ee598e1a74d78e18f275\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1002\",\"email\":\"carlos.lima@email.dev\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:12:09.073Z\",\"updatedAt\":\"2026-12-10T00:12:09.073Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19ee598e1a74d78e18f279\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1003\",\"email\":\"fernanda.rocha@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-007733\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:12:09.078Z\",\"updatedAt\":\"2026-12-10T00:12:09.078Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19ee598e1a74d78e18f289\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1009\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-90311\",\"alergias\":\"\",\"observacoes\":\"Responsável: Marcos Ramos (pai)\",\"createdAt\":\"2026-12-10T00:12:09.095Z\",\"updatedAt\":\"2026-12-10T00:12:09.095Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19ee598e1a74d78e18f28b\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1010\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-11002\",\"alergias\":\"Ácido acetilsalicílico\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:12:09.097Z\",\"updatedAt\":\"2026-12-10T00:12:09.097Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19ee598e1a74d78e18f27…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19ee588e1a74d78e18f267&data=2026-12-29",
+   "status": 200,
+   "resposta": []
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsylps48",
+    "cpf": "252.971.249-21",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsylps48",
+    "cpf": "252.971.249-21",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee593e0bbbe7b61576af",
+    "createdAt": "2026-12-10T00:12:09.717Z",
+    "updatedAt": "2026-12-10T00:12:09.717Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19ee593e0bbbe7b61576af",
+    "medicoId": "6b19ee588e1a74d78e18f267",
+    "inicio": "2026-12-29T10:59:00.000Z"
+   },
+   "status": 422,
+   "resposta": {
+    "erro": "Horário fora da agenda do médico"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19ee588e1a74d78e18f267&data=2026-12-30",
+   "status": 200,
+   "resposta": []
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsyltv50",
+    "cpf": "252.985.951-54",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsyltv50",
+    "cpf": "252.985.951-54",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee593e0bbbe7b61576b5",
+    "createdAt": "2026-12-10T00:12:09.863Z",
+    "updatedAt": "2026-12-10T00:12:09.863Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19ee593e0bbbe7b61576b5",
+    "medicoId": "6b19ee588e1a74d78e18f267",
+    "inicio": "2026-12-30T11:00:00.000Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19ee593e0bbbe7b61576bb",
+    "paciente": {
+     "_id": "6b19ee593e0bbbe7b61576b5",
+     "nome": "Paciente Teste mxgsyltv50",
+     "cpf": "252.985.951-54",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee588e1a74d78e18f267",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-30T11:00:00.000Z",
+    "fim": "2026-12-30T11:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee588e1a74d78e18f26d",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:09.881Z",
+    "updatedAt": "2026-12-10T00:12:09.881Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19ee588e1a74d78e18f267&data=2026-12-31",
+   "status": 200,
+   "resposta": []
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsylvm52",
+    "cpf": "252.992.253-50",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsylvm52",
+    "cpf": "252.992.253-50",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee593e0bbbe7b61576c7",
+    "createdAt": "2026-12-10T00:12:09.927Z",
+    "updatedAt": "2026-12-10T00:12:09.927Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19ee593e0bbbe7b61576c7",
+    "medicoId": "6b19ee588e1a74d78e18f267",
+    "inicio": "2026-12-31T14:30:00.000Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19ee593e0bbbe7b61576cd",
+    "paciente": {
+     "_id": "6b19ee593e0bbbe7b61576c7",
+     "nome": "Paciente Teste mxgsylvm52",
+     "cpf": "252.992.253-50",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee588e1a74d78e18f267",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-31T14:30:00.000Z",
+    "fim": "2026-12-31T15:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee588e1a74d78e18f26d",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:09.941Z",
+    "updatedAt": "2026-12-10T00:12:09.941Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19ee588e1a74d78e18f267&data=2027-01-01",
+   "status": 200,
+   "resposta": []
+  },
+  {
+   "quando": "09/12/2026, 21:12:09",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsylww54",
+    "cpf": "252.996.855-13",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsylww54",
+    "cpf": "252.996.855-13",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee593e0bbbe7b61576d9",
+    "createdAt": "2026-12-10T00:12:09.974Z",
+    "updatedAt": "2026-12-10T00:12:09.974Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:10",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19ee593e0bbbe7b61576d9",
+    "medicoId": "6b19ee588e1a74d78e18f267",
+    "inicio": "2027-01-01T14:31:00.000Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19ee593e0bbbe7b61576df",
+    "paciente": {
+     "_id": "6b19ee593e0bbbe7b61576d9",
+     "nome": "Paciente Teste mxgsylww54",
+     "cpf": "252.996.855-13",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee588e1a74d78e18f267",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2027-01-01T14:31:00.000Z",
+    "fim": "2027-01-01T15:01:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee588e1a74d78e18f26d",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:09.991Z",
+    "updatedAt": "2026-12-10T00:12:09.991Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:10",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19ee588e1a74d78e18f267&data=2027-01-04",
+   "status": 200,
+   "resposta": []
+  },
+  {
+   "quando": "09/12/2026, 21:12:10",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsylyc56",
+    "cpf": "253.002.057-45",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsylyc56",
+    "cpf": "253.002.057-45",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee5a3e0bbbe7b61576eb",
+    "createdAt": "2026-12-10T00:12:10.037Z",
+    "updatedAt": "2026-12-10T00:12:10.037Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:10",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19ee5a3e0bbbe7b61576eb",
+    "medicoId": "6b19ee588e1a74d78e18f267",
+    "inicio": "2027-01-04T15:00:00.000Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19ee5a3e0bbbe7b61576f1",
+    "paciente": {
+     "_id": "6b19ee5a3e0bbbe7b61576eb",
+     "nome": "Paciente Teste mxgsylyc56",
+     "cpf": "253.002.057-45",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee588e1a74d78e18f267",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2027-01-04T15:00:00.000Z",
+    "fim": "2027-01-04T15:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee588e1a74d78e18f26d",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:10.052Z",
+    "updatedAt": "2026-12-10T00:12:10.052Z",
+    "__v": 0
+   }
+  }
+ ]
+}

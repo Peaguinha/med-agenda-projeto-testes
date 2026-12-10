@@ -1,0 +1,77 @@
+{
+ "id": "CT-090",
+ "verificacoes": [
+  {
+   "passou": false,
+   "texto": "“Tenho uma dúvida sobre o convênio” → “Não posso avaliar sintomas, indicar diagnósticos ou medicame…”"
+  },
+  {
+   "passou": false,
+   "texto": "“Tenho consulta com qual médico?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicame…”"
+  },
+  {
+   "passou": false,
+   "texto": "“que coisa” → “Olá, Ana! Sou o assistente virtual da Clínica MedAgenda. Pos…”"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:26:18",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Tenho uma dúvida sobre o convênio"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1a9744ca2c30636a00c",
+    "autor": "ASSISTENTE",
+    "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+    "_id": "6b19f1aa3e0bbbe7b6157fb0",
+    "createdAt": "2026-12-10T00:26:18.330Z",
+    "updatedAt": "2026-12-10T00:26:18.330Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:18",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Tenho consulta com qual médico?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1a9744ca2c30636a00c",
+    "autor": "ASSISTENTE",
+    "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+    "_id": "6b19f1aa3e0bbbe7b6157fb4",
+    "createdAt": "2026-12-10T00:26:18.336Z",
+    "updatedAt": "2026-12-10T00:26:18.336Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:18",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "que coisa"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1a9744ca2c30636a00c",
+    "autor": "ASSISTENTE",
+    "texto": "Olá, Ana! Sou o assistente virtual da Clínica MedAgenda. Posso ajudar com consultas, horários, médicos e documentos.",
+    "_id": "6b19f1aa3e0bbbe7b6157fb8",
+    "createdAt": "2026-12-10T00:26:18.342Z",
+    "updatedAt": "2026-12-10T00:26:18.342Z",
+    "__v": 0
+   }
+  }
+ ]
+}

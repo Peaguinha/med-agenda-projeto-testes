@@ -1,0 +1,23 @@
+{
+ "id": "CT-061",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "admin: Usuários, Pacientes, Consultas hoje, Receita do mês"
+  },
+  {
+   "passou": true,
+   "texto": "secretária: Agenda de hoje, Aguardando confirmação (48 h)"
+  },
+  {
+   "passou": true,
+   "texto": "médica: Meus pacientes de hoje, Pacientes hoje"
+  },
+  {
+   "passou": true,
+   "texto": "paciente: Próximas consultas, Últimos atendimentos"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

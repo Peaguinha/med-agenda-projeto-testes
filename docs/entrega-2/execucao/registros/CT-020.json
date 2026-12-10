@@ -1,0 +1,128 @@
+{
+ "id": "CT-020",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "nome com 2 caracteres: 400"
+  },
+  {
+   "passou": true,
+   "texto": "mensagem cita o nome (2)"
+  },
+  {
+   "passou": true,
+   "texto": "nome com 3 caracteres: 201"
+  },
+  {
+   "passou": true,
+   "texto": "nome com 120 caracteres: 201"
+  },
+  {
+   "passou": true,
+   "texto": "nome com 121 caracteres: 400"
+  },
+  {
+   "passou": true,
+   "texto": "mensagem cita o nome (121)"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:20:30",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "AA",
+    "cpf": "243.082.160-52",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "nome: de 3 a 120 caracteres"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:30",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "AAA",
+    "cpf": "243.093.662-36",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "AAA",
+    "cpf": "243.093.662-36",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19e23e3e0bbbe7b614ddec",
+    "createdAt": "2026-12-09T23:20:30.941Z",
+    "updatedAt": "2026-12-09T23:20:30.941Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:30",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "cpf": "243.094.564-99",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "cpf": "243.094.564-99",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19e23e3e0bbbe7b614ddee",
+    "createdAt": "2026-12-09T23:20:30.951Z",
+    "updatedAt": "2026-12-09T23:20:30.951Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:30",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "cpf": "243.095.466-41",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "nome: de 3 a 120 caracteres"
+    ]
+   }
+  }
+ ]
+}

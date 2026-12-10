@@ -1,0 +1,55 @@
+{
+ "id": "CT-017",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "adm, telefone (83) 98888-1234: 200 “Dados atualizados.”"
+  },
+  {
+   "passou": true,
+   "texto": "adm, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”"
+  },
+  {
+   "passou": true,
+   "texto": "adm, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”"
+  },
+  {
+   "passou": true,
+   "texto": "sec, telefone (83) 98888-1234: 200 “Dados atualizados.”"
+  },
+  {
+   "passou": true,
+   "texto": "sec, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”"
+  },
+  {
+   "passou": true,
+   "texto": "sec, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”"
+  },
+  {
+   "passou": true,
+   "texto": "hel, telefone (83) 98888-1234: 200 “Dados atualizados.”"
+  },
+  {
+   "passou": true,
+   "texto": "hel, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”"
+  },
+  {
+   "passou": true,
+   "texto": "hel, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”"
+  },
+  {
+   "passou": true,
+   "texto": "ana, telefone (83) 98888-1234: 200 “Dados atualizados.”"
+  },
+  {
+   "passou": true,
+   "texto": "ana, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”"
+  },
+  {
+   "passou": true,
+   "texto": "ana, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

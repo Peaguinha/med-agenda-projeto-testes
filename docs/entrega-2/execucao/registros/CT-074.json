@@ -1,0 +1,50 @@
+{
+ "id": "CT-074",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "PDF gerado: 200"
+  },
+  {
+   "passou": true,
+   "texto": "período 07/12/2026 a 08/12/2026 no PDF"
+  },
+  {
+   "passou": true,
+   "texto": "totais do PDF iguais aos da tela (total 5)"
+  },
+  {
+   "passou": false,
+   "texto": "primeira consulta às 07/12 10:00 em Brasília; no PDF: 07/12 13:00, 07/12 14:00, 07/12 17:00"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:25:19",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19f16f3801e62cd8dc5ce7\",\"paciente\":{\"_id\":\"6b19f16f3801e62cd8dc5ccb\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19f16e3801e62cd8dc5cc1\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-12T12:30:00.000Z\",\"fim\":\"2026-10-12T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f16f3801e62cd8dc5cc7\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:19.325Z\",\"updatedAt\":\"2026-12-10T00:25:19.325Z\"},{\"_id\":\"6b19f16f3801e62cd8dc5ce8\",\"paciente\":{\"_id\":\"6b19f16f3801e62cd8dc5ce3\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"telefone\":\"(83) 99901-1009\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19f16e3801e62cd8dc5cc5\",\"nome\":\"Dra. Marina Duarte\",\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-12T16:40:00.000Z\",\"fim\":\"2026-10-12T17:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19f16f3801e62cd8dc5cc7\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:19.325Z\",\"updatedAt\":\"2026-12-10T00:25:19.325Z\"},{\"_id\":\"6b19f16f3801e62cd8dc5ceb\",\"paciente\":{\"_id\":\"6b19f16f3801e62cd8dc5cd7\",\"nome\":\"Luíza Martins Costa\",\"cpf\":\"123.460.051-00\",\"dataNascimento\":\"1962-01-30T15:00:00.000Z\",\"telefone\":\"(83) 99901-1004\",\"convenio\":\"Particular\",\"alergias\":\"Penicilina\"},\"medico\":{\"_id\":\"6b19f16e3801e62cd8dc5cc3\",\"nome\":\"Dr. Ricardo Alves\",\"crm\":\"CRM/PB 20456\",\"especialidade\":\"Cardiologia\"},\"inicio\":\"2026-10-13T11:40:00.000Z\",\"fim\":\"2026-10-13T12:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":350,\"convenio\":\"Particular\",\"criadaPor\":\"6b19f16f3801e62cd8dc5cc7\",\"motivoCancelamen…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:25:19",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/consultas?inicio=2026-12-07&fim=2026-12-08",
+   "status": 200,
+   "resposta": "{\"periodo\":{\"inicio\":\"2026-12-07\",\"fim\":\"2026-12-08\"},\"total\":5,\"porStatus\":{\"AGENDADA\":0,\"CONFIRMADA\":0,\"EM_ATENDIMENTO\":0,\"REALIZADA\":3,\"CANCELADA\":1,\"FALTOU\":1},\"taxaFaltas\":0.2,\"taxaCancelamento\":0.2,\"porMedico\":[{\"medico\":\"Dra. Helena Costa\",\"total\":3,\"realizadas\":1,\"faltas\":1},{\"medico\":\"Dra. Marina Duarte\",\"total\":2,\"realizadas\":2,\"faltas\":0}],\"consultas\":[{\"_id\":\"6b19f16f3801e62cd8dc5d8d\",\"paciente\":{\"_id\":\"6b19f16f3801e62cd8dc5ccb\",\"nome\":\"Ana Beatriz Souza\"},\"medico\":{\"_id\":\"6b19f16e3801e62cd8dc5cc1\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-12-07T13:00:00.000Z\",\"fim\":\"2026-12-07T13:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f16f3801e62cd8dc5cc7\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:19.338Z\",\"updatedAt\":\"2026-12-10T00:25:19.338Z\"},{\"_id\":\"6b19f16f3801e62cd8dc5d8c\",\"paciente\":{\"_id\":\"6b19f16f3801e62cd8dc5cdf\",\"nome\":\"Patrícia Gomes\"},\"medico\":{\"_id\":\"6b19f16e3801e62cd8dc5cc1\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-12-07T14:00:00.000Z\",\"fim\":\"2026-12-07T14:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19f16f3801e62cd8dc5cc7\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:19.338Z\",\"updatedAt\":\"2026-12-10T00:25:19.338Z\"},{\"_id\":\"6b19f16f3801e62cd8dc5d8b\",\"paciente\":{\"_id\":\"6b19f16f3801e62cd8dc5cdd\",\"nome\":\"Roberto Farias\"},\"medico\":{\"_id\":\"6b19f16e3801e62cd8dc5cc1\",\"nome\":\"Dra. Helena Costa\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-12-07T17:00:00.000Z\",\"fim\":\"2026-12-07T17:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"CANCELADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Particular\",\"criadaPor\":\"6b19f16f3801e62cd8dc5cc7\",\"canceladaPor\":\"6b19f16f3801e62cd8dc5cc7\",\"motivoCancelamento\":\"Solicitado pelo paciente por telefone\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"20…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:25:19",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/consultas.pdf?inicio=2026-12-07&fim=2026-12-08",
+   "status": 200,
+   "resposta": {
+    "pdf": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nRelatório de consultas\nPeríodo: 07/12/2026 a 08/12/2026\nEmitido por: Administrador do Sistema\nResumo\nTotalAgend.Confirm.Em atend.Realiz.Cancel.Faltas% faltas% cancel.\n500031120,0%20,0%\nPor médico\nMédicoTotalRealizadasFaltas\nDra. Helena Costa311\nDra. Marina Duarte220\nConsultas do período\nData/horaPacienteMédicoTipoSituação\n07/12 13:00Ana Beatriz SouzaDra. Helena CostaPrimeiraRealizada\n07/12 14:00Patrícia GomesDra. Helena CostaPrimeiraFaltou\n07/12 17:00Roberto FariasDra. Helena CostaPrimeiraCancelada\n07/12 19:00Helena Vitória RamosDra. Marina DuartePrimeiraRealizada\n07/12 19:40Miguel Duarte NevesDra. Marina DuartePrimeiraRealizada\nGerado em 09/12/2026, 21:25 · Clínica MedAgenda"
+   }
+  }
+ ]
+}

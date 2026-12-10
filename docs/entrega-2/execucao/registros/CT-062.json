@@ -1,0 +1,61 @@
+{
+ "id": "CT-062",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "número no sino ao abrir: 14"
+  },
+  {
+   "passou": true,
+   "texto": "contagem na API depois de marcar uma: 13"
+  },
+  {
+   "passou": false,
+   "texto": "número no sino depois de marcar uma: 14 (esperado 13)"
+  },
+  {
+   "passou": false,
+   "texto": "contagem na API depois de marcar todas: 3 (esperado 0)"
+  },
+  {
+   "passou": false,
+   "texto": "número no sino depois de marcar todas: 14 (esperado 0)"
+  }
+ ],
+ "notas": [
+  "não lidas no início: 14",
+  "10 notificação(ões) marcada(s) como lida(s)."
+ ],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:12:53",
+   "perfil": "ana",
+   "metodo": "GET",
+   "rota": "/notificacoes/contagem",
+   "status": 200,
+   "resposta": {
+    "naoLidas": 14
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:57",
+   "perfil": "ana",
+   "metodo": "GET",
+   "rota": "/notificacoes/contagem",
+   "status": 200,
+   "resposta": {
+    "naoLidas": 13
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:59",
+   "perfil": "ana",
+   "metodo": "GET",
+   "rota": "/notificacoes/contagem",
+   "status": 200,
+   "resposta": {
+    "naoLidas": 3
+   }
+  }
+ ]
+}

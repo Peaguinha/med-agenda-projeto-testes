@@ -1,0 +1,452 @@
+{
+ "id": "CT-056",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "1 item completo: 200"
+  },
+  {
+   "passou": true,
+   "texto": "lista vazia: 200"
+  },
+  {
+   "passou": false,
+   "texto": "item sem posologia: API 200; tela enviou e recebeu 200 “Prontuário salvo.”"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:12:43",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Dr. Teste mxgszbzg109",
+    "email": "med.teste.mxgszbzg108@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 55555",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 0,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 1,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 6,
+      "inicio": "00:00",
+      "fim": "23:59"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Dr. Teste mxgszbzg109",
+    "email": "med.teste.mxgszbzg108@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 55555",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 0,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 1,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 6,
+      "inicio": "00:00",
+      "fim": "23:59"
+     }
+    ],
+    "_id": "6b19ee7b3e0bbbe7b6157aae",
+    "createdAt": "2026-12-10T00:12:43.963Z",
+    "updatedAt": "2026-12-10T00:12:43.963Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:44",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgszc5b110",
+    "cpf": "256.396.711-22",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgszc5b110",
+    "cpf": "256.396.711-22",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee7b3e0bbbe7b6157ab0",
+    "createdAt": "2026-12-10T00:12:43.979Z",
+    "updatedAt": "2026-12-10T00:12:43.979Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:44",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19ee7b3e0bbbe7b6157ab0",
+    "medicoId": "6b19ee7b3e0bbbe7b6157aae",
+    "inicio": "2026-12-10T00:15:44.010Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19ee7c3e0bbbe7b6157ab7",
+    "paciente": {
+     "_id": "6b19ee7b3e0bbbe7b6157ab0",
+     "nome": "Paciente Teste mxgszc5b110",
+     "cpf": "256.396.711-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee7b3e0bbbe7b6157aae",
+     "nome": "Dr. Teste mxgszbzg109",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:44.010Z",
+    "fim": "2026-12-10T00:30:44.010Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee7bd6b155805b1db45b",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:44.173Z",
+    "updatedAt": "2026-12-10T00:12:44.173Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:44",
+   "perfil": "sec",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19ee7c3e0bbbe7b6157ab7/confirmar",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee7c3e0bbbe7b6157ab7",
+    "paciente": {
+     "_id": "6b19ee7b3e0bbbe7b6157ab0",
+     "nome": "Paciente Teste mxgszc5b110",
+     "cpf": "256.396.711-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee7b3e0bbbe7b6157aae",
+     "nome": "Dr. Teste mxgszbzg109",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:44.010Z",
+    "fim": "2026-12-10T00:30:44.010Z",
+    "tipo": "PRIMEIRA",
+    "status": "CONFIRMADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee7bd6b155805b1db45b",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:44.173Z",
+    "updatedAt": "2026-12-10T00:12:44.207Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:44",
+   "perfil": "med.teste.mxgszbzg108@medagenda.dev",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19ee7c3e0bbbe7b6157ab7/iniciar",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee7c3e0bbbe7b6157ab7",
+    "paciente": {
+     "_id": "6b19ee7b3e0bbbe7b6157ab0",
+     "nome": "Paciente Teste mxgszc5b110",
+     "cpf": "256.396.711-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee7b3e0bbbe7b6157aae",
+     "nome": "Dr. Teste mxgszbzg109",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:44.010Z",
+    "fim": "2026-12-10T00:30:44.010Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee7bd6b155805b1db45b",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:44.173Z",
+    "updatedAt": "2026-12-10T00:12:44.344Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:44",
+   "perfil": "med.teste.mxgszbzg108@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee7c3e0bbbe7b6157ab7/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "prescricao": [
+     {
+      "medicamento": "Paracetamol 750 mg",
+      "posologia": "8/8 h"
+     }
+    ]
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee7c3e0bbbe7b6157ab7",
+    "paciente": {
+     "_id": "6b19ee7b3e0bbbe7b6157ab0",
+     "nome": "Paciente Teste mxgszc5b110",
+     "cpf": "256.396.711-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee7b3e0bbbe7b6157aae",
+     "nome": "Dr. Teste mxgszbzg109",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:44.010Z",
+    "fim": "2026-12-10T00:30:44.010Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee7bd6b155805b1db45b",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "",
+     "anamnese": "",
+     "diagnostico": "Resfriado comum",
+     "conduta": "",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "8/8 h"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19ee7b3e0bbbe7b6157aae",
+     "registradoEm": "2026-12-10T00:12:44.354Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:44.173Z",
+    "updatedAt": "2026-12-10T00:12:44.355Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:44",
+   "perfil": "med.teste.mxgszbzg108@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee7c3e0bbbe7b6157ab7/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "prescricao": []
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee7c3e0bbbe7b6157ab7",
+    "paciente": {
+     "_id": "6b19ee7b3e0bbbe7b6157ab0",
+     "nome": "Paciente Teste mxgszc5b110",
+     "cpf": "256.396.711-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee7b3e0bbbe7b6157aae",
+     "nome": "Dr. Teste mxgszbzg109",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:44.010Z",
+    "fim": "2026-12-10T00:30:44.010Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee7bd6b155805b1db45b",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "",
+     "anamnese": "",
+     "diagnostico": "Resfriado comum",
+     "conduta": "",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19ee7b3e0bbbe7b6157aae",
+     "registradoEm": "2026-12-10T00:12:44.365Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:44.173Z",
+    "updatedAt": "2026-12-10T00:12:44.366Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:44",
+   "perfil": "med.teste.mxgszbzg108@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee7c3e0bbbe7b6157ab7/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "prescricao": [
+     {
+      "medicamento": "Paracetamol 750 mg",
+      "posologia": ""
+     }
+    ]
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee7c3e0bbbe7b6157ab7",
+    "paciente": {
+     "_id": "6b19ee7b3e0bbbe7b6157ab0",
+     "nome": "Paciente Teste mxgszc5b110",
+     "cpf": "256.396.711-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee7b3e0bbbe7b6157aae",
+     "nome": "Dr. Teste mxgszbzg109",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:44.010Z",
+    "fim": "2026-12-10T00:30:44.010Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee7bd6b155805b1db45b",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "",
+     "anamnese": "",
+     "diagnostico": "Resfriado comum",
+     "conduta": "",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": ""
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19ee7b3e0bbbe7b6157aae",
+     "registradoEm": "2026-12-10T00:12:44.375Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:44.173Z",
+    "updatedAt": "2026-12-10T00:12:44.377Z",
+    "__v": 0
+   }
+  }
+ ]
+}

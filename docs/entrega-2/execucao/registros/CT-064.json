@@ -1,0 +1,62 @@
+{
+ "id": "CT-064",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "Carlos marca notificação de Ana: 404"
+  },
+  {
+   "passou": true,
+   "texto": "a notificação de Ana continua não lida"
+  },
+  {
+   "passou": true,
+   "texto": "Carlos vê 0 notificação(ões), nenhuma de Ana"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:24:48",
+   "perfil": "ana",
+   "metodo": "GET",
+   "rota": "/notificacoes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e33f64406f88d0bb52d2\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T20:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d3\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T17:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d4\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T14:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d5\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T11:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d6\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T08:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d7\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T05:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d8\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T02:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d9\",\"usuario\":\"6b19e33f64406f88d0bb5…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:24:48",
+   "perfil": "car",
+   "metodo": "PATCH",
+   "rota": "/notificacoes/6b19e33f64406f88d0bb52d2/lida",
+   "status": 404,
+   "resposta": {
+    "erro": "Notificação não encontrada"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:24:48",
+   "perfil": "ana",
+   "metodo": "GET",
+   "rota": "/notificacoes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e33f64406f88d0bb52d2\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T20:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d3\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T17:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d4\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T14:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d5\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T11:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d6\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T08:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d7\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T05:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d8\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T02:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d9\",\"usuario\":\"6b19e33f64406f88d0bb5…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:24:48",
+   "perfil": "ana",
+   "metodo": "GET",
+   "rota": "/notificacoes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e33f64406f88d0bb52d2\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T20:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d3\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T17:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d4\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T14:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d5\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T11:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d6\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T08:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d7\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"LEMBRETE\",\"titulo\":\"Lembrete de consulta\",\"mensagem\":\"Você tem uma consulta nas próximas 24 horas.\",\"lida\":false,\"createdAt\":\"2026-12-09T05:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d8\",\"usuario\":\"6b19e33f64406f88d0bb51f4\",\"tipo\":\"CONSULTA\",\"titulo\":\"Consulta agendada\",\"mensagem\":\"Sua consulta foi registrada pela recepção.\",\"lida\":false,\"createdAt\":\"2026-12-09T02:24:47.709Z\",\"__v\":0,\"updatedAt\":\"2026-12-09T23:24:47.975Z\"},{\"_id\":\"6b19e33f64406f88d0bb52d9\",\"usuario\":\"6b19e33f64406f88d0bb5…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:24:48",
+   "perfil": "car",
+   "metodo": "GET",
+   "rota": "/notificacoes",
+   "status": 200,
+   "resposta": []
+  }
+ ]
+}

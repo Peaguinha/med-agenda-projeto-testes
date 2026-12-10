@@ -1,0 +1,31 @@
+{
+ "id": "CT-082",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "execução 1, Horários livres: p95 24 ms, 0.00% de erros, 1319 amostras"
+  },
+  {
+   "passou": true,
+   "texto": "execução 1, Agenda do dia: p95 25 ms, 0.00% de erros, 1309 amostras"
+  },
+  {
+   "passou": true,
+   "texto": "execução 2, Horários livres: p95 65 ms, 0.00% de erros, 1314 amostras"
+  },
+  {
+   "passou": true,
+   "texto": "execução 2, Agenda do dia: p95 63 ms, 0.00% de erros, 1306 amostras"
+  },
+  {
+   "passou": true,
+   "texto": "execução 3, Horários livres: p95 40 ms, 0.00% de erros, 1314 amostras"
+  },
+  {
+   "passou": true,
+   "texto": "execução 3, Agenda do dia: p95 42 ms, 0.00% de erros, 1302 amostras"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

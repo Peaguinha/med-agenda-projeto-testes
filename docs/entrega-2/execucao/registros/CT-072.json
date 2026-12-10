@@ -1,0 +1,116 @@
+{
+ "id": "CT-072",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "01/01/2026 a 31/12/2026: 200"
+  },
+  {
+   "passou": false,
+   "texto": "01/01/2026 a 01/01/2027: 200 (esperado 400)"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:25:17",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2026-12-31",
+   "status": 200,
+   "resposta": {
+    "periodo": {
+     "inicio": "2026-01-01",
+     "fim": "2026-12-31"
+    },
+    "receita": 40100,
+    "atendimentos": 164,
+    "ticketMedio": 244.5121951219512,
+    "porMedico": [
+     {
+      "medico": "Dra. Helena Costa",
+      "atendimentos": 86,
+      "receita": 17200
+     },
+     {
+      "medico": "Dr. Ricardo Alves",
+      "atendimentos": 34,
+      "receita": 11900
+     },
+     {
+      "medico": "Dra. Marina Duarte",
+      "atendimentos": 44,
+      "receita": 11000
+     }
+    ],
+    "porConvenio": [
+     {
+      "convenio": "Plano Saúde Vida",
+      "atendimentos": 65,
+      "receita": 15950
+     },
+     {
+      "convenio": "Particular",
+      "atendimentos": 55,
+      "receita": 13550
+     },
+     {
+      "convenio": "Bem Estar Saúde",
+      "atendimentos": 44,
+      "receita": 10600
+     }
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:17",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2027-01-01",
+   "status": 200,
+   "resposta": {
+    "periodo": {
+     "inicio": "2026-01-01",
+     "fim": "2027-01-01"
+    },
+    "receita": 40100,
+    "atendimentos": 164,
+    "ticketMedio": 244.5121951219512,
+    "porMedico": [
+     {
+      "medico": "Dra. Helena Costa",
+      "atendimentos": 86,
+      "receita": 17200
+     },
+     {
+      "medico": "Dr. Ricardo Alves",
+      "atendimentos": 34,
+      "receita": 11900
+     },
+     {
+      "medico": "Dra. Marina Duarte",
+      "atendimentos": 44,
+      "receita": 11000
+     }
+    ],
+    "porConvenio": [
+     {
+      "convenio": "Plano Saúde Vida",
+      "atendimentos": 65,
+      "receita": 15950
+     },
+     {
+      "convenio": "Particular",
+      "atendimentos": 55,
+      "receita": 13550
+     },
+     {
+      "convenio": "Bem Estar Saúde",
+      "atendimentos": 44,
+      "receita": 10600
+     }
+    ]
+   }
+  }
+ ]
+}

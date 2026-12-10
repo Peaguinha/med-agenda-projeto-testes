@@ -1,0 +1,443 @@
+{
+ "id": "CT-086",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "requisições de alteração após confirmar e recarregar: 1"
+  },
+  {
+   "passou": true,
+   "texto": "notificações de confirmação: 1"
+  },
+  {
+   "passou": true,
+   "texto": "requisições de alteração após cancelar e recarregar: 2"
+  },
+  {
+   "passou": true,
+   "texto": "notificações de cancelamento: 1"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e3b00ddc3a9b685efc98",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e3b00ddc3a9b685efc96",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e3b00ddc3a9b685efc9a",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e3b00ddc3a9b685efca0\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1001\",\"email\":\"ana.souza@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-004512\",\"alergias\":\"Dipirona\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:26:40.800Z\",\"updatedAt\":\"2026-12-09T23:26:40.800Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e3b00ddc3a9b685efca4\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1002\",\"email\":\"carlos.lima@email.dev\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:26:40.808Z\",\"updatedAt\":\"2026-12-09T23:26:40.808Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e3b00ddc3a9b685efca8\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1003\",\"email\":\"fernanda.rocha@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-007733\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:26:40.817Z\",\"updatedAt\":\"2026-12-09T23:26:40.817Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e3b00ddc3a9b685efcb8\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1009\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-90311\",\"alergias\":\"\",\"observacoes\":\"Responsável: Marcos Ramos (pai)\",\"createdAt\":\"2026-12-09T23:26:40.839Z\",\"updatedAt\":\"2026-12-09T23:26:40.839Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e3b00ddc3a9b685efcba\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1010\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-11002\",\"alergias\":\"Ácido acetilsalicílico\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:26:40.841Z\",\"updatedAt\":\"2026-12-09T23:26:40.841Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e3b00ddc3a9b685efca…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgrc4ni263",
+    "cpf": "280.155.064-76",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgrc4ni263",
+    "cpf": "280.155.064-76",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19e3b13e0bbbe7b614ece9",
+    "createdAt": "2026-12-09T23:26:41.556Z",
+    "updatedAt": "2026-12-09T23:26:41.556Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Paciente Teste mxgrc4ni263",
+    "email": "pac.teste.mxgrc4np265@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "PACIENTE",
+    "pacienteId": "6b19e3b13e0bbbe7b614ece9"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgrc4ni263",
+    "email": "pac.teste.mxgrc4np265@medagenda.dev",
+    "perfil": "PACIENTE",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "paciente": "6b19e3b13e0bbbe7b614ece9",
+    "_id": "6b19e3b13e0bbbe7b614ecee",
+    "agenda": [],
+    "createdAt": "2026-12-09T23:26:41.678Z",
+    "updatedAt": "2026-12-09T23:26:41.678Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19e3b00ddc3a9b685efc96&data=2026-12-15",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e3b00ddc3a9b685efd7a",
+     "paciente": {
+      "_id": "6b19e3b00ddc3a9b685efca8",
+      "nome": "Fernanda Rocha Alves",
+      "cpf": "123.458.934-60",
+      "dataNascimento": "1985-07-21T15:00:00.000Z",
+      "telefone": "(83) 99901-1003",
+      "convenio": "Plano Saúde Vida",
+      "alergias": ""
+     },
+     "medico": {
+      "_id": "6b19e3b00ddc3a9b685efc96",
+      "nome": "Dra. Helena Costa",
+      "crm": "CRM/PB 10234",
+      "especialidade": "Clínica Geral"
+     },
+     "inicio": "2026-12-15T11:30:00.000Z",
+     "fim": "2026-12-15T12:00:00.000Z",
+     "tipo": "PRIMEIRA",
+     "status": "AGENDADA",
+     "motivo": "Dor lombar",
+     "valor": 200,
+     "convenio": "Plano Saúde Vida",
+     "criadaPor": "6b19e3b00ddc3a9b685efc9c",
+     "motivoCancelamento": "",
+     "lembreteEnviado": false,
+     "__v": 0,
+     "createdAt": "2026-12-09T23:26:41.059Z",
+     "updatedAt": "2026-12-09T23:26:41.059Z"
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19e3b00ddc3a9b685efc96&data=2026-12-16",
+   "status": 200,
+   "resposta": []
+  },
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19e3b13e0bbbe7b614ece9",
+    "medicoId": "6b19e3b00ddc3a9b685efc96",
+    "inicio": "2026-12-16T12:00:00.000Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19e3b13e0bbbe7b614ecf9",
+    "paciente": {
+     "_id": "6b19e3b13e0bbbe7b614ece9",
+     "nome": "Paciente Teste mxgrc4ni263",
+     "cpf": "280.155.064-76",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e3b00ddc3a9b685efc96",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-16T12:00:00.000Z",
+    "fim": "2026-12-16T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19e3b00ddc3a9b685efc9c",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:26:41.828Z",
+    "updatedAt": "2026-12-09T23:26:41.828Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:41",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19e3b13e0bbbe7b614ece9",
+    "medicoId": "6b19e3b00ddc3a9b685efc96",
+    "inicio": "2026-12-16T13:00:00.000Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19e3b13e0bbbe7b614ed0a",
+    "paciente": {
+     "_id": "6b19e3b13e0bbbe7b614ece9",
+     "nome": "Paciente Teste mxgrc4ni263",
+     "cpf": "280.155.064-76",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e3b00ddc3a9b685efc96",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-16T13:00:00.000Z",
+    "fim": "2026-12-16T13:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19e3b00ddc3a9b685efc9c",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:26:41.854Z",
+    "updatedAt": "2026-12-09T23:26:41.854Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:45",
+   "perfil": "pac.teste.mxgrc4np265@medagenda.dev",
+   "metodo": "GET",
+   "rota": "/notificacoes",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e3b43e0bbbe7b614ed2c",
+     "usuario": "6b19e3b13e0bbbe7b614ecee",
+     "tipo": "CONSULTA",
+     "titulo": "Consulta confirmada",
+     "mensagem": "Sua consulta de 16/12/2026, 09:00 com Dra. Helena Costa foi confirmada.",
+     "lida": false,
+     "consulta": "6b19e3b13e0bbbe7b614ecf9",
+     "createdAt": "2026-12-09T23:26:44.322Z",
+     "updatedAt": "2026-12-09T23:26:44.322Z",
+     "__v": 0
+    },
+    {
+     "_id": "6b19e3b13e0bbbe7b614ed10",
+     "usuario": "6b19e3b13e0bbbe7b614ecee",
+     "tipo": "CONSULTA",
+     "titulo": "Consulta agendada",
+     "mensagem": "Sua consulta com Dra. Helena Costa foi agendada para 16/12/2026, 10:00.",
+     "lida": false,
+     "consulta": "6b19e3b13e0bbbe7b614ed0a",
+     "createdAt": "2026-12-09T23:26:41.862Z",
+     "updatedAt": "2026-12-09T23:26:41.862Z",
+     "__v": 0
+    },
+    {
+     "_id": "6b19e3b13e0bbbe7b614ecff",
+     "usuario": "6b19e3b13e0bbbe7b614ecee",
+     "tipo": "CONSULTA",
+     "titulo": "Consulta agendada",
+     "mensagem": "Sua consulta com Dra. Helena Costa foi agendada para 16/12/2026, 09:00.",
+     "lida": false,
+     "consulta": "6b19e3b13e0bbbe7b614ecf9",
+     "createdAt": "2026-12-09T23:26:41.836Z",
+     "updatedAt": "2026-12-09T23:26:41.836Z",
+     "__v": 0
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 20:26:48",
+   "perfil": "pac.teste.mxgrc4np265@medagenda.dev",
+   "metodo": "GET",
+   "rota": "/notificacoes",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e3b63e0bbbe7b614ed43",
+     "usuario": "6b19e3b13e0bbbe7b614ecee",
+     "tipo": "CANCELAMENTO",
+     "titulo": "Consulta cancelada",
+     "mensagem": "A consulta de 16/12/2026, 10:00 com Dra. Helena Costa foi cancelada.",
+     "lida": false,
+     "consulta": "6b19e3b13e0bbbe7b614ed0a",
+     "createdAt": "2026-12-09T23:26:46.847Z",
+     "updatedAt": "2026-12-09T23:26:46.847Z",
+     "__v": 0
+    },
+    {
+     "_id": "6b19e3b43e0bbbe7b614ed2c",
+     "usuario": "6b19e3b13e0bbbe7b614ecee",
+     "tipo": "CONSULTA",
+     "titulo": "Consulta confirmada",
+     "mensagem": "Sua consulta de 16/12/2026, 09:00 com Dra. Helena Costa foi confirmada.",
+     "lida": false,
+     "consulta": "6b19e3b13e0bbbe7b614ecf9",
+     "createdAt": "2026-12-09T23:26:44.322Z",
+     "updatedAt": "2026-12-09T23:26:44.322Z",
+     "__v": 0
+    },
+    {
+     "_id": "6b19e3b13e0bbbe7b614ed10",
+     "usuario": "6b19e3b13e0bbbe7b614ecee",
+     "tipo": "CONSULTA",
+     "titulo": "Consulta agendada",
+     "mensagem": "Sua consulta com Dra. Helena Costa foi agendada para 16/12/2026, 10:00.",
+     "lida": false,
+     "consulta": "6b19e3b13e0bbbe7b614ed0a",
+     "createdAt": "2026-12-09T23:26:41.862Z",
+     "updatedAt": "2026-12-09T23:26:41.862Z",
+     "__v": 0
+    },
+    {
+     "_id": "6b19e3b13e0bbbe7b614ecff",
+     "usuario": "6b19e3b13e0bbbe7b614ecee",
+     "tipo": "CONSULTA",
+     "titulo": "Consulta agendada",
+     "mensagem": "Sua consulta com Dra. Helena Costa foi agendada para 16/12/2026, 09:00.",
+     "lida": false,
+     "consulta": "6b19e3b13e0bbbe7b614ecf9",
+     "createdAt": "2026-12-09T23:26:41.836Z",
+     "updatedAt": "2026-12-09T23:26:41.836Z",
+     "__v": 0
+    }
+   ]
+  }
+ ]
+}

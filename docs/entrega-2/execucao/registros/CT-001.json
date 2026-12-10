@@ -1,0 +1,387 @@
+{
+ "id": "CT-001",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "admin@medagenda.dev: painel “Olá, Administrador”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "joana.lima@medagenda.dev: painel “Olá, Joana”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "helena.costa@medagenda.dev: painel “Olá, Helena”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "ricardo.alves@medagenda.dev: painel “Olá, Ricardo”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "marina.duarte@medagenda.dev: painel “Olá, Marina”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "ana.souza@email.dev: painel “Olá, Ana”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "carlos.lima@email.dev: painel “Olá, Carlos”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "fernanda.rocha@email.dev: painel “Olá, Fernanda”, API 200 sem campo de senha"
+  },
+  {
+   "passou": true,
+   "texto": "luiza.costa@email.dev: painel “Olá, Luíza”, API 200 sem campo de senha"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:18:46",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "admin@medagenda.dev",
+    "senha": "Admin@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b7655b",
+     "nome": "Administrador do Sistema",
+     "email": "admin@medagenda.dev",
+     "perfil": "ADMIN",
+     "telefone": "(83) 3333-0000",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-09T23:18:42.088Z",
+     "updatedAt": "2026-12-09T23:18:42.088Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:18:48",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "joana.lima@medagenda.dev",
+    "senha": "Secretaria@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b76563",
+     "nome": "Joana Lima",
+     "email": "joana.lima@medagenda.dev",
+     "perfil": "SECRETARIA",
+     "telefone": "(83) 98822-3001",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-09T23:18:42.549Z",
+     "updatedAt": "2026-12-09T23:18:42.549Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:18:50",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "helena.costa@medagenda.dev",
+    "senha": "Medico@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b7655d",
+     "nome": "Dra. Helena Costa",
+     "email": "helena.costa@medagenda.dev",
+     "perfil": "MEDICO",
+     "telefone": "(83) 98811-2001",
+     "ativo": true,
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ],
+     "createdAt": "2026-12-09T23:18:42.316Z",
+     "updatedAt": "2026-12-09T23:18:42.316Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:18:52",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "ricardo.alves@medagenda.dev",
+    "senha": "Medico@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b7655f",
+     "nome": "Dr. Ricardo Alves",
+     "email": "ricardo.alves@medagenda.dev",
+     "perfil": "MEDICO",
+     "telefone": "(83) 98811-2002",
+     "ativo": true,
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ],
+     "createdAt": "2026-12-09T23:18:42.335Z",
+     "updatedAt": "2026-12-09T23:18:42.335Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:18:54",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "marina.duarte@medagenda.dev",
+    "senha": "Medico@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b76561",
+     "nome": "Dra. Marina Duarte",
+     "email": "marina.duarte@medagenda.dev",
+     "perfil": "MEDICO",
+     "telefone": "(83) 98811-2003",
+     "ativo": true,
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ],
+     "createdAt": "2026-12-09T23:18:42.341Z",
+     "updatedAt": "2026-12-09T23:18:42.341Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:18:56",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "ana.souza@email.dev",
+    "senha": "Paciente@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b76569",
+     "nome": "Ana Beatriz Souza",
+     "email": "ana.souza@email.dev",
+     "perfil": "PACIENTE",
+     "telefone": "(83) 99901-1001",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "paciente": "6b19e1d2265c368784b76567",
+     "agenda": [],
+     "createdAt": "2026-12-09T23:18:42.733Z",
+     "updatedAt": "2026-12-09T23:18:42.733Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:18:58",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "carlos.lima@email.dev",
+    "senha": "Paciente@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b7656d",
+     "nome": "Carlos Eduardo Lima",
+     "email": "carlos.lima@email.dev",
+     "perfil": "PACIENTE",
+     "telefone": "(83) 99901-1002",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "paciente": "6b19e1d2265c368784b7656b",
+     "agenda": [],
+     "createdAt": "2026-12-09T23:18:42.740Z",
+     "updatedAt": "2026-12-09T23:18:42.740Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:00",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "fernanda.rocha@email.dev",
+    "senha": "Paciente@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b76571",
+     "nome": "Fernanda Rocha Alves",
+     "email": "fernanda.rocha@email.dev",
+     "perfil": "PACIENTE",
+     "telefone": "(83) 99901-1003",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "paciente": "6b19e1d2265c368784b7656f",
+     "agenda": [],
+     "createdAt": "2026-12-09T23:18:42.747Z",
+     "updatedAt": "2026-12-09T23:18:42.747Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:02",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "luiza.costa@email.dev",
+    "senha": "Paciente@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e1d2265c368784b76575",
+     "nome": "Luíza Martins Costa",
+     "email": "luiza.costa@email.dev",
+     "perfil": "PACIENTE",
+     "telefone": "(83) 99901-1004",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "paciente": "6b19e1d2265c368784b76573",
+     "agenda": [],
+     "createdAt": "2026-12-09T23:18:42.754Z",
+     "updatedAt": "2026-12-09T23:18:42.754Z"
+    }
+   }
+  }
+ ]
+}

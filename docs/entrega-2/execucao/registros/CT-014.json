@@ -1,0 +1,185 @@
+{
+ "id": "CT-014",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "senha atual errada: 400 “Senha atual incorreta”"
+  },
+  {
+   "passou": false,
+   "texto": "nova senha “12345678”: 204 (esperado 400)"
+  },
+  {
+   "passou": false,
+   "texto": "nova senha “abc”: 204 (esperado 400)"
+  },
+  {
+   "passou": true,
+   "texto": "nova senha Forte@2026: 204"
+  },
+  {
+   "passou": true,
+   "texto": "login com a senha anterior: 401"
+  },
+  {
+   "passou": true,
+   "texto": "login com Forte@2026: 200"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:11:40",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsxzdo25",
+    "cpf": "250.076.426-57",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsxzdo25",
+    "cpf": "250.076.426-57",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee3c3e0bbbe7b6157648",
+    "createdAt": "2026-12-10T00:11:40.871Z",
+    "updatedAt": "2026-12-10T00:11:40.871Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:41",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Paciente Teste mxgsxzdo25",
+    "email": "pac.teste.mxgsxzgp27@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "PACIENTE",
+    "pacienteId": "6b19ee3c3e0bbbe7b6157648"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsxzdo25",
+    "email": "pac.teste.mxgsxzgp27@medagenda.dev",
+    "perfil": "PACIENTE",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "paciente": "6b19ee3c3e0bbbe7b6157648",
+    "_id": "6b19ee3c3e0bbbe7b615764d",
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:40.997Z",
+    "updatedAt": "2026-12-10T00:11:40.997Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:41",
+   "perfil": "pac.teste.mxgsxzgp27@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/perfil/senha",
+   "corpo": {
+    "senhaAtual": "Errada@2026",
+    "novaSenha": "Forte@2026"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Senha atual incorreta"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:41",
+   "perfil": "pac.teste.mxgsxzgp27@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/perfil/senha",
+   "corpo": {
+    "senhaAtual": "Senha@2026",
+    "novaSenha": "12345678"
+   },
+   "status": 204,
+   "resposta": null
+  },
+  {
+   "quando": "09/12/2026, 21:11:42",
+   "perfil": "pac.teste.mxgsxzgp27@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/perfil/senha",
+   "corpo": {
+    "senhaAtual": "12345678",
+    "novaSenha": "abc"
+   },
+   "status": 204,
+   "resposta": null
+  },
+  {
+   "quando": "09/12/2026, 21:11:42",
+   "perfil": "pac.teste.mxgsxzgp27@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/perfil/senha",
+   "corpo": {
+    "senhaAtual": "abc",
+    "novaSenha": "Forte@2026"
+   },
+   "status": 204,
+   "resposta": null
+  },
+  {
+   "quando": "09/12/2026, 21:11:42",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "pac.teste.mxgsxzgp27@medagenda.dev",
+    "senha": "Senha@2026"
+   },
+   "status": 401,
+   "resposta": {
+    "erro": "E-mail ou senha inválidos"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:42",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "pac.teste.mxgsxzgp27@medagenda.dev",
+    "senha": "Forte@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19ee3c3e0bbbe7b615764d",
+     "nome": "Paciente Teste mxgsxzdo25",
+     "email": "pac.teste.mxgsxzgp27@medagenda.dev",
+     "perfil": "PACIENTE",
+     "telefone": "",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "paciente": "6b19ee3c3e0bbbe7b6157648",
+     "agenda": [],
+     "createdAt": "2026-12-10T00:11:40.997Z",
+     "updatedAt": "2026-12-10T00:11:42.566Z"
+    }
+   }
+  }
+ ]
+}

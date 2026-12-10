@@ -1,0 +1,53 @@
+{
+ "id": "CT-019",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "cadastro pela tela: 201"
+  },
+  {
+   "passou": true,
+   "texto": "convênio: Particular"
+  },
+  {
+   "passou": true,
+   "texto": "API sem o campo convênio: Particular"
+  },
+  {
+   "passou": true,
+   "texto": "ficha encontrada na busca por nome"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:20:27",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgr43mt57",
+    "cpf": "242.698.158-09",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgr43mt57",
+    "cpf": "242.698.158-09",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19e23b3e0bbbe7b614dde4",
+    "createdAt": "2026-12-09T23:20:27.118Z",
+    "updatedAt": "2026-12-09T23:20:27.118Z",
+    "__v": 0
+   }
+  }
+ ]
+}

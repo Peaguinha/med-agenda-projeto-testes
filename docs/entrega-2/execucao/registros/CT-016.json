@@ -1,0 +1,651 @@
+{
+ "id": "CT-016",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "duração 15: 201"
+  },
+  {
+   "passou": true,
+   "texto": "duração 20: 201"
+  },
+  {
+   "passou": true,
+   "texto": "duração 30: 201"
+  },
+  {
+   "passou": true,
+   "texto": "duração 40: 201"
+  },
+  {
+   "passou": true,
+   "texto": "duração 60: 201"
+  },
+  {
+   "passou": true,
+   "texto": "duração 10: 400"
+  },
+  {
+   "passou": true,
+   "texto": "duração 25: 400"
+  },
+  {
+   "passou": true,
+   "texto": "duração 45: 400"
+  },
+  {
+   "passou": true,
+   "texto": "duração 90: 400"
+  },
+  {
+   "passou": true,
+   "texto": "valor 0,00: 400"
+  },
+  {
+   "passou": true,
+   "texto": "valor 0,01: 201"
+  },
+  {
+   "passou": true,
+   "texto": "CRM “CRM/PB 12345”: 201"
+  },
+  {
+   "passou": true,
+   "texto": "CRM “CRM PB 12345”: 400"
+  },
+  {
+   "passou": true,
+   "texto": "CRM “12345”: 400"
+  },
+  {
+   "passou": true,
+   "texto": "agenda vazia: 400"
+  },
+  {
+   "passou": true,
+   "texto": "bloco 14:00–12:00: 400"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:20:01",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3k0n40@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3k0n40@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19e2213e0bbbe7b614dd7c",
+    "createdAt": "2026-12-09T23:20:01.775Z",
+    "updatedAt": "2026-12-09T23:20:01.775Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:01",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3k6p41@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 20,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3k6p41@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 20,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19e2213e0bbbe7b614dd7f",
+    "createdAt": "2026-12-09T23:20:01.881Z",
+    "updatedAt": "2026-12-09T23:20:01.881Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3k9n42@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3k9n42@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19e2223e0bbbe7b614dd82",
+    "createdAt": "2026-12-09T23:20:02.014Z",
+    "updatedAt": "2026-12-09T23:20:02.014Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kdc43@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 40,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kdc43@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 40,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19e2223e0bbbe7b614dd85",
+    "createdAt": "2026-12-09T23:20:02.121Z",
+    "updatedAt": "2026-12-09T23:20:02.121Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kgc44@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 60,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kgc44@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 60,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19e2223e0bbbe7b614dd88",
+    "createdAt": "2026-12-09T23:20:02.232Z",
+    "updatedAt": "2026-12-09T23:20:02.232Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kjf45@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 10,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "duracaoConsulta: 15, 20, 30, 40 ou 60 minutos"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kjk46@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 25,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "duracaoConsulta: 15, 20, 30, 40 ou 60 minutos"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kjp47@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 45,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "duracaoConsulta: 15, 20, 30, 40 ou 60 minutos"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kju48@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 90,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "duracaoConsulta: 15, 20, 30, 40 ou 60 minutos"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kjz49@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "valorConsulta: maior que zero"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kk550@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 0.01,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kk550@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 0.01,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19e2223e0bbbe7b614dd8b",
+    "createdAt": "2026-12-09T23:20:02.366Z",
+    "updatedAt": "2026-12-09T23:20:02.366Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3ko551@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3ko551@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19e2223e0bbbe7b614dd8e",
+    "createdAt": "2026-12-09T23:20:02.508Z",
+    "updatedAt": "2026-12-09T23:20:02.508Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kr252@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "crm: formato CRM/UF 12345"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kr753@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "crm: formato CRM/UF 12345"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3krd54@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": []
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "agenda: informe ao menos um período de atendimento"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:02",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Médico Teste",
+    "email": "m.mxgr3kri55@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 12345",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "14:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "agenda[0]: horário inválido"
+    ]
+   }
+  }
+ ]
+}

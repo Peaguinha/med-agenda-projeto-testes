@@ -1,0 +1,67 @@
+{
+ "id": "CT-003",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "tela, email vazio: envio bloqueado pelo navegador com “Please fill out this field.” junto ao campo"
+  },
+  {
+   "passou": true,
+   "texto": "tela, senha vazio: envio bloqueado pelo navegador com “Please fill out this field.” junto ao campo"
+  },
+  {
+   "passou": true,
+   "texto": "API, corpo vazio (“Informe e-mail e senha”): 400"
+  },
+  {
+   "passou": true,
+   "texto": "API, e-mail vazio (“Informe e-mail e senha”): 400"
+  },
+  {
+   "passou": true,
+   "texto": "API, senha vazia (“Informe e-mail e senha”): 400"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:19:16",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {},
+   "status": 400,
+   "resposta": {
+    "erro": "Informe e-mail e senha"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:16",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "",
+    "senha": "x"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Informe e-mail e senha"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:16",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "joana.lima@medagenda.dev",
+    "senha": ""
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Informe e-mail e senha"
+   }
+  }
+ ]
+}

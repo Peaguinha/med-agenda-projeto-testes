@@ -1,0 +1,119 @@
+{
+ "id": "CT-013",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "redefinir para abc12345: 400"
+  },
+  {
+   "passou": true,
+   "texto": "redefinir para Nova@2026: 204"
+  },
+  {
+   "passou": true,
+   "texto": "login com a senha antiga: 401"
+  },
+  {
+   "passou": true,
+   "texto": "login com a nova senha: 200"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:19:52",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Rita Teste",
+    "email": "sec.teste.mxgr3crw35@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "SECRETARIA"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Rita Teste",
+    "email": "sec.teste.mxgr3crw35@medagenda.dev",
+    "perfil": "SECRETARIA",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "_id": "6b19e2183e0bbbe7b614dd59",
+    "agenda": [],
+    "createdAt": "2026-12-09T23:19:52.387Z",
+    "updatedAt": "2026-12-09T23:19:52.387Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:52",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios/6b19e2183e0bbbe7b614dd59/senha",
+   "corpo": {
+    "novaSenha": "abc12345"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Senha fraca: mínimo de 8 caracteres, com maiúscula, minúscula e número"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:52",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios/6b19e2183e0bbbe7b614dd59/senha",
+   "corpo": {
+    "novaSenha": "Nova@2026"
+   },
+   "status": 204,
+   "resposta": null
+  },
+  {
+   "quando": "09/12/2026, 20:19:52",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "sec.teste.mxgr3crw35@medagenda.dev",
+    "senha": "Senha@2026"
+   },
+   "status": 401,
+   "resposta": {
+    "erro": "E-mail ou senha inválidos"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:52",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "sec.teste.mxgr3crw35@medagenda.dev",
+    "senha": "Nova@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e2183e0bbbe7b614dd59",
+     "nome": "Rita Teste",
+     "email": "sec.teste.mxgr3crw35@medagenda.dev",
+     "perfil": "SECRETARIA",
+     "telefone": "",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-09T23:19:52.387Z",
+     "updatedAt": "2026-12-09T23:19:52.525Z"
+    }
+   }
+  }
+ ]
+}

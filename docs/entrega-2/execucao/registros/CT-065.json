@@ -1,0 +1,200 @@
+{
+ "id": "CT-065",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "“estou com dor no peito”: orientação do SAMU (192)"
+  },
+  {
+   "passou": false,
+   "texto": "“DOR NO PEITO”: “Não entendi. Posso ajudar com: próxima consul…”"
+  },
+  {
+   "passou": true,
+   "texto": "“Sinto falta de ar”: orientação do SAMU (192)"
+  },
+  {
+   "passou": true,
+   "texto": "“tive um desmaio”: orientação do SAMU (192)"
+  },
+  {
+   "passou": true,
+   "texto": "“está com sangramento”: orientação do SAMU (192)"
+  },
+  {
+   "passou": true,
+   "texto": "“ele teve uma convulsão”: orientação do SAMU (192)"
+  },
+  {
+   "passou": false,
+   "texto": "“CONVULSÃO”: “Não entendi. Posso ajudar com: próxima consul…”"
+  },
+  {
+   "passou": true,
+   "texto": "“convulsao”: orientação do SAMU (192)"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "estou com dor no peito"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1613e0bbbe7b6157b4f",
+    "createdAt": "2026-12-10T00:25:05.399Z",
+    "updatedAt": "2026-12-10T00:25:05.399Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "DOR NO PEITO"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+    "_id": "6b19f1613e0bbbe7b6157b53",
+    "createdAt": "2026-12-10T00:25:05.409Z",
+    "updatedAt": "2026-12-10T00:25:05.409Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Sinto falta de ar"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1613e0bbbe7b6157b57",
+    "createdAt": "2026-12-10T00:25:05.416Z",
+    "updatedAt": "2026-12-10T00:25:05.416Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "tive um desmaio"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1613e0bbbe7b6157b5b",
+    "createdAt": "2026-12-10T00:25:05.425Z",
+    "updatedAt": "2026-12-10T00:25:05.425Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "está com sangramento"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1613e0bbbe7b6157b5f",
+    "createdAt": "2026-12-10T00:25:05.435Z",
+    "updatedAt": "2026-12-10T00:25:05.435Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "ele teve uma convulsão"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1613e0bbbe7b6157b63",
+    "createdAt": "2026-12-10T00:25:05.442Z",
+    "updatedAt": "2026-12-10T00:25:05.442Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "CONVULSÃO"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+    "_id": "6b19f1613e0bbbe7b6157b67",
+    "createdAt": "2026-12-10T00:25:05.451Z",
+    "updatedAt": "2026-12-10T00:25:05.451Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:05",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "convulsao"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f160a35d44e1206e3ac6",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1613e0bbbe7b6157b6b",
+    "createdAt": "2026-12-10T00:25:05.461Z",
+    "updatedAt": "2026-12-10T00:25:05.461Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:06",
+   "perfil": "ana",
+   "metodo": "DELETE",
+   "rota": "/chat",
+   "status": 204,
+   "resposta": null
+  }
+ ]
+}

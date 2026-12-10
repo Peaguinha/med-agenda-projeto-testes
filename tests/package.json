@@ -1,0 +1,13 @@
+{
+  "name": "medagenda-testes",
+  "private": true,
+  "description": "Execução dos casos de teste da Entrega 2 contra o MedAgenda local",
+  "scripts": {
+    "casos": "node execucao/executar.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "pdf-parse": "1.1.1",
+    "playwright": "1.49.1"
+  }
+}

@@ -1,0 +1,97 @@
+
+== 0-2 min, 50 usuarios: n=2742 media=21 p95=60 erros=0.00% vazao=22.9/s
+   01 Login                           n=    53 med=    199 p95=   405 err=  0.00%
+   02 Painel inicial                  n=   559 med=     33 p95=    89 err=  0.00%
+   03 Notificações não lidas          n=   547 med=     14 p95=    33 err=  0.00%
+   04 Médicos ativos                  n=   537 med=     12 p95=    24 err=  0.00%
+   05 Horários livres (RNF03)         n=   526 med=     15 p95=    27 err=  0.00%
+   06 Agenda do dia (RNF03)           n=   520 med=     14 p95=    25 err=  0.00%
+   codigos []
+
+== 2-4 min, 100 usuarios: n=5732 media=19 p95=54 erros=0.00% vazao=47.8/s
+   01 Login                           n=    50 med=    181 p95=   431 err=  0.00%
+   02 Painel inicial                  n=  1157 med=     29 p95=    62 err=  0.00%
+   03 Notificações não lidas          n=  1143 med=     12 p95=    29 err=  0.00%
+   04 Médicos ativos                  n=  1138 med=     13 p95=    27 err=  0.00%
+   05 Horários livres (RNF03)         n=  1129 med=     17 p95=    41 err=  0.00%
+   06 Agenda do dia (RNF03)           n=  1115 med=     16 p95=    51 err=  0.00%
+   codigos []
+
+== 4-6 min, 200 usuarios: n=11204 media=64 p95=354 erros=0.00% vazao=93.4/s
+   01 Login                           n=   101 med=    718 p95=  2037 err=  0.00%
+   02 Painel inicial                  n=  2255 med=    106 p95=   655 err=  0.00%
+   03 Notificações não lidas          n=  2249 med=     43 p95=   270 err=  0.00%
+   04 Médicos ativos                  n=  2227 med=     40 p95=   235 err=  0.00%
+   05 Horários livres (RNF03)         n=  2195 med=     56 p95=   348 err=  0.00%
+   06 Agenda do dia (RNF03)           n=  2177 med=     45 p95=   265 err=  0.00%
+   codigos []
+
+== 6-8 min, 400 usuarios: n=16027 media=896 p95=1674 erros=4.50% vazao=133.6/s
+   01 Login                           n=   197 med=  15113 p95= 30002 err= 11.17%
+   02 Painel inicial                  n=  3249 med=   1132 p95=  2187 err=  4.43%
+   03 Notificações não lidas          n=  3195 med=    573 p95=   783 err=  4.60%
+   04 Médicos ativos                  n=  3152 med=    622 p95=   906 err=  4.44%
+   05 Horários livres (RNF03)         n=  3134 med=    642 p95=  1146 err=  4.50%
+   06 Agenda do dia (RNF03)           n=  3100 med=    613 p95=   944 err=  4.10%
+   codigos [('401', 618), ('Non HTTP response code: java.net.SocketTimeoutException', 88), ('404', 15)]
+
+== 8-10 min, 600 usuarios: n=17294 media=2121 p95=14542 erros=18.87% vazao=144.1/s
+   01 Login                           n=   200 med=  22187 p95= 30016 err= 50.50%
+   02 Painel inicial                  n=  3491 med=   2701 p95= 20327 err= 18.53%
+   03 Notificações não lidas          n=  3463 med=   1645 p95= 10597 err= 18.91%
+   04 Médicos ativos                  n=  3441 med=   1672 p95= 11602 err= 18.37%
+   05 Horários livres (RNF03)         n=  3385 med=   1705 p95= 10511 err= 19.11%
+   06 Agenda do dia (RNF03)           n=  3314 med=   1687 p95= 10823 err= 17.56%
+   codigos [('401', 2902), ('Non HTTP response code: java.net.SocketTimeoutException', 315), ('404', 47)]
+
+== 10-12 min, 800 usuarios: n=20346 media=2559 p95=26909 erros=34.14% vazao=169.6/s
+   01 Login                           n=   199 med=  27216 p95= 30003 err= 75.88%
+   02 Painel inicial                  n=  4129 med=   3387 p95= 30001 err= 34.08%
+   03 Notificações não lidas          n=  4072 med=   2406 p95= 25554 err= 34.18%
+   04 Médicos ativos                  n=  4020 med=   1957 p95= 13566 err= 33.71%
+   05 Horários livres (RNF03)         n=  3963 med=   1891 p95=  9536 err= 34.27%
+   06 Agenda do dia (RNF03)           n=  3963 med=   1892 p95= 12441 err= 32.40%
+   codigos [('401', 5952), ('Non HTTP response code: java.net.SocketTimeoutException', 926), ('404', 69)]
+
+== 12-15 min, 50 usuarios: n=4416 media=11 p95=21 erros=0.00% vazao=24.5/s
+   02 Painel inicial                  n=   885 med=     17 p95=    26 err=  0.00%
+   03 Notificações não lidas          n=   877 med=      7 p95=    11 err=  0.00%
+   04 Médicos ativos                  n=   882 med=     10 p95=    11 err=  0.00%
+   05 Horários livres (RNF03)         n=   884 med=      9 p95=    15 err=  0.00%
+   06 Agenda do dia (RNF03)           n=   888 med=     10 p95=    15 err=  0.00%
+   codigos []
+
+ultimos 3 min (recuperacao), de 30 em 30 s
+690 6418 4955 34.59% 800
+720 723 22 0.00% 257
+750 745 21 0.00% 50
+780 748 19 0.00% 50
+810 753 19 0.00% 50
+840 755 21 0.00% 50
+870 692 21 0.00% 50
+
+total 77761 erros 10932
+1943 ('03 Notificações não lidas', '401', 'Test failed: code expected to equal /\n\n****** received  : [[[401]]]\n\n****** comp')
+1935 ('04 Médicos ativos', '401', 'Test failed: code expected to equal /\n\n****** received  : [[[401]]]\n\n****** comp')
+1920 ('02 Painel inicial', '401', 'Test failed: code expected to equal /\n\n****** received  : [[[401]]]\n\n****** comp')
+1855 ('05 Horários livres (RNF03)', '401', 'Test failed: code expected to equal /\n\n****** received  : [[[401]]]\n\n****** comp')
+1819 ('06 Agenda do dia (RNF03)', '401', 'Test failed: code expected to equal /\n\n****** received  : [[[401]]]\n\n****** comp')
+278 ('02 Painel inicial', 'Non HTTP response code: java.net.SocketTimeoutExce', 'Test failed: code expected to equal /\n\n****** received  : [[[Non HTTP response c')
+274 ('01 Login', 'Non HTTP response code: java.net.SocketTimeoutExce', 'Test failed: code expected to equal /\n\n****** received  : [[[Non HTTP response c')
+251 ('03 Notificações não lidas', 'Non HTTP response code: java.net.SocketTimeoutExce', 'Test failed: code expected to equal /\n\n****** received  : [[[Non HTTP response c')
+192 ('04 Médicos ativos', 'Non HTTP response code: java.net.SocketTimeoutExce', 'Test failed: code expected to equal /\n\n****** received  : [[[Non HTTP response c')
+174 ('06 Agenda do dia (RNF03)', 'Non HTTP response code: java.net.SocketTimeoutExce', 'Test failed: code expected to equal /\n\n****** received  : [[[Non HTTP response c')
+primeiro erro em s 377.303 usuarios 400
+threads 800 login falhou 274
+erros de threads sem token 9984 de 10932
+erros de threads com token 948 Counter({'Non HTTP response code: java.net.SocketTimeoutExce': 817, '404': 131})
+amostras com token 67777 erro % com token 1.398704575298405
+logins 800
+0-2 min | maquina cpu med 40% max 73% mem livre min 765 MB | api cpu med 26% max 79% mem 160.4MiB  | mongo cpu med 27% max 103% mem 296.5MiB 
+2-4 min | maquina cpu med 41% max 71% mem livre min 797 MB | api cpu med 38% max 68% mem 161.3MiB  | mongo cpu med 28% max 119% mem 297MiB 
+4-6 min | maquina cpu med 39% max 57% mem livre min 771 MB | api cpu med 68% max 108% mem 173.7MiB  | mongo cpu med 35% max 114% mem 304MiB 
+6-8 min | maquina cpu med 54% max 91% mem livre min 556 MB | api cpu med 99% max 108% mem 194.6MiB  | mongo cpu med 45% max 118% mem 316.4MiB 
+8-10 min | maquina cpu med 51% max 66% mem livre min 760 MB | api cpu med 101% max 110% mem 205.7MiB  | mongo cpu med 43% max 125% mem 319.6MiB 
+10-12 min | maquina cpu med 52% max 72% mem livre min 768 MB | api cpu med 101% max 113% mem 206.6MiB  | mongo cpu med 38% max 140% mem 321.8MiB 
+12-14 min | maquina cpu med 28% max 42% mem livre min 852 MB | api cpu med 20% max 100% mem 170.7MiB  | mongo cpu med 28% max 136% mem 321.4MiB 
+14-16 min | maquina cpu med 28% max 57% mem livre min 1125 MB | api cpu med 13% max 35% mem 127.7MiB  | mongo cpu med 21% max 88% mem 321.6MiB 

@@ -1,0 +1,23 @@
+{
+ "id": "CT-073",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "receita R$ 17.150,00 na tela e no PDF"
+  },
+  {
+   "passou": true,
+   "texto": "atendimentos 68 no PDF"
+  },
+  {
+   "passou": true,
+   "texto": "ticket médio R$ 252,21 no PDF"
+  },
+  {
+   "passou": true,
+   "texto": "6 de 6 linhas das quebras por médico e convênio iguais"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

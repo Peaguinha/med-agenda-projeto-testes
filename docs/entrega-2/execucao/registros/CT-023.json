@@ -1,0 +1,91 @@
+{
+ "id": "CT-023",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "(83) 99999-9999: 201"
+  },
+  {
+   "passou": true,
+   "texto": "99999-9999 (sem DDD): 400"
+  },
+  {
+   "passou": true,
+   "texto": "(83) 9999A-9999: 400"
+  },
+  {
+   "passou": true,
+   "texto": "mensagem mostra o formato esperado"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:20:37",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgr4byw84",
+    "cpf": "243.778.485-34",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-9999"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgr4byw84",
+    "cpf": "243.778.485-34",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-9999",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19e2453e0bbbe7b614de05",
+    "createdAt": "2026-12-09T23:20:37.896Z",
+    "updatedAt": "2026-12-09T23:20:37.896Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:37",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgr4c2186",
+    "cpf": "243.789.787-92",
+    "dataNascimento": "2000-01-01",
+    "telefone": "99999-9999"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "telefone: formato (83) 99999-9999"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:20:37",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgr4c2788",
+    "cpf": "243.790.389-55",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 9999A-9999"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "telefone: formato (83) 99999-9999"
+    ]
+   }
+  }
+ ]
+}

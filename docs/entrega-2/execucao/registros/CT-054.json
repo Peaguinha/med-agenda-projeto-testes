@@ -1,0 +1,486 @@
+{
+ "id": "CT-054",
+ "verificacoes": [
+  {
+   "passou": false,
+   "texto": "atestadoDias = -1: 200 (esperado 400)"
+  },
+  {
+   "passou": true,
+   "texto": "atestadoDias = 0: 200"
+  },
+  {
+   "passou": true,
+   "texto": "atestadoDias = 15: 200"
+  },
+  {
+   "passou": true,
+   "texto": "atestadoDias = 16: 400"
+  },
+  {
+   "passou": true,
+   "texto": "atestadoDias = 2.5: 400"
+  },
+  {
+   "passou": true,
+   "texto": "atestadoDias = abc: 400"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:12:38",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Dr. Teste mxgsz80399",
+    "email": "med.teste.mxgsz80398@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 55555",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 0,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 1,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 6,
+      "inicio": "00:00",
+      "fim": "23:59"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Dr. Teste mxgsz80399",
+    "email": "med.teste.mxgsz80398@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 55555",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 0,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 1,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 6,
+      "inicio": "00:00",
+      "fim": "23:59"
+     }
+    ],
+    "_id": "6b19ee763e0bbbe7b6157a2f",
+    "createdAt": "2026-12-10T00:12:38.789Z",
+    "updatedAt": "2026-12-10T00:12:38.789Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:38",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsz85l100",
+    "cpf": "255.879.301-22",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsz85l100",
+    "cpf": "255.879.301-22",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee763e0bbbe7b6157a31",
+    "createdAt": "2026-12-10T00:12:38.796Z",
+    "updatedAt": "2026-12-10T00:12:38.796Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:38",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19ee763e0bbbe7b6157a31",
+    "medicoId": "6b19ee763e0bbbe7b6157a2f",
+    "inicio": "2026-12-10T00:15:38.799Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19ee763e0bbbe7b6157a38",
+    "paciente": {
+     "_id": "6b19ee763e0bbbe7b6157a31",
+     "nome": "Paciente Teste mxgsz85l100",
+     "cpf": "255.879.301-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee763e0bbbe7b6157a2f",
+     "nome": "Dr. Teste mxgsz80399",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:38.799Z",
+    "fim": "2026-12-10T00:30:38.799Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee76aaa0717e441e147f",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:38.901Z",
+    "updatedAt": "2026-12-10T00:12:38.901Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:38",
+   "perfil": "sec",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/confirmar",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee763e0bbbe7b6157a38",
+    "paciente": {
+     "_id": "6b19ee763e0bbbe7b6157a31",
+     "nome": "Paciente Teste mxgsz85l100",
+     "cpf": "255.879.301-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee763e0bbbe7b6157a2f",
+     "nome": "Dr. Teste mxgsz80399",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:38.799Z",
+    "fim": "2026-12-10T00:30:38.799Z",
+    "tipo": "PRIMEIRA",
+    "status": "CONFIRMADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee76aaa0717e441e147f",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:38.901Z",
+    "updatedAt": "2026-12-10T00:12:38.943Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:39",
+   "perfil": "med.teste.mxgsz80398@medagenda.dev",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/iniciar",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee763e0bbbe7b6157a38",
+    "paciente": {
+     "_id": "6b19ee763e0bbbe7b6157a31",
+     "nome": "Paciente Teste mxgsz85l100",
+     "cpf": "255.879.301-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee763e0bbbe7b6157a2f",
+     "nome": "Dr. Teste mxgsz80399",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:38.799Z",
+    "fim": "2026-12-10T00:30:38.799Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee76aaa0717e441e147f",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:38.901Z",
+    "updatedAt": "2026-12-10T00:12:39.069Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:39",
+   "perfil": "med.teste.mxgsz80398@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "atestadoDias": -1
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee763e0bbbe7b6157a38",
+    "paciente": {
+     "_id": "6b19ee763e0bbbe7b6157a31",
+     "nome": "Paciente Teste mxgsz85l100",
+     "cpf": "255.879.301-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee763e0bbbe7b6157a2f",
+     "nome": "Dr. Teste mxgsz80399",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:38.799Z",
+    "fim": "2026-12-10T00:30:38.799Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee76aaa0717e441e147f",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "",
+     "anamnese": "",
+     "diagnostico": "Resfriado comum",
+     "conduta": "",
+     "prescricao": [],
+     "atestadoDias": -1,
+     "registradoPor": "6b19ee763e0bbbe7b6157a2f",
+     "registradoEm": "2026-12-10T00:12:39.078Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:38.901Z",
+    "updatedAt": "2026-12-10T00:12:39.079Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:39",
+   "perfil": "med.teste.mxgsz80398@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "atestadoDias": 0
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee763e0bbbe7b6157a38",
+    "paciente": {
+     "_id": "6b19ee763e0bbbe7b6157a31",
+     "nome": "Paciente Teste mxgsz85l100",
+     "cpf": "255.879.301-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee763e0bbbe7b6157a2f",
+     "nome": "Dr. Teste mxgsz80399",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:38.799Z",
+    "fim": "2026-12-10T00:30:38.799Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee76aaa0717e441e147f",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "",
+     "anamnese": "",
+     "diagnostico": "Resfriado comum",
+     "conduta": "",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19ee763e0bbbe7b6157a2f",
+     "registradoEm": "2026-12-10T00:12:39.090Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:38.901Z",
+    "updatedAt": "2026-12-10T00:12:39.091Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:39",
+   "perfil": "med.teste.mxgsz80398@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "atestadoDias": 15
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee763e0bbbe7b6157a38",
+    "paciente": {
+     "_id": "6b19ee763e0bbbe7b6157a31",
+     "nome": "Paciente Teste mxgsz85l100",
+     "cpf": "255.879.301-22",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19ee763e0bbbe7b6157a2f",
+     "nome": "Dr. Teste mxgsz80399",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-10T00:15:38.799Z",
+    "fim": "2026-12-10T00:30:38.799Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19ee76aaa0717e441e147f",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "",
+     "anamnese": "",
+     "diagnostico": "Resfriado comum",
+     "conduta": "",
+     "prescricao": [],
+     "atestadoDias": 15,
+     "registradoPor": "6b19ee763e0bbbe7b6157a2f",
+     "registradoEm": "2026-12-10T00:12:39.101Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-10T00:12:38.901Z",
+    "updatedAt": "2026-12-10T00:12:39.101Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:39",
+   "perfil": "med.teste.mxgsz80398@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "atestadoDias": 16
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "atestadoDias: de 0 a 15"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:39",
+   "perfil": "med.teste.mxgsz80398@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "atestadoDias": 2.5
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "atestadoDias: de 0 a 15"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:39",
+   "perfil": "med.teste.mxgsz80398@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19ee763e0bbbe7b6157a38/prontuario",
+   "corpo": {
+    "diagnostico": "Resfriado comum",
+    "atestadoDias": "abc"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "atestadoDias: de 0 a 15"
+   }
+  }
+ ]
+}

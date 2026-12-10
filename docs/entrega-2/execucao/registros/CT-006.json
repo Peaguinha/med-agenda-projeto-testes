@@ -1,0 +1,23 @@
+{
+ "id": "CT-006",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "Sair leva à tela de login"
+  },
+  {
+   "passou": true,
+   "texto": "token no navegador depois de sair: null"
+  },
+  {
+   "passou": true,
+   "texto": "URL /consultas digitada volta para o login"
+  },
+  {
+   "passou": true,
+   "texto": "telas internas visíveis após o botão Voltar: 0"
+  }
+ ],
+ "notas": [],
+ "requisicoes": []
+}

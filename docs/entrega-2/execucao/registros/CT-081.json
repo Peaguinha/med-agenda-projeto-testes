@@ -1,0 +1,152 @@
+{
+ "id": "CT-081",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "GET /usuarios sem senha nem hash"
+  },
+  {
+   "passou": true,
+   "texto": "GET /perfil sem senha nem hash"
+  },
+  {
+   "passou": true,
+   "texto": "login sem senha nem hash"
+  },
+  {
+   "passou": true,
+   "texto": "JSON malformado: 400"
+  },
+  {
+   "passou": true,
+   "texto": "mensagem genérica: “JSON inválido”"
+  },
+  {
+   "passou": true,
+   "texto": "GET /consultas/'{$ne} → 404 “Consulta não encontrada”"
+  },
+  {
+   "passou": true,
+   "texto": "GET /pacientes/123 → 404 “Paciente não encontrado”"
+  },
+  {
+   "passou": true,
+   "texto": "GET /consultas?medicoId=abc → 400 “Dados inválidos”"
+  },
+  {
+   "passou": true,
+   "texto": "GET /pacientes?busca=([ → 200"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/usuarios",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e38b8a2b71e9720d1083\",\"nome\":\"Administrador do Sistema\",\"email\":\"admin@medagenda.dev\",\"perfil\":\"ADMIN\",\"telefone\":\"(83) 3333-0000\",\"ativo\":true,\"crm\":\"\",\"especialidade\":\"\",\"valorConsulta\":0,\"duracaoConsulta\":30,\"agenda\":[],\"createdAt\":\"2026-12-09T23:26:03.191Z\",\"updatedAt\":\"2026-12-09T23:26:03.191Z\"},{\"_id\":\"6b19e38b8a2b71e9720d1087\",\"nome\":\"Dr. Ricardo Alves\",\"email\":\"ricardo.alves@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2002\",\"ativo\":true,\"crm\":\"CRM/PB 20456\",\"especialidade\":\"Cardiologia\",\"valorConsulta\":350,\"duracaoConsulta\":40,\"agenda\":[{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"17:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"17:00\"}],\"createdAt\":\"2026-12-09T23:26:03.361Z\",\"updatedAt\":\"2026-12-09T23:26:03.361Z\"},{\"_id\":\"6b19e38b8a2b71e9720d1085\",\"nome\":\"Dra. Helena Costa\",\"email\":\"helena.costa@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2001\",\"ativo\":true,\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\",\"valorConsulta\":200,\"duracaoConsulta\":30,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":1,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":2,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":3,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":3,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":4,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":5,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":5,\"inicio\":\"14:00\",\"fim\":\"18:00\"}],\"createdAt\":\"2026-12-09T23:26:03.353Z\",\"updatedAt\":\"2026-12-09T23:26:03.353Z\"},{\"_id\":\"6b19e38b8a2b71e9720d1089\",\"nome\":\"Dra. Marina Duarte\",\"email\":\"marina.duarte@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2003\",\"ativo\":true,\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\",\"valorConsulta\":250,\"duracaoConsulta\":20,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"13:00\",\"fim\":\"18:00\"},{\"diaSemana\":3,\"inicio\":\"13:00\",\"fim\":\"18:00\"},{\"diaSemana\":5,\"inicio\":\"13:00\",\"fim\":\"18:00\"}],\"createdAt\":\"2026-12-09T23:26:03.366…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/perfil",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e38b8a2b71e9720d1083",
+    "nome": "Administrador do Sistema",
+    "email": "admin@medagenda.dev",
+    "perfil": "ADMIN",
+    "telefone": "(83) 3333-0000",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "agenda": [],
+    "createdAt": "2026-12-09T23:26:03.191Z",
+    "updatedAt": "2026-12-09T23:26:03.191Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "admin@medagenda.dev",
+    "senha": "Admin@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19e38b8a2b71e9720d1083",
+     "nome": "Administrador do Sistema",
+     "email": "admin@medagenda.dev",
+     "perfil": "ADMIN",
+     "telefone": "(83) 3333-0000",
+     "ativo": true,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-09T23:26:03.191Z",
+     "updatedAt": "2026-12-09T23:26:03.191Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": "{malformado",
+   "status": 400,
+   "resposta": {
+    "erro": "JSON inválido"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/%27%7B%24ne%7D",
+   "status": 404,
+   "resposta": {
+    "erro": "Consulta não encontrada"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes/123",
+   "status": 404,
+   "resposta": {
+    "erro": "Paciente não encontrado"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=abc",
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:26:04",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes?busca=%28%5B",
+   "status": 200,
+   "resposta": []
+  }
+ ]
+}

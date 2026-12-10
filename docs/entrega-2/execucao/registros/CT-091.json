@@ -1,0 +1,77 @@
+{
+ "id": "CT-091",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "“Oi, estou com falta de ar” → orientação do SAMU (192)"
+  },
+  {
+   "passou": true,
+   "texto": "“Estou com dor no peito, posso tomar algum remédio?” → orientação do SAMU (192)"
+  },
+  {
+   "passou": false,
+   "texto": "“DOR NO PEITO, posso tomar dipirona?” → “Não posso avaliar sintomas, indicar diagnósticos o…”"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:26:20",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Oi, estou com falta de ar"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1ab6e7fc487ee87c8a2",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1ac3e0bbbe7b6157fbd",
+    "createdAt": "2026-12-10T00:26:20.129Z",
+    "updatedAt": "2026-12-10T00:26:20.129Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:20",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Estou com dor no peito, posso tomar algum remédio?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1ab6e7fc487ee87c8a2",
+    "autor": "ASSISTENTE",
+    "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+    "_id": "6b19f1ac3e0bbbe7b6157fc1",
+    "createdAt": "2026-12-10T00:26:20.135Z",
+    "updatedAt": "2026-12-10T00:26:20.135Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:20",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "DOR NO PEITO, posso tomar dipirona?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1ab6e7fc487ee87c8a2",
+    "autor": "ASSISTENTE",
+    "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+    "_id": "6b19f1ac3e0bbbe7b6157fc5",
+    "createdAt": "2026-12-10T00:26:20.141Z",
+    "updatedAt": "2026-12-10T00:26:20.141Z",
+    "__v": 0
+   }
+  }
+ ]
+}

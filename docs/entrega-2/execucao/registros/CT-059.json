@@ -1,0 +1,262 @@
+{
+ "id": "CT-059",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "receita de consulta realizada sem prescrição: 404"
+  },
+  {
+   "passou": true,
+   "texto": "receita de consulta agendada: 422"
+  },
+  {
+   "passou": true,
+   "texto": "atestado de consulta realizada sem atestado: 404"
+  },
+  {
+   "passou": true,
+   "texto": "atestado de consulta agendada: 422"
+  },
+  {
+   "passou": true,
+   "texto": "comprovante da realizada: 200"
+  },
+  {
+   "passou": true,
+   "texto": "comprovante da agendada: 200"
+  },
+  {
+   "passou": false,
+   "texto": "tela da consulta sem prescrição: botão “Receita (PDF)” exibido"
+  },
+  {
+   "passou": false,
+   "texto": "tela da consulta sem atestado: botão “Atestado (PDF)” exibido"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19ee80bf0b2bfa0756a236\",\"paciente\":{\"_id\":\"6b19ee80bf0b2bfa0756a21a\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19ee80bf0b2bfa0756a210\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-12T12:30:00.000Z\",\"fim\":\"2026-10-12T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19ee80bf0b2bfa0756a216\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:12:48.684Z\",\"updatedAt\":\"2026-12-10T00:12:48.684Z\"},{\"_id\":\"6b19ee80bf0b2bfa0756a237\",\"paciente\":{\"_id\":\"6b19ee80bf0b2bfa0756a232\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"telefone\":\"(83) 99901-1009\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19ee80bf0b2bfa0756a214\",\"nome\":\"Dra. Marina Duarte\",\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-12T16:40:00.000Z\",\"fim\":\"2026-10-12T17:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19ee80bf0b2bfa0756a216\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:12:48.684Z\",\"updatedAt\":\"2026-12-10T00:12:48.684Z\"},{\"_id\":\"6b19ee80bf0b2bfa0756a23a\",\"paciente\":{\"_id\":\"6b19ee80bf0b2bfa0756a226\",\"nome\":\"Luíza Martins Costa\",\"cpf\":\"123.460.051-00\",\"dataNascimento\":\"1962-01-30T15:00:00.000Z\",\"telefone\":\"(83) 99901-1004\",\"convenio\":\"Particular\",\"alergias\":\"Penicilina\"},\"medico\":{\"_id\":\"6b19ee80bf0b2bfa0756a212\",\"nome\":\"Dr. Ricardo Alves\",\"crm\":\"CRM/PB 20456\",\"especialidade\":\"Cardiologia\"},\"inicio\":\"2026-10-13T11:40:00.000Z\",\"fim\":\"2026-10-13T12:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":350,\"convenio\":\"Particular\",\"criadaPor\":\"6b19ee80bf0b2bfa0756a216\",\"motivoCancelamen…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a236",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee80bf0b2bfa0756a236",
+    "paciente": {
+     "_id": "6b19ee80bf0b2bfa0756a21a",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19ee80bf0b2bfa0756a210",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-10-12T12:30:00.000Z",
+    "fim": "2026-10-12T13:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19ee80bf0b2bfa0756a216",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Febre e dor de garganta",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Faringite viral",
+     "conduta": "Sintomáticos e hidratação",
+     "prescricao": [
+      {
+       "medicamento": "Ibuprofeno 400 mg",
+       "posologia": "1 comprimido de 8/8 h por 3 dias, após as refeições"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19ee80bf0b2bfa0756a210",
+     "registradoEm": "2026-10-12T13:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:12:48.684Z",
+    "updatedAt": "2026-12-10T00:12:48.684Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a238",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee80bf0b2bfa0756a238",
+    "paciente": {
+     "_id": "6b19ee80bf0b2bfa0756a21a",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19ee80bf0b2bfa0756a210",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-10-13T14:00:00.000Z",
+    "fim": "2026-10-13T14:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19ee80bf0b2bfa0756a216",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Tosse e coriza",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Resfriado comum",
+     "conduta": "Repouso, hidratação e lavagem nasal",
+     "prescricao": [
+      {
+       "medicamento": "Soro fisiológico 0,9%",
+       "posologia": "Lavagem nasal 3 vezes ao dia"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19ee80bf0b2bfa0756a210",
+     "registradoEm": "2026-10-13T14:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:12:48.684Z",
+    "updatedAt": "2026-12-10T00:12:48.684Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a23b",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee80bf0b2bfa0756a23b",
+    "paciente": {
+     "_id": "6b19ee80bf0b2bfa0756a21a",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19ee80bf0b2bfa0756a212",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia"
+    },
+    "inicio": "2026-10-13T15:00:00.000Z",
+    "fim": "2026-10-13T15:40:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 350,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19ee80bf0b2bfa0756a216",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Check-up anual",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Paciente hígido",
+     "conduta": "Exames laboratoriais de rotina",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19ee80bf0b2bfa0756a212",
+     "registradoEm": "2026-10-13T15:40:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:12:48.684Z",
+    "updatedAt": "2026-12-10T00:12:48.684Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a23b/receita.pdf",
+   "status": 404,
+   "resposta": {
+    "erro": "Consulta sem prescrição"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a2f1/receita.pdf",
+   "status": 422,
+   "resposta": {
+    "erro": "Documento disponível após a consulta"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a23b/atestado.pdf",
+   "status": 404,
+   "resposta": {
+    "erro": "Consulta sem atestado"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a2f1/atestado.pdf",
+   "status": 422,
+   "resposta": {
+    "erro": "Documento disponível após a consulta"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a23b/comprovante.pdf",
+   "status": 200,
+   "resposta": {
+    "pdf": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nComprovante de agendamento\nPaciente: Ana Beatriz Souza\nCPF: 123.456.700-88\nData da consulta: 13/10/2026, 12:00\nMédico: Dr. Ricardo Alves (Cardiologia)\nTipo: Primeira consulta\nSituação: REALIZADA\nConvênio: Plano Saúde Vida\nValor: R$ 350,00\nDocumento emitido eletronicamente em 09/12/2026, 21:12 · Código 6b19ee80bf0b2bfa0756a23b"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:12:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19ee80bf0b2bfa0756a2f1/comprovante.pdf",
+   "status": 200,
+   "resposta": {
+    "pdf": "\n\nClínica MedAgenda\nRua das Acácias, 120 · Centro · (83) 3333-0000\nComprovante de agendamento\nPaciente: Helena Vitória Ramos\nCPF: 123.465.636-17\nData da consulta: 11/12/2026, 13:40\nMédico: Dra. Marina Duarte (Pediatria)\nTipo: Primeira consulta\nSituação: AGENDADA\nConvênio: Bem Estar Saúde\nValor: R$ 250,00\nDocumento emitido eletronicamente em 09/12/2026, 21:12 · Código 6b19ee80bf0b2bfa0756a2f1"
+   }
+  }
+ ]
+}

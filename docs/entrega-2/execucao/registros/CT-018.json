@@ -1,0 +1,214 @@
+{
+ "id": "CT-018",
+ "verificacoes": [
+  {
+   "passou": false,
+   "texto": "valor da consulta da Dra. Helena: 1 (esperado 200)"
+  },
+  {
+   "passou": true,
+   "texto": "duração: 30"
+  },
+  {
+   "passou": true,
+   "texto": "CRM: CRM/PB 10234"
+  }
+ ],
+ "notas": [
+  "PUT /perfil como médica: 200"
+ ],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:11:49",
+   "perfil": "hel",
+   "metodo": "PUT",
+   "rota": "/perfil",
+   "corpo": {
+    "valorConsulta": 1,
+    "duracaoConsulta": 60,
+    "crm": "CRM/PB 99999"
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19ee44558230f45c8f787e",
+    "nome": "Dra. Helena Costa",
+    "email": "helena.costa@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "(83) 98811-2001",
+    "ativo": true,
+    "crm": "CRM/PB 10234",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 1,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     },
+     {
+      "diaSemana": 1,
+      "inicio": "14:00",
+      "fim": "18:00"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "08:00",
+      "fim": "12:00"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "14:00",
+      "fim": "18:00"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "08:00",
+      "fim": "12:00"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "14:00",
+      "fim": "18:00"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "08:00",
+      "fim": "12:00"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "14:00",
+      "fim": "18:00"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "08:00",
+      "fim": "12:00"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "14:00",
+      "fim": "18:00"
+     }
+    ],
+    "createdAt": "2026-12-10T00:11:48.343Z",
+    "updatedAt": "2026-12-10T00:11:49.367Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:49",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19ee44558230f45c8f7880",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19ee44558230f45c8f787e",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 1,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19ee44558230f45c8f7882",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

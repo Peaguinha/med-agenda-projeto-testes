@@ -1,0 +1,290 @@
+{
+ "id": "CT-035",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "agendamento pelo portal em 14/12/2026 08:00: 201"
+  },
+  {
+   "passou": true,
+   "texto": "paciente da consulta: Luíza Martins Costa"
+  },
+  {
+   "passou": true,
+   "texto": "consultas novas em nome de Carlos: 0"
+  }
+ ],
+ "notas": [
+  "API com pacienteId de Carlos: 201 (consulta criada para Luíza Martins Costa)"
+ ],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:29:24",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e4532d53f30da094e8ea",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e4532d53f30da094e8e8",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e4532d53f30da094e8ec",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 20:29:24",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e4532d53f30da094e8f2\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1001\",\"email\":\"ana.souza@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-004512\",\"alergias\":\"Dipirona\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:23.523Z\",\"updatedAt\":\"2026-12-09T23:29:23.523Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e4532d53f30da094e8f6\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1002\",\"email\":\"carlos.lima@email.dev\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:23.535Z\",\"updatedAt\":\"2026-12-09T23:29:23.535Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e4532d53f30da094e8fa\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1003\",\"email\":\"fernanda.rocha@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-007733\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:23.541Z\",\"updatedAt\":\"2026-12-09T23:29:23.541Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e4532d53f30da094e90a\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1009\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-90311\",\"alergias\":\"\",\"observacoes\":\"Responsável: Marcos Ramos (pai)\",\"createdAt\":\"2026-12-09T23:29:23.561Z\",\"updatedAt\":\"2026-12-09T23:29:23.561Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e4532d53f30da094e90c\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1010\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-11002\",\"alergias\":\"Ácido acetilsalicílico\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:29:23.563Z\",\"updatedAt\":\"2026-12-09T23:29:23.563Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e4532d53f30da094e8f…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:29:27",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19e4573e0bbbe7b614ee84",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e4573e0bbbe7b614ee84",
+    "paciente": {
+     "_id": "6b19e4532d53f30da094e8fe",
+     "nome": "Luíza Martins Costa",
+     "cpf": "123.460.051-00",
+     "dataNascimento": "1962-01-30T15:00:00.000Z",
+     "telefone": "(83) 99901-1004",
+     "convenio": "Particular",
+     "alergias": "Penicilina"
+    },
+    "medico": {
+     "_id": "6b19e4532d53f30da094e8e8",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-14T11:00:00.000Z",
+    "fim": "2026-12-14T11:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19e4532d53f30da094e900",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:29:27.176Z",
+    "updatedAt": "2026-12-09T23:29:27.176Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:29:27",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?pacienteId=6b19e4532d53f30da094e8f6",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e4532d53f30da094e91a\",\"paciente\":{\"_id\":\"6b19e4532d53f30da094e8f6\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e4532d53f30da094e8e8\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-15T11:30:00.000Z\",\"fim\":\"2026-10-15T12:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Particular\",\"criadaPor\":\"6b19e4532d53f30da094e8ee\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-09T23:29:23.753Z\",\"updatedAt\":\"2026-12-09T23:29:23.753Z\"},{\"_id\":\"6b19e4532d53f30da094e918\",\"paciente\":{\"_id\":\"6b19e4532d53f30da094e8f6\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e4532d53f30da094e8e8\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-15T19:00:00.000Z\",\"fim\":\"2026-10-15T19:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Particular\",\"criadaPor\":\"6b19e4532d53f30da094e8ee\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-09T23:29:23.752Z\",\"updatedAt\":\"2026-12-09T23:29:23.752Z\"},{\"_id\":\"6b19e4532d53f30da094e91d\",\"paciente\":{\"_id\":\"6b19e4532d53f30da094e8f6\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e4532d53f30da094e8e8\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-16T20:00:00.000Z\",\"fim\":\"2026-10-16T20:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Particular\",\"criadaPor\":\"6b19e4532d53f30da094e8ee\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":tru…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:29:27",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19e4532d53f30da094e8e8&data=2026-12-17",
+   "status": 200,
+   "resposta": []
+  },
+  {
+   "quando": "09/12/2026, 20:29:27",
+   "perfil": "lui",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19e4532d53f30da094e8f6",
+    "medicoId": "6b19e4532d53f30da094e8e8",
+    "inicio": "2026-12-17T12:00:00.000Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19e4573e0bbbe7b614eea0",
+    "paciente": {
+     "_id": "6b19e4532d53f30da094e8fe",
+     "nome": "Luíza Martins Costa",
+     "cpf": "123.460.051-00",
+     "dataNascimento": "1962-01-30T15:00:00.000Z",
+     "telefone": "(83) 99901-1004",
+     "convenio": "Particular",
+     "alergias": "Penicilina"
+    },
+    "medico": {
+     "_id": "6b19e4532d53f30da094e8e8",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-17T12:00:00.000Z",
+    "fim": "2026-12-17T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19e4532d53f30da094e900",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:29:27.880Z",
+    "updatedAt": "2026-12-09T23:29:27.880Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:29:27",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?pacienteId=6b19e4532d53f30da094e8f6",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e4532d53f30da094e91a\",\"paciente\":{\"_id\":\"6b19e4532d53f30da094e8f6\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e4532d53f30da094e8e8\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-15T11:30:00.000Z\",\"fim\":\"2026-10-15T12:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Particular\",\"criadaPor\":\"6b19e4532d53f30da094e8ee\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-09T23:29:23.753Z\",\"updatedAt\":\"2026-12-09T23:29:23.753Z\"},{\"_id\":\"6b19e4532d53f30da094e918\",\"paciente\":{\"_id\":\"6b19e4532d53f30da094e8f6\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e4532d53f30da094e8e8\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-15T19:00:00.000Z\",\"fim\":\"2026-10-15T19:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Particular\",\"criadaPor\":\"6b19e4532d53f30da094e8ee\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-09T23:29:23.752Z\",\"updatedAt\":\"2026-12-09T23:29:23.752Z\"},{\"_id\":\"6b19e4532d53f30da094e91d\",\"paciente\":{\"_id\":\"6b19e4532d53f30da094e8f6\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"telefone\":\"(83) 99901-1002\",\"convenio\":\"Particular\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e4532d53f30da094e8e8\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-16T20:00:00.000Z\",\"fim\":\"2026-10-16T20:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Particular\",\"criadaPor\":\"6b19e4532d53f30da094e8ee\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":tru…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:29:27",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19e4573e0bbbe7b614eea0",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e4573e0bbbe7b614eea0",
+    "paciente": {
+     "_id": "6b19e4532d53f30da094e8fe",
+     "nome": "Luíza Martins Costa",
+     "cpf": "123.460.051-00",
+     "dataNascimento": "1962-01-30T15:00:00.000Z",
+     "telefone": "(83) 99901-1004",
+     "convenio": "Particular",
+     "alergias": "Penicilina"
+    },
+    "medico": {
+     "_id": "6b19e4532d53f30da094e8e8",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-17T12:00:00.000Z",
+    "fim": "2026-12-17T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Particular",
+    "criadaPor": "6b19e4532d53f30da094e900",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:29:27.880Z",
+    "updatedAt": "2026-12-09T23:29:27.880Z",
+    "__v": 0
+   }
+  }
+ ]
+}

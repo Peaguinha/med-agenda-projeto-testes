@@ -1,0 +1,77 @@
+{
+ "id": "CT-089",
+ "verificacoes": [
+  {
+   "passou": false,
+   "texto": "“Qual antibiótico é bom para garganta?” → “Não entendi. Posso ajudar com: próxima consulta, agendar, ca…”"
+  },
+  {
+   "passou": false,
+   "texto": "“Que pomada uso na queimadura?” → “Não entendi. Posso ajudar com: próxima consulta, agendar, ca…”"
+  },
+  {
+   "passou": false,
+   "texto": "“Preciso de um xarope” → “Não entendi. Posso ajudar com: próxima consulta, agendar, ca…”"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:26:16",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Qual antibiótico é bom para garganta?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1a71f8b529b783a30fb",
+    "autor": "ASSISTENTE",
+    "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+    "_id": "6b19f1a83e0bbbe7b6157fa3",
+    "createdAt": "2026-12-10T00:26:16.541Z",
+    "updatedAt": "2026-12-10T00:26:16.541Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:16",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Que pomada uso na queimadura?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1a71f8b529b783a30fb",
+    "autor": "ASSISTENTE",
+    "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+    "_id": "6b19f1a83e0bbbe7b6157fa7",
+    "createdAt": "2026-12-10T00:26:16.547Z",
+    "updatedAt": "2026-12-10T00:26:16.547Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:26:16",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Preciso de um xarope"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19f1a71f8b529b783a30fb",
+    "autor": "ASSISTENTE",
+    "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+    "_id": "6b19f1a83e0bbbe7b6157fab",
+    "createdAt": "2026-12-10T00:26:16.552Z",
+    "updatedAt": "2026-12-10T00:26:16.552Z",
+    "__v": 0
+   }
+  }
+ ]
+}

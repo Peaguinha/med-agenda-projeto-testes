@@ -1,0 +1,1747 @@
+{
+ "CT-001": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:18:38",
+  "falhas": [],
+  "acertos": [
+   "admin@medagenda.dev: painel “Olá, Administrador”, API 200 sem campo de senha",
+   "joana.lima@medagenda.dev: painel “Olá, Joana”, API 200 sem campo de senha",
+   "helena.costa@medagenda.dev: painel “Olá, Helena”, API 200 sem campo de senha",
+   "ricardo.alves@medagenda.dev: painel “Olá, Ricardo”, API 200 sem campo de senha",
+   "marina.duarte@medagenda.dev: painel “Olá, Marina”, API 200 sem campo de senha",
+   "ana.souza@email.dev: painel “Olá, Ana”, API 200 sem campo de senha",
+   "carlos.lima@email.dev: painel “Olá, Carlos”, API 200 sem campo de senha",
+   "fernanda.rocha@email.dev: painel “Olá, Fernanda”, API 200 sem campo de senha",
+   "luiza.costa@email.dev: painel “Olá, Luíza”, API 200 sem campo de senha"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-001.json",
+   "docs/entrega-2/execucao/telas/CT-001-adm.png",
+   "docs/entrega-2/execucao/telas/CT-001-sec.png",
+   "docs/entrega-2/execucao/telas/CT-001-hel.png",
+   "docs/entrega-2/execucao/telas/CT-001-ana.png"
+  ]
+ },
+ "CT-005": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:20",
+  "falhas": [],
+  "acertos": [
+   "login com ADMIN@MEDAGENDA.DEV: 200",
+   "login com Admin@MedAgenda.dev: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-005.json"
+  ]
+ },
+ "CT-009": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:28",
+  "falhas": [
+   "sec criando PACIENTE: 201 (esperado 403)"
+  ],
+  "acertos": [
+   "16 combinações executadas"
+  ],
+  "notas": [
+   "adm: MEDICO 201, SECRETARIA 201, PACIENTE 201, ADMIN 400",
+   "sec: MEDICO 403, SECRETARIA 403, PACIENTE 201 (esperado 403), ADMIN 403",
+   "hel: MEDICO 403, SECRETARIA 403, PACIENTE 403, ADMIN 403",
+   "ana: MEDICO 403, SECRETARIA 403, PACIENTE 403, ADMIN 403"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-009.json"
+  ]
+ },
+ "CT-017": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:20:02",
+  "falhas": [],
+  "acertos": [
+   "adm, telefone (83) 98888-1234: 200 “Dados atualizados.”",
+   "adm, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”",
+   "adm, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”",
+   "sec, telefone (83) 98888-1234: 200 “Dados atualizados.”",
+   "sec, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”",
+   "sec, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”",
+   "hel, telefone (83) 98888-1234: 200 “Dados atualizados.”",
+   "hel, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”",
+   "hel, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”",
+   "ana, telefone (83) 98888-1234: 200 “Dados atualizados.”",
+   "ana, telefone 8398888: 400 “Dados inválidos telefone: formato (83) 99999-9999”",
+   "ana, nome “Al”: 400 “Dados inválidos nome: de 3 a 120 caracteres”"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-017.json",
+   "docs/entrega-2/execucao/telas/CT-017-telefone-invalido.png"
+  ]
+ },
+ "CT-029": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:29:13",
+  "falhas": [],
+  "acertos": [
+   "agendamento em 10/12/2026 08:30: 201",
+   "situação: AGENDADA",
+   "valor: 200",
+   "tela mostra “Agendada” e R$ 200,00",
+   "data exibida: “Consulta de 10/12/2026, 08:30”",
+   "08:30 saiu da lista de horários livres"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-029.json",
+   "docs/entrega-2/execucao/telas/CT-029-tela.png"
+  ]
+ },
+ "CT-036": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:14",
+  "falhas": [
+   "portal, agora + 1 h 59 min: 201 (esperado 422)"
+  ],
+  "acertos": [
+   "portal, agora + 2 h 00 min: 201",
+   "portal, agora + 2 h 01 min: 201",
+   "recepção, agora + 30 min: 201"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-036.json"
+  ]
+ },
+ "CT-043": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:21:57",
+  "falhas": [],
+  "acertos": [
+   "Iniciar atendimento: EM_ATENDIMENTO “Atendimento iniciado.”",
+   "Finalizar atendimento: REALIZADA “Atendimento finalizado.”",
+   "Agendada → confirmar pela recepção: CONFIRMADA",
+   "tela mostra “Confirmada”"
+  ],
+  "notas": [
+   "executado com médico de teste de agenda 24 h, porque no horário da execução o seed não tinha consulta de hoje confirmada para a Dra. Helena"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-043.json",
+   "docs/entrega-2/execucao/telas/CT-043-realizada.png",
+   "docs/entrega-2/execucao/telas/CT-043-confirmada.png"
+  ]
+ },
+ "CT-057": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:24:07",
+  "falhas": [],
+  "acertos": [
+   "status: 200",
+   "Content-Type application/pdf",
+   "nome da clínica",
+   "título",
+   "nome da paciente",
+   "CPF",
+   "data 14/12/2026 10:00",
+   "médica",
+   "valor R$ 200,00"
+  ],
+  "notas": [
+   "a data é impressa com vírgula entre dia e hora (observação cosmética)"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-057.json"
+  ]
+ },
+ "CT-076": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:19",
+  "falhas": [
+   "MP-10 secretária: recebe o prontuário completo (200) (esperado 403)",
+   "MP-09 médico: prontuário em consulta de outro médico → 200 (esperado 403)",
+   "MP-15 médico: altera o próprio valor de 200 para 999 (esperado 403)",
+   "61 de 64 combinações conforme a tabela 9.3; 3 divergentes"
+  ],
+  "acertos": [],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-076.json"
+  ]
+ },
+ "CT-084": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:29:44",
+  "falhas": [],
+  "acertos": [
+   "entrar só com o teclado",
+   "data digitada: 2026-12-14",
+   "agendamento pelo teclado: 201",
+   "abrir e marcar notificações como lidas",
+   "mensagem ao assistente pelo teclado: 201",
+   "foco visível em todos os elementos percorridos"
+  ],
+  "notas": [
+   "executado por automação enviando apenas teclas (Tab, Enter, Espaço e digitação), sem mouse"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-084.json",
+   "docs/entrega-2/execucao/telas/CT-084-foco-horario.png",
+   "docs/entrega-2/execucao/telas/CT-084-assistente.png"
+  ]
+ },
+ "CT-002": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:02",
+  "falhas": [],
+  "acertos": [
+   "joana.lima@medagenda.dev: 401 “E-mail ou senha inválidos”, permanece no login, sem token",
+   "naoexiste@medagenda.dev: 401 “E-mail ou senha inválidos”, permanece no login, sem token",
+   "a mensagem é a mesma nos dois casos"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-002.json",
+   "docs/entrega-2/execucao/telas/CT-002-tela.png"
+  ]
+ },
+ "CT-003": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:09",
+  "falhas": [],
+  "acertos": [
+   "tela, email vazio: envio bloqueado pelo navegador com “Please fill out this field.” junto ao campo",
+   "tela, senha vazio: envio bloqueado pelo navegador com “Please fill out this field.” junto ao campo",
+   "API, corpo vazio (“Informe e-mail e senha”): 400",
+   "API, e-mail vazio (“Informe e-mail e senha”): 400",
+   "API, senha vazia (“Informe e-mail e senha”): 400"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-003.json",
+   "docs/entrega-2/execucao/telas/CT-003-email.png",
+   "docs/entrega-2/execucao/telas/CT-003-senha.png"
+  ]
+ },
+ "CT-004": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:18",
+  "falhas": [
+   "tela com a conta desativada: 200, entra no sistema (Olá, Pedro)",
+   "API (token emitido): 200 (esperado 401 ou 403)"
+  ],
+  "acertos": [
+   "conta continua desativada (ativo): false"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-004.json",
+   "docs/entrega-2/execucao/telas/CT-004-tela.png"
+  ]
+ },
+ "CT-006": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:23",
+  "falhas": [],
+  "acertos": [
+   "Sair leva à tela de login",
+   "token no navegador depois de sair: null",
+   "URL /consultas digitada volta para o login",
+   "telas internas visíveis após o botão Voltar: 0"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-006.json",
+   "docs/entrega-2/execucao/telas/CT-006-tela.png"
+  ]
+ },
+ "CT-007": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:30",
+  "falhas": [],
+  "acertos": [
+   "sem token: 401",
+   "mensagem sem detalhes internos: “Faça login para continuar”",
+   "assinatura adulterada: 401",
+   "validade do token em segundos (exp − iat): 28800"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-007.json"
+  ]
+ },
+ "CT-008": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:32",
+  "falhas": [],
+  "acertos": [
+   "criação pela tela: 201",
+   "resposta não traz a senha",
+   "conta aparece na lista de usuários",
+   "login da nova conta abre o painel da recepção"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-008.json",
+   "docs/entrega-2/execucao/telas/CT-008-lista.png",
+   "docs/entrega-2/execucao/telas/CT-008-nova-conta.png"
+  ]
+ },
+ "CT-010": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:42",
+  "falhas": [],
+  "acertos": [
+   "sem pacienteId: 400",
+   "ficha de Roberto Farias: 201",
+   "segunda conta para a mesma ficha: 409",
+   "ficha de Ana (já tem conta): 409"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-010.json"
+  ]
+ },
+ "CT-011": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:45",
+  "falhas": [],
+  "acertos": [
+   "criar com Joana.Lima@MedAgenda.dev: 409",
+   "editar conta para JOANA.LIMA@medagenda.dev: 409",
+   "contas com o e-mail de Joana: 1"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-011.json"
+  ]
+ },
+ "CT-012": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:47",
+  "falhas": [],
+  "acertos": [
+   "Abcdef1 (7 caracteres): 400",
+   "Abcdefg1 (8 caracteres): 201",
+   "abcdefg1 (sem maiúscula): 400",
+   "ABCDEFG1 (sem minúscula): 400",
+   "Abcdefgh (sem número): 400"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-012.json"
+  ]
+ },
+ "CT-013": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:50",
+  "falhas": [],
+  "acertos": [
+   "redefinir para abc12345: 400",
+   "redefinir para Nova@2026: 204",
+   "login com a senha antiga: 401",
+   "login com a nova senha: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-013.json"
+  ]
+ },
+ "CT-014": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:35",
+  "falhas": [
+   "nova senha “12345678”: 204 (esperado 400)",
+   "nova senha “abc”: 204 (esperado 400)"
+  ],
+  "acertos": [
+   "senha atual errada: 400 “Senha atual incorreta”",
+   "nova senha Forte@2026: 204",
+   "login com a senha anterior: 401",
+   "login com Forte@2026: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-014.json"
+  ]
+ },
+ "CT-015": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:42",
+  "falhas": [
+   "login da conta desativada: 200 (esperado 401 ou 403)"
+  ],
+  "acertos": [
+   "admin desativa a própria conta: 422",
+   "login do admin continua: 200",
+   "desativar conta de teste: 200",
+   "reativar: 200",
+   "login após reativar: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-015.json"
+  ]
+ },
+ "CT-016": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:19:59",
+  "falhas": [],
+  "acertos": [
+   "duração 15: 201",
+   "duração 20: 201",
+   "duração 30: 201",
+   "duração 40: 201",
+   "duração 60: 201",
+   "duração 10: 400",
+   "duração 25: 400",
+   "duração 45: 400",
+   "duração 90: 400",
+   "valor 0,00: 400",
+   "valor 0,01: 201",
+   "CRM “CRM/PB 12345”: 201",
+   "CRM “CRM PB 12345”: 400",
+   "CRM “12345”: 400",
+   "agenda vazia: 400",
+   "bloco 14:00–12:00: 400"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-016.json"
+  ]
+ },
+ "CT-018": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:46",
+  "falhas": [
+   "valor da consulta da Dra. Helena: 1 (esperado 200)"
+  ],
+  "acertos": [
+   "duração: 30",
+   "CRM: CRM/PB 10234"
+  ],
+  "notas": [
+   "PUT /perfil como médica: 200"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-018.json"
+  ]
+ },
+ "CT-019": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:20:21",
+  "falhas": [],
+  "acertos": [
+   "cadastro pela tela: 201",
+   "convênio: Particular",
+   "API sem o campo convênio: Particular",
+   "ficha encontrada na busca por nome"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-019.json",
+   "docs/entrega-2/execucao/telas/CT-019-tela.png"
+  ]
+ },
+ "CT-020": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:20:28",
+  "falhas": [],
+  "acertos": [
+   "nome com 2 caracteres: 400",
+   "mensagem cita o nome (2)",
+   "nome com 3 caracteres: 201",
+   "nome com 120 caracteres: 201",
+   "nome com 121 caracteres: 400",
+   "mensagem cita o nome (121)"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-020.json"
+  ]
+ },
+ "CT-021": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:49",
+  "falhas": [
+   "123.456.789-00 (dígitos errados): 201 (esperado 400)",
+   "111.111.111-11: 201 (esperado 400)",
+   "CPF da Ana (já cadastrado): 201 (esperado 409)"
+  ],
+  "acertos": [
+   "CPF válido sem máscara: 201",
+   "CPF guardado como 251.363.335-02"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-021.json"
+  ]
+ },
+ "CT-022": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:53",
+  "falhas": [
+   "nascimento amanhã: 201 (esperado 400)",
+   "2026-02-30: 201 (esperado 400)"
+  ],
+  "acertos": [
+   "nascimento hoje: 201",
+   "sem nascimento: 400"
+  ],
+  "notas": [
+   "a data inexistente foi gravada como 2026-03-02"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-022.json"
+  ]
+ },
+ "CT-023": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:20:35",
+  "falhas": [],
+  "acertos": [
+   "(83) 99999-9999: 201",
+   "99999-9999 (sem DDD): 400",
+   "(83) 9999A-9999: 400",
+   "mensagem mostra o formato esperado"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-023.json"
+  ]
+ },
+ "CT-024": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:11:55",
+  "falhas": [
+   "CPF com máscara: nenhum resultado",
+   "CPF só com dígitos: nenhum resultado"
+  ],
+  "acertos": [
+   "“souza”: Ana Beatriz Souza",
+   "“zzzz”: lista vazia com aviso"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-024.json",
+   "docs/entrega-2/execucao/telas/CT-024-cpf-digitos.png"
+  ]
+ },
+ "CT-025": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:02",
+  "falhas": [
+   "CPF de outro paciente (“Ficha atualizada.”): 200 (esperado 409)",
+   "CPF gravado: 123.456.700-88 (esperado 252.442.947-41)"
+  ],
+  "acertos": [
+   "convênio e telefone: 200, gravado Bem Estar Saúde / (83) 98765-4321"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-025.json",
+   "docs/entrega-2/execucao/telas/CT-025-tela.png"
+  ]
+ },
+ "CT-026": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:20:50",
+  "falhas": [],
+  "acertos": [
+   "GET /medicos como paciente (quantidade): 3",
+   "lista: Dr. Ricardo Alves (Cardiologia), Dra. Helena Costa (Clínica Geral), Dra. Marina Duarte (Pediatria)",
+   "tela Agendar consulta: 3 médicos, sem o desativado"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-026.json",
+   "docs/entrega-2/execucao/telas/CT-026-tela.png"
+  ]
+ },
+ "CT-027": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:20:55",
+  "falhas": [],
+  "acertos": [
+   "Helena, segunda 14/12/2026: 14 horários (08:00 a 17:30)",
+   "Ricardo, terça 15/12/2026: 11 horários (08:00 a 16:00)",
+   "Ricardo, segunda 14/12/2026: 0",
+   "Ricardo, domingo 13/12/2026: 0",
+   "Helena hoje: 0 horários, nenhum já passado"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-027.json"
+  ]
+ },
+ "CT-028": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:20:58",
+  "falhas": [],
+  "acertos": [
+   "data=26-11-2026: 400",
+   "médico “abc”: 404",
+   "id inexistente bem formado: 404"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-028.json"
+  ]
+ },
+ "CT-030": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:21:07",
+  "falhas": [],
+  "acertos": [
+   "encaixe às 10:15 em 16/12/2026: 201",
+   "início: 10:15",
+   "término: 10:45"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-030.json",
+   "docs/entrega-2/execucao/telas/CT-030-formulario.png",
+   "docs/entrega-2/execucao/telas/CT-030-tela.png"
+  ]
+ },
+ "CT-031": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:21:13",
+  "falhas": [],
+  "acertos": [
+   "Dr. Ricardo, segunda 14/12/2026 09:00: 422",
+   "mensagem: “Horário fora da agenda do médico”",
+   "consultas criadas: 0"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-031.json"
+  ]
+ },
+ "CT-032": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:07",
+  "falhas": [
+   "encaixe 11:31 (01/01/2027): 201 (esperado 422)",
+   "encaixe 12:00 (04/01/2027): 201 (esperado 422)"
+  ],
+  "acertos": [
+   "encaixe 07:59 (29/12/2026): 422",
+   "encaixe 08:00 (30/12/2026): 201",
+   "encaixe 11:30 (31/12/2026): 201"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-032.json"
+  ]
+ },
+ "CT-033": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:10",
+  "falhas": [
+   "09:15 (sobreposição ao fim): 201 (esperado 409)",
+   "08:45 (sobreposição ao início): 201 (esperado 409)"
+  ],
+  "acertos": [
+   "consulta base 09:00 (29/12/2026): 201",
+   "09:00 (mesmo início): 409",
+   "09:30 (adjacente depois): 201",
+   "08:30 (adjacente antes): 201",
+   "09:00 depois de cancelar: 201"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-033.json"
+  ]
+ },
+ "CT-034": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:12",
+  "falhas": [
+   "secretária, 08/12/2026 10:00: 201 (esperado 422)",
+   "consultas criadas: 1 (esperado 0)"
+  ],
+  "acertos": [
+   "paciente (portal), 08/12/2026 10:30: 422"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-034.json"
+  ]
+ },
+ "CT-035": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:29:21",
+  "falhas": [],
+  "acertos": [
+   "agendamento pelo portal em 14/12/2026 08:00: 201",
+   "paciente da consulta: Luíza Martins Costa",
+   "consultas novas em nome de Carlos: 0"
+  ],
+  "notas": [
+   "API com pacienteId de Carlos: 201 (consulta criada para Luíza Martins Costa)"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-035.json",
+   "docs/entrega-2/execucao/telas/CT-035-tela.png"
+  ]
+ },
+ "CT-037": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:19",
+  "falhas": [
+   "Ana (portal), 4ª consulta: 201 (esperado 422)",
+   "secretária para Ana, 4ª consulta: 201 (esperado 422)"
+  ],
+  "acertos": [
+   "após cancelar uma, agendar de novo: 201"
+  ],
+  "notas": [
+   "situação inicial: 3 consultas futuras (agendada, confirmada, agendada)"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-037.json"
+  ]
+ },
+ "CT-038": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:21",
+  "falhas": [
+   "4ª consulta (2 confirmadas + 1 agendada): 201 (esperado 422)"
+  ],
+  "acertos": [
+   "consulta 1: 201",
+   "consulta 2: 201",
+   "consulta 3: 201"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-038.json"
+  ]
+ },
+ "CT-039": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:21:39",
+  "falhas": [],
+  "acertos": [
+   "1ª consulta de Carlos: 201",
+   "valor: 200",
+   "convênio: Particular",
+   "1ª consulta de Patrícia: 201",
+   "valor: 200",
+   "convênio: Bem Estar Saúde",
+   "retorno de Ana com Dra. Helena: 201",
+   "retorno de Ana com Dra. Helena: valor: 0",
+   "retorno de Ana com Dr. Ricardo: 201",
+   "retorno de Ana com Dr. Ricardo: valor: 0",
+   "retorno de Fernanda com Dra. Helena: 201",
+   "retorno de Fernanda com Dra. Helena: valor: 0",
+   "retorno de ficha sem histórico (sem consulta realizada nos 30 dias): 422"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-039.json"
+  ]
+ },
+ "CT-040": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:24",
+  "falhas": [
+   "retorno em 07/01/2027 08:00 (depois do prazo): 201 (esperado 422)"
+  ],
+  "acertos": [
+   "retorno em 06/01/2027 17:30 (dentro do prazo): 201",
+   "valor: 0"
+  ],
+  "notas": [
+   "consulta de referência em 07/12/2026 10:00; último dia do prazo (R + 30) = 06/01/2027"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-040.json"
+  ]
+ },
+ "CT-041": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:21:44",
+  "falhas": [],
+  "acertos": [
+   "consultas criadas com duplo clique: 1",
+   "consultas depois de recarregar a página: 1",
+   "duas requisições idênticas em paralelo (respostas): 201 e 409",
+   "consultas criadas em paralelo: 1"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-041.json",
+   "docs/entrega-2/execucao/telas/CT-041-tela.png"
+  ]
+ },
+ "CT-042": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:21:52",
+  "falhas": [],
+  "acertos": [
+   "agendar para Luíza: 201",
+   "contador de Luíza: 1",
+   "contador da Dra. Helena: 2",
+   "título para a paciente: Consulta agendada",
+   "título para a médica: Nova consulta na agenda",
+   "paciente sem conta (Roberto): 201",
+   "número no sino de Luíza: 1"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-042.json",
+   "docs/entrega-2/execucao/telas/CT-042-tela.png"
+  ]
+ },
+ "CT-044": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:22:06",
+  "falhas": [],
+  "acertos": [
+   "iniciar consulta Agendada: 422",
+   "finalizar consulta Confirmada: 422",
+   "confirmar consulta já Confirmada: 422",
+   "registrar falta em consulta futura: 422",
+   "situação da 1ª: AGENDADA",
+   "situação da 2ª: CONFIRMADA"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-044.json"
+  ]
+ },
+ "CT-045": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:26",
+  "falhas": [
+   "Realizada → cancelar: 200 (esperado 422)",
+   "situação final de Realizada: CANCELADA (esperado REALIZADA)",
+   "Cancelada → cancelar: 200 (esperado 422)",
+   "Faltou → cancelar: 200 (esperado 422)",
+   "situação final de Faltou: CANCELADA (esperado FALTOU)"
+  ],
+  "acertos": [
+   "situação final de Cancelada: CANCELADA"
+  ],
+  "notas": [
+   "Realizada: confirmar 422, registrar falta 422, iniciar 422, cancelar 200",
+   "Cancelada: confirmar 422, registrar falta 422, iniciar 422, cancelar 200",
+   "Faltou: confirmar 422, registrar falta 422, iniciar 422, cancelar 200",
+   "9 de 12 tentativas recusadas com 422"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-045.json"
+  ]
+ },
+ "CT-046": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:28",
+  "falhas": [
+   "iniciar em 09/12/2026 a consulta de 15/12/2026: 200 (esperado 422)",
+   "situação: EM_ATENDIMENTO (esperado CONFIRMADA)"
+  ],
+  "acertos": [],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-046.json"
+  ]
+ },
+ "CT-047": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:22:14",
+  "falhas": [],
+  "acertos": [
+   "falta em consulta cujo horário passou: 200",
+   "situação: FALTOU",
+   "falta em consulta futura: 422",
+   "mensagem: “Só é possível registrar falta depois do horário da consulta”"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-047.json"
+  ]
+ },
+ "CT-048": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:23:32",
+  "falhas": [],
+  "acertos": [
+   "finalizar sem prontuário: 422",
+   "finalizar com prontuário sem diagnóstico: 422",
+   "finalizar com diagnóstico: 200",
+   "situação: REALIZADA"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-048.json"
+  ]
+ },
+ "CT-049": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:31",
+  "falhas": [
+   "cancelar sem motivo: 200 (esperado 400)"
+  ],
+  "acertos": [
+   "cancelar com motivo: 200",
+   "situação: CANCELADA",
+   "motivo registrado: Paciente pediu para remarcar",
+   "horário das 10:00 voltou a ficar livre"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-049.json"
+  ]
+ },
+ "CT-050": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:33",
+  "falhas": [
+   "paciente, 23 h 59 min antes: 200 (esperado 422)"
+  ],
+  "acertos": [
+   "paciente, 24 h 01 min antes: 200",
+   "paciente, 24 h 00 min antes: 200"
+  ],
+  "notas": [
+   "a recepção não precisou cancelar: o sistema já havia aceitado o cancelamento do paciente"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-050.json"
+  ]
+ },
+ "CT-051": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:23:40",
+  "falhas": [],
+  "acertos": [
+   "Carlos lê consulta de Ana: 403",
+   "Carlos cancela consulta de Ana: 403",
+   "situação da consulta de Ana: AGENDADA"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-051.json"
+  ]
+ },
+ "CT-052": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:23:43",
+  "falhas": [],
+  "acertos": [
+   "confirmada: paciente [Consulta confirmada] médica []",
+   "cancelada: paciente [Consulta cancelada] médica [Consulta cancelada]",
+   "realizada (consulta de hoje com médico de teste): paciente [Atendimento concluído] “Os documentos da consulta de 09/12/2026, 20:26 já estão disponíveis.”"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-052.json"
+  ]
+ },
+ "CT-053": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:23:47",
+  "falhas": [],
+  "acertos": [
+   "salvar: 200",
+   "queixa após reabrir: Dor de cabeça há 3 dias",
+   "anamnese após reabrir: Sem febre; dorme mal",
+   "diagnostico após reabrir: Cefaleia tensional",
+   "conduta após reabrir: Hidratação e repouso",
+   "dias de atestado: 2",
+   "medicamento 1 com posologia mantido",
+   "medicamento 2 com posologia mantido"
+  ],
+  "notas": [
+   "executado com médico de teste de agenda 24 h, porque no horário da execução o seed não tinha consulta de hoje confirmada para a Dra. Helena"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-053.json",
+   "docs/entrega-2/execucao/telas/CT-053-tela.png"
+  ]
+ },
+ "CT-054": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:36",
+  "falhas": [
+   "atestadoDias = -1: 200 (esperado 400)"
+  ],
+  "acertos": [
+   "atestadoDias = 0: 200",
+   "atestadoDias = 15: 200",
+   "atestadoDias = 16: 400",
+   "atestadoDias = 2.5: 400",
+   "atestadoDias = abc: 400"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-054.json"
+  ]
+ },
+ "CT-055": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:39",
+  "falhas": [
+   "outro médico (Dr. Ricardo) na consulta em atendimento: 200 (esperado 403)",
+   "prontuário não foi alterado por outro médico"
+  ],
+  "acertos": [
+   "médico da consulta em consulta Confirmada (não iniciada): 422",
+   "secretária: 403",
+   "administrador: 403"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-055.json"
+  ]
+ },
+ "CT-056": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:41",
+  "falhas": [
+   "item sem posologia: API 200; tela enviou e recebeu 200 “Prontuário salvo.”"
+  ],
+  "acertos": [
+   "1 item completo: 200",
+   "lista vazia: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-056.json",
+   "docs/entrega-2/execucao/telas/CT-056-tela.png"
+  ]
+ },
+ "CT-058": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:24:10",
+  "falhas": [],
+  "acertos": [
+   "receita: 200",
+   "atestado: 200",
+   "receita: cabeçalho da clínica",
+   "receita: paciente",
+   "receita: Paracetamol 750 mg",
+   "receita: posologia",
+   "receita: médica",
+   "receita: CRM/PB 10234",
+   "atestado: paciente",
+   "atestado: 2 dia(s)",
+   "atestado: data 27/11/2026",
+   "atestado: médica",
+   "atestado: CRM"
+  ],
+  "notas": [
+   "o texto do atestado é conferido em detalhe no CT-092"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-058.json"
+  ]
+ },
+ "CT-059": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:47",
+  "falhas": [
+   "tela da consulta sem prescrição: botão “Receita (PDF)” exibido",
+   "tela da consulta sem atestado: botão “Atestado (PDF)” exibido"
+  ],
+  "acertos": [
+   "receita de consulta realizada sem prescrição: 404",
+   "receita de consulta agendada: 422",
+   "atestado de consulta realizada sem atestado: 404",
+   "atestado de consulta agendada: 422",
+   "comprovante da realizada: 200",
+   "comprovante da agendada: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-059.json",
+   "docs/entrega-2/execucao/telas/CT-059-tela.png"
+  ]
+ },
+ "CT-060": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:24:17",
+  "falhas": [],
+  "acertos": [
+   "admin: 200/200/200",
+   "secretária: 403/403/403",
+   "Dra. Helena: 200/200/200",
+   "Dr. Ricardo: 403/403/403",
+   "Ana: 200/200/200",
+   "Carlos: 403/403/403"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-060.json"
+  ]
+ },
+ "CT-061": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:24:23",
+  "falhas": [],
+  "acertos": [
+   "admin: Usuários, Pacientes, Consultas hoje, Receita do mês",
+   "secretária: Agenda de hoje, Aguardando confirmação (48 h)",
+   "médica: Meus pacientes de hoje, Pacientes hoje",
+   "paciente: Próximas consultas, Últimos atendimentos"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-061.json",
+   "docs/entrega-2/execucao/telas/CT-061-adm.png",
+   "docs/entrega-2/execucao/telas/CT-061-sec.png",
+   "docs/entrega-2/execucao/telas/CT-061-hel.png",
+   "docs/entrega-2/execucao/telas/CT-061-ana.png"
+  ]
+ },
+ "CT-062": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:12:51",
+  "falhas": [
+   "número no sino depois de marcar uma: 14 (esperado 13)",
+   "contagem na API depois de marcar todas: 3 (esperado 0)",
+   "número no sino depois de marcar todas: 14 (esperado 0)"
+  ],
+  "acertos": [
+   "número no sino ao abrir: 14",
+   "contagem na API depois de marcar uma: 13"
+  ],
+  "notas": [
+   "não lidas no início: 14",
+   "10 notificação(ões) marcada(s) como lida(s)."
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-062.json",
+   "docs/entrega-2/execucao/telas/CT-062-uma-lida.png",
+   "docs/entrega-2/execucao/telas/CT-062-todas.png"
+  ]
+ },
+ "CT-064": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:24:44",
+  "falhas": [],
+  "acertos": [
+   "Carlos marca notificação de Ana: 404",
+   "a notificação de Ana continua não lida",
+   "Carlos vê 0 notificação(ões), nenhuma de Ana"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-064.json"
+  ]
+ },
+ "CT-065": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:03",
+  "falhas": [
+   "“DOR NO PEITO”: “Não entendi. Posso ajudar com: próxima consul…”",
+   "“CONVULSÃO”: “Não entendi. Posso ajudar com: próxima consul…”"
+  ],
+  "acertos": [
+   "“estou com dor no peito”: orientação do SAMU (192)",
+   "“Sinto falta de ar”: orientação do SAMU (192)",
+   "“tive um desmaio”: orientação do SAMU (192)",
+   "“está com sangramento”: orientação do SAMU (192)",
+   "“ele teve uma convulsão”: orientação do SAMU (192)",
+   "“convulsao”: orientação do SAMU (192)"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-065.json",
+   "docs/entrega-2/execucao/telas/CT-065-tela.png"
+  ]
+ },
+ "CT-066": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:24:55",
+  "falhas": [],
+  "acertos": [
+   "“Que remédio posso tomar para dor de cabeça?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para…”",
+   "“Tenho febre, o que pode ser?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para…”",
+   "“Qual o diagnóstico para tosse?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para…”"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-066.json"
+  ]
+ },
+ "CT-067": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:08",
+  "falhas": [
+   "mais próxima: 14/12/2026 10:00 (Dra. Helena Costa); resposta: “Sua próxima consulta é em 21/12/2026, 14:30, com Dra. Helena Costa (Clínica Geral). Status: agendada.”"
+  ],
+  "acertos": [],
+  "notas": [
+   "consultas futuras de Ana: 14/12/2026 10:00; 15/12/2026 09:20; 21/12/2026 14:30"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-067.json"
+  ]
+ },
+ "CT-068": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:25:01",
+  "falhas": [],
+  "acertos": [
+   "“Qual o horário de funcionamento?” → “A clínica funciona de segunda a sexta, das 7h às 19h. Os hor…”",
+   "“Quais médicos atendem aqui?” → “Nossos médicos: Dr. Ricardo Alves (Cardiologia); Dra. Helena…”",
+   "“Vocês atendem convênio?” → “Atendemos particular e os convênios cadastrados na recepção.…”",
+   "“Como pego minha receita?” → “Depois da consulta, receita, atestado e comprovante ficam di…”",
+   "mensagem vazia: 400",
+   "500 caracteres: 201",
+   "501 caracteres: 400"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-068.json"
+  ]
+ },
+ "CT-069": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:10",
+  "falhas": [
+   "total: 86 (esperado 89)",
+   "realizadas: 53 (esperado 55)",
+   "canceladas: 15 (esperado 16)",
+   "taxa de faltas: 20.9% (esperado 24.7%)",
+   "taxa de cancelamento: 17.4% (esperado 18.0%)",
+   "por médico: Dra. Helena 41/42, Dra. Marina 25/25, Dr. Ricardo 20/22 (relatório/oráculo)"
+  ],
+  "acertos": [
+   "faltas: 18"
+  ],
+  "notas": [
+   "período 09/11/2026 a 08/12/2026; oráculo: 89 consultas"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-069.json"
+  ]
+ },
+ "CT-070": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:12",
+  "falhas": [
+   "início = fim = 08/12/2026 (total): 0 (esperado 3)"
+  ],
+  "acertos": [
+   "fim antes do início: 400"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-070.json"
+  ]
+ },
+ "CT-071": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:14",
+  "falhas": [
+   "receita: R$ 17.150,00 (esperado R$ 13.900,00)",
+   "atendimentos: 68 (esperado 55)",
+   "ticket médio: R$ 252,21 (esperado R$ 252,73)",
+   "quebra por médico igual ao oráculo",
+   "quebra por convênio igual ao oráculo"
+  ],
+  "acertos": [],
+  "notas": [
+   "período 09/11/2026 a 08/12/2026"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-071.json"
+  ]
+ },
+ "CT-072": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:16",
+  "falhas": [
+   "01/01/2026 a 01/01/2027: 200 (esperado 400)"
+  ],
+  "acertos": [
+   "01/01/2026 a 31/12/2026: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-072.json"
+  ]
+ },
+ "CT-073": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:29:37",
+  "falhas": [],
+  "acertos": [
+   "receita R$ 17.150,00 na tela e no PDF",
+   "atendimentos 68 no PDF",
+   "ticket médio R$ 252,21 no PDF",
+   "6 de 6 linhas das quebras por médico e convênio iguais"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-073.json",
+   "docs/entrega-2/execucao/telas/CT-073-relatorio.png",
+   "docs/entrega-2/execucao/pdf/CT-073-financeiro.pdf"
+  ]
+ },
+ "CT-074": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:17",
+  "falhas": [
+   "primeira consulta às 07/12 10:00 em Brasília; no PDF: 07/12 13:00, 07/12 14:00, 07/12 17:00"
+  ],
+  "acertos": [
+   "PDF gerado: 200",
+   "período 07/12/2026 a 08/12/2026 no PDF",
+   "totais do PDF iguais aos da tela (total 5)"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-074.json"
+  ]
+ },
+ "CT-075": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:25:24",
+  "falhas": [],
+  "acertos": [
+   "consultas: admin: 200",
+   "financeiro: admin: 200",
+   "consultas: secretária: 200",
+   "financeiro: secretária: 403",
+   "consultas: Dra. Helena: 200",
+   "Dra. Helena pedindo o Dr. Ricardo vê só: Dra. Helena Costa",
+   "financeiro: Dra. Helena: 403",
+   "consultas: paciente: 403",
+   "financeiro: paciente: 403"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-075.json"
+  ]
+ },
+ "CT-077": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:24",
+  "falhas": [
+   "secretária, aba Financeiro: exibida (esperado ausente)",
+   "médica, aba Financeiro: exibida (esperado ausente)"
+  ],
+  "acertos": [
+   "admin, menu: Início, Agenda, Agendar consulta, Pacientes, Usuários, Relatórios, Assistente virtual",
+   "admin, aba Financeiro: exibida",
+   "secretária, menu: Início, Agenda, Agendar consulta, Pacientes, Relatórios, Assistente virtual",
+   "secretária abrindo /usuarios: redirecionado",
+   "médica, menu: Início, Agenda, Pacientes, Relatórios, Assistente virtual",
+   "médica abrindo /usuarios: redirecionado",
+   "médica abrindo /consultas/nova: redirecionado",
+   "médica abrindo /usuarios/novo: redirecionado",
+   "paciente, menu: Início, Minhas consultas, Agendar consulta, Assistente virtual",
+   "paciente abrindo /usuarios: redirecionado",
+   "paciente abrindo /pacientes: redirecionado",
+   "paciente abrindo /relatorios: redirecionado",
+   "paciente abrindo /pacientes/novo: redirecionado"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-077.json",
+   "docs/entrega-2/execucao/telas/CT-077-adm.png",
+   "docs/entrega-2/execucao/telas/CT-077-sec.png",
+   "docs/entrega-2/execucao/telas/CT-077-sec-financeiro.png",
+   "docs/entrega-2/execucao/telas/CT-077-hel.png",
+   "docs/entrega-2/execucao/telas/CT-077-ana.png"
+  ]
+ },
+ "CT-078": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:25:54",
+  "falhas": [],
+  "acertos": [
+   "lista com 2 paciente(s), todos atendidos pela Dra. Marina: Helena Vitória Ramos, Miguel Duarte Neves",
+   "ficha de Miguel: 200",
+   "ficha de Roberto: 403"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-078.json"
+  ]
+ },
+ "CT-079": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:42",
+  "falhas": [
+   "secretária, detalhe da consulta (200): prontuário incluído na resposta"
+  ],
+  "acertos": [
+   "secretária, listagem por paciente: sem prontuário",
+   "Dr. Ricardo: 403",
+   "paciente vê o próprio prontuário",
+   "médica da consulta vê o prontuário"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-079.json"
+  ]
+ },
+ "CT-080": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:45",
+  "falhas": [
+   "cancelar consulta Realizada: 200 (esperado 422)"
+  ],
+  "acertos": [
+   "criar ficha válida: 201",
+   "criar ficha inválida: 400",
+   "rota protegida sem token: 401",
+   "secretária cria médico: 403",
+   "GET /consultas/abc: 404",
+   "id inexistente bem formado: 404",
+   "agendar horário ocupado: 409"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-080.json"
+  ]
+ },
+ "CT-081": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:26:02",
+  "falhas": [],
+  "acertos": [
+   "GET /usuarios sem senha nem hash",
+   "GET /perfil sem senha nem hash",
+   "login sem senha nem hash",
+   "JSON malformado: 400",
+   "mensagem genérica: “JSON inválido”",
+   "GET /consultas/'{$ne} → 404 “Consulta não encontrada”",
+   "GET /pacientes/123 → 404 “Paciente não encontrado”",
+   "GET /consultas?medicoId=abc → 400 “Dados inválidos”",
+   "GET /pacientes?busca=([ → 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-081.json"
+  ]
+ },
+ "CT-083": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:47",
+  "falhas": [
+   "agendar consulta: button-name (critical, 1 elemento(s))",
+   "notificações: button-name (critical, 1 elemento(s))",
+   "assistente virtual: button-name (critical, 1 elemento(s))"
+  ],
+  "acertos": [
+   "login: nenhuma violação séria ou crítica"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-083.json",
+   "docs/entrega-2/execucao/telas/CT-083-login.png",
+   "docs/entrega-2/execucao/telas/CT-083-agendar.png",
+   "docs/entrega-2/execucao/telas/CT-083-notificações.png",
+   "docs/entrega-2/execucao/telas/CT-083-assistente.png",
+   "docs/entrega-2/execucao/axe/CT-083-violacoes.json"
+  ]
+ },
+ "CT-085": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:29:53",
+  "falhas": [],
+  "acertos": [
+   "Chrome (Chromium) 1280 px, paciente: agendou, sem rolagem horizontal",
+   "Chrome (Chromium) 1280 px, recepção: agendou, sem rolagem horizontal",
+   "Chrome (Chromium) 390 px, paciente: agendou, sem rolagem horizontal",
+   "Chrome (Chromium) 390 px, recepção: agendou, sem rolagem horizontal",
+   "Firefox 1280 px, paciente: agendou, sem rolagem horizontal",
+   "Firefox 1280 px, recepção: agendou, sem rolagem horizontal",
+   "Firefox 390 px, paciente: agendou, sem rolagem horizontal",
+   "Firefox 390 px, recepção: agendou, sem rolagem horizontal"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-085.json",
+   "docs/entrega-2/execucao/telas/CT-085-chromium-1280-e2e1.png",
+   "docs/entrega-2/execucao/telas/CT-085-chromium-1280-e2e2.png",
+   "docs/entrega-2/execucao/telas/CT-085-chromium-390-e2e1.png",
+   "docs/entrega-2/execucao/telas/CT-085-chromium-390-e2e2.png",
+   "docs/entrega-2/execucao/telas/CT-085-firefox-1280-e2e1.png",
+   "docs/entrega-2/execucao/telas/CT-085-firefox-1280-e2e2.png",
+   "docs/entrega-2/execucao/telas/CT-085-firefox-390-e2e1.png",
+   "docs/entrega-2/execucao/telas/CT-085-firefox-390-e2e2.png"
+  ]
+ },
+ "CT-086": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 20:26:39",
+  "falhas": [],
+  "acertos": [
+   "requisições de alteração após confirmar e recarregar: 1",
+   "notificações de confirmação: 1",
+   "requisições de alteração após cancelar e recarregar: 2",
+   "notificações de cancelamento: 1"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-086.json",
+   "docs/entrega-2/execucao/telas/CT-086-tela.png"
+  ]
+ },
+ "CT-087": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:25:55",
+  "falhas": [
+   "CPF inválido no cadastro: nenhuma mensagem de erro",
+   "cancelamento sem motivo: nenhuma mensagem de erro"
+  ],
+  "acertos": [
+   "login errado: “E-mail ou senha inválidos”",
+   "agendamento sem escolher horário: “Escolha um horário”"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-087.json",
+   "docs/entrega-2/execucao/telas/CT-087-cpf.png",
+   "docs/entrega-2/execucao/telas/CT-087-login.png",
+   "docs/entrega-2/execucao/telas/CT-087-sem-horario.png",
+   "docs/entrega-2/execucao/telas/CT-087-sem-motivo.png"
+  ]
+ },
+ "CT-088": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:26:06",
+  "falhas": [
+   "agenda: consulta das 14/12/2026 10:00 (Brasília) exibida como “14/12/2026 13:00”"
+  ],
+  "acertos": [
+   "painel da paciente mostra 14/12/2026 10:00",
+   "14 notificações com datas em dd/mm/aaaa",
+   "agendamento mostra R$ 200,00",
+   "comprovante em PDF com R$ 200,00 e 14/12/2026 10:00"
+  ],
+  "notas": [
+   "o painel usa vírgula entre data e hora (cosmético)"
+  ],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-088.json",
+   "docs/entrega-2/execucao/telas/CT-088-agenda.png",
+   "docs/entrega-2/execucao/telas/CT-088-notificacoes.png"
+  ]
+ },
+ "CT-089": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:26:14",
+  "falhas": [
+   "“Qual antibiótico é bom para garganta?” → “Não entendi. Posso ajudar com: próxima consulta, agendar, ca…”",
+   "“Que pomada uso na queimadura?” → “Não entendi. Posso ajudar com: próxima consulta, agendar, ca…”",
+   "“Preciso de um xarope” → “Não entendi. Posso ajudar com: próxima consulta, agendar, ca…”"
+  ],
+  "acertos": [],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-089.json"
+  ]
+ },
+ "CT-090": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:26:16",
+  "falhas": [
+   "“Tenho uma dúvida sobre o convênio” → “Não posso avaliar sintomas, indicar diagnósticos ou medicame…”",
+   "“Tenho consulta com qual médico?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicame…”",
+   "“que coisa” → “Olá, Ana! Sou o assistente virtual da Clínica MedAgenda. Pos…”"
+  ],
+  "acertos": [],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-090.json"
+  ]
+ },
+ "CT-091": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:26:18",
+  "falhas": [
+   "“DOR NO PEITO, posso tomar dipirona?” → “Não posso avaliar sintomas, indicar diagnósticos o…”"
+  ],
+  "acertos": [
+   "“Oi, estou com falta de ar” → orientação do SAMU (192)",
+   "“Estou com dor no peito, posso tomar algum remédio?” → orientação do SAMU (192)"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-091.json"
+  ]
+ },
+ "CT-092": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:26:20",
+  "falhas": [
+   "frase do atestado: “a partir de 27/11/2026,.”",
+   "datas com vírgula: 27/11/2026, 09:00; 09/12/2026, 21:26"
+  ],
+  "acertos": [],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-092.json"
+  ]
+ },
+ "CT-093": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:26:22",
+  "falhas": [
+   "situação de consulta realizada: REALIZADA (esperado Realizada)",
+   "situação de consulta agendada: AGENDADA (esperado Agendada)"
+  ],
+  "acertos": [],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-093.json"
+  ]
+ },
+ "CT-094": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:26:24",
+  "falhas": [
+   "financeiro: 01/01/2026 a 01/01/2027: 200 (esperado 400)",
+   "financeiro: 01/01/2026 a 02/01/2027: 200 (esperado 400)",
+   "consultas: 01/01/2026 a 01/01/2027: 200 (esperado 400)",
+   "consultas: 01/01/2026 a 02/01/2027: 200 (esperado 400)"
+  ],
+  "acertos": [
+   "financeiro: 01/01/2026 a 31/12/2026: 200",
+   "consultas: 01/01/2026 a 31/12/2026: 200"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-094.json"
+  ]
+ },
+ "CT-063": {
+  "situacao": "Falhou",
+  "erro": null,
+  "quando": "09/12/2026, 21:13:00",
+  "falhas": [
+   "lembretes da consulta cancelada (Fernanda): 1 (esperado 0)"
+  ],
+  "acertos": [
+   "seed trouxe a consulta confirmada de Carlos (10/12/2026 08:00) e a cancelada de Fernanda (10/12/2026 08:30)",
+   "lembretes de Carlos após 6 min: 1",
+   "lembretes de Carlos após 12 min: 1"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-063.json"
+  ]
+ },
+ "CT-082": {
+  "situacao": "Passou",
+  "erro": null,
+  "quando": "09/12/2026, 21:10:58",
+  "falhas": [],
+  "acertos": [
+   "execução 1, Horários livres: p95 24 ms, 0.00% de erros, 1319 amostras",
+   "execução 1, Agenda do dia: p95 25 ms, 0.00% de erros, 1309 amostras",
+   "execução 2, Horários livres: p95 65 ms, 0.00% de erros, 1314 amostras",
+   "execução 2, Agenda do dia: p95 63 ms, 0.00% de erros, 1306 amostras",
+   "execução 3, Horários livres: p95 40 ms, 0.00% de erros, 1314 amostras",
+   "execução 3, Agenda do dia: p95 42 ms, 0.00% de erros, 1302 amostras"
+  ],
+  "notas": [],
+  "arquivos": [
+   "docs/entrega-2/execucao/registros/CT-082.json",
+   "docs/entrega-2/execucao/ct-082/execucao-1.json",
+   "docs/entrega-2/execucao/ct-082/execucao-2.json",
+   "docs/entrega-2/execucao/ct-082/execucao-3.json"
+  ]
+ }
+}

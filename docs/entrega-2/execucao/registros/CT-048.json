@@ -1,0 +1,500 @@
+{
+ "id": "CT-048",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "finalizar sem prontuário: 422"
+  },
+  {
+   "passou": true,
+   "texto": "finalizar com prontuário sem diagnóstico: 422"
+  },
+  {
+   "passou": true,
+   "texto": "finalizar com diagnóstico: 200"
+  },
+  {
+   "passou": true,
+   "texto": "situação: REALIZADA"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Dr. Teste mxgr84l4158",
+    "email": "med.teste.mxgr84l4157@medagenda.dev",
+    "senha": "Medico@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 55555",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 0,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 1,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 6,
+      "inicio": "00:00",
+      "fim": "23:59"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Dr. Teste mxgr84l4158",
+    "email": "med.teste.mxgr84l4157@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 55555",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 15,
+    "agenda": [
+     {
+      "diaSemana": 0,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 1,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 2,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 3,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 4,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 5,
+      "inicio": "00:00",
+      "fim": "23:59"
+     },
+     {
+      "diaSemana": 6,
+      "inicio": "00:00",
+      "fim": "23:59"
+     }
+    ],
+    "_id": "6b19e2f73e0bbbe7b614e447",
+    "createdAt": "2026-12-09T23:23:35.052Z",
+    "updatedAt": "2026-12-09T23:23:35.052Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgr84r0159",
+    "cpf": "261.505.260-89",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgr84r0159",
+    "cpf": "261.505.260-89",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19e2f73e0bbbe7b614e449",
+    "createdAt": "2026-12-09T23:23:35.061Z",
+    "updatedAt": "2026-12-09T23:23:35.061Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/consultas",
+   "corpo": {
+    "pacienteId": "6b19e2f73e0bbbe7b614e449",
+    "medicoId": "6b19e2f73e0bbbe7b614e447",
+    "inicio": "2026-12-09T23:26:35.060Z"
+   },
+   "status": 201,
+   "resposta": {
+    "_id": "6b19e2f73e0bbbe7b614e450",
+    "paciente": {
+     "_id": "6b19e2f73e0bbbe7b614e449",
+     "nome": "Paciente Teste mxgr84r0159",
+     "cpf": "261.505.260-89",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e2f73e0bbbe7b614e447",
+     "nome": "Dr. Teste mxgr84l4158",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-09T23:26:35.060Z",
+    "fim": "2026-12-09T23:41:35.060Z",
+    "tipo": "PRIMEIRA",
+    "status": "AGENDADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19e2f62ce6c11f2c9a9a6f",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:23:35.178Z",
+    "updatedAt": "2026-12-09T23:23:35.178Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "sec",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450/confirmar",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e2f73e0bbbe7b614e450",
+    "paciente": {
+     "_id": "6b19e2f73e0bbbe7b614e449",
+     "nome": "Paciente Teste mxgr84r0159",
+     "cpf": "261.505.260-89",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e2f73e0bbbe7b614e447",
+     "nome": "Dr. Teste mxgr84l4158",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-09T23:26:35.060Z",
+    "fim": "2026-12-09T23:41:35.060Z",
+    "tipo": "PRIMEIRA",
+    "status": "CONFIRMADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19e2f62ce6c11f2c9a9a6f",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:23:35.178Z",
+    "updatedAt": "2026-12-09T23:23:35.206Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "med.teste.mxgr84l4157@medagenda.dev",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450/iniciar",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e2f73e0bbbe7b614e450",
+    "paciente": {
+     "_id": "6b19e2f73e0bbbe7b614e449",
+     "nome": "Paciente Teste mxgr84r0159",
+     "cpf": "261.505.260-89",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e2f73e0bbbe7b614e447",
+     "nome": "Dr. Teste mxgr84l4158",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-09T23:26:35.060Z",
+    "fim": "2026-12-09T23:41:35.060Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19e2f62ce6c11f2c9a9a6f",
+    "motivoCancelamento": "",
+    "prontuario": null,
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:23:35.178Z",
+    "updatedAt": "2026-12-09T23:23:35.343Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "med.teste.mxgr84l4157@medagenda.dev",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450/finalizar",
+   "status": 422,
+   "resposta": {
+    "erro": "Registre o prontuário com diagnóstico antes de finalizar"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "med.teste.mxgr84l4157@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450/prontuario",
+   "corpo": {
+    "queixa": "Dor de cabeça",
+    "conduta": "Observação"
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e2f73e0bbbe7b614e450",
+    "paciente": {
+     "_id": "6b19e2f73e0bbbe7b614e449",
+     "nome": "Paciente Teste mxgr84r0159",
+     "cpf": "261.505.260-89",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e2f73e0bbbe7b614e447",
+     "nome": "Dr. Teste mxgr84l4158",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-09T23:26:35.060Z",
+    "fim": "2026-12-09T23:41:35.060Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19e2f62ce6c11f2c9a9a6f",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça",
+     "anamnese": "",
+     "diagnostico": "",
+     "conduta": "Observação",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19e2f73e0bbbe7b614e447",
+     "registradoEm": "2026-12-09T23:23:35.368Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:23:35.178Z",
+    "updatedAt": "2026-12-09T23:23:35.369Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "med.teste.mxgr84l4157@medagenda.dev",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450/finalizar",
+   "status": 422,
+   "resposta": {
+    "erro": "Registre o prontuário com diagnóstico antes de finalizar"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "med.teste.mxgr84l4157@medagenda.dev",
+   "metodo": "PUT",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450/prontuario",
+   "corpo": {
+    "queixa": "Dor de cabeça",
+    "diagnostico": "Cefaleia tensional"
+   },
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e2f73e0bbbe7b614e450",
+    "paciente": {
+     "_id": "6b19e2f73e0bbbe7b614e449",
+     "nome": "Paciente Teste mxgr84r0159",
+     "cpf": "261.505.260-89",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e2f73e0bbbe7b614e447",
+     "nome": "Dr. Teste mxgr84l4158",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-09T23:26:35.060Z",
+    "fim": "2026-12-09T23:41:35.060Z",
+    "tipo": "PRIMEIRA",
+    "status": "EM_ATENDIMENTO",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19e2f62ce6c11f2c9a9a6f",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça",
+     "anamnese": "",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19e2f73e0bbbe7b614e447",
+     "registradoEm": "2026-12-09T23:23:35.391Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:23:35.178Z",
+    "updatedAt": "2026-12-09T23:23:35.392Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "med.teste.mxgr84l4157@medagenda.dev",
+   "metodo": "PATCH",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450/finalizar",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e2f73e0bbbe7b614e450",
+    "paciente": {
+     "_id": "6b19e2f73e0bbbe7b614e449",
+     "nome": "Paciente Teste mxgr84r0159",
+     "cpf": "261.505.260-89",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e2f73e0bbbe7b614e447",
+     "nome": "Dr. Teste mxgr84l4158",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-09T23:26:35.060Z",
+    "fim": "2026-12-09T23:41:35.060Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19e2f62ce6c11f2c9a9a6f",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça",
+     "anamnese": "",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19e2f73e0bbbe7b614e447",
+     "registradoEm": "2026-12-09T23:23:35.391Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:23:35.178Z",
+    "updatedAt": "2026-12-09T23:23:35.404Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:23:35",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19e2f73e0bbbe7b614e450",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e2f73e0bbbe7b614e450",
+    "paciente": {
+     "_id": "6b19e2f73e0bbbe7b614e449",
+     "nome": "Paciente Teste mxgr84r0159",
+     "cpf": "261.505.260-89",
+     "dataNascimento": "2000-01-01T00:00:00.000Z",
+     "telefone": "(83) 99999-0000",
+     "convenio": "Particular",
+     "alergias": ""
+    },
+    "medico": {
+     "_id": "6b19e2f73e0bbbe7b614e447",
+     "nome": "Dr. Teste mxgr84l4158",
+     "crm": "CRM/PB 55555",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-12-09T23:26:35.060Z",
+    "fim": "2026-12-09T23:41:35.060Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 100,
+    "convenio": "Particular",
+    "criadaPor": "6b19e2f62ce6c11f2c9a9a6f",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça",
+     "anamnese": "",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19e2f73e0bbbe7b614e447",
+     "registradoEm": "2026-12-09T23:23:35.391Z"
+    },
+    "lembreteEnviado": false,
+    "createdAt": "2026-12-09T23:23:35.178Z",
+    "updatedAt": "2026-12-09T23:23:35.404Z",
+    "__v": 0
+   }
+  }
+ ]
+}

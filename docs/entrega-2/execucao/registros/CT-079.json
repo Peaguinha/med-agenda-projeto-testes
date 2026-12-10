@@ -1,0 +1,1073 @@
+{
+ "id": "CT-079",
+ "verificacoes": [
+  {
+   "passou": false,
+   "texto": "secretária, detalhe da consulta (200): prontuário incluído na resposta"
+  },
+  {
+   "passou": true,
+   "texto": "secretária, listagem por paciente: sem prontuário"
+  },
+  {
+   "passou": true,
+   "texto": "Dr. Ricardo: 403"
+  },
+  {
+   "passou": true,
+   "texto": "paciente vê o próprio prontuário"
+  },
+  {
+   "passou": true,
+   "texto": "médica da consulta vê o prontuário"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19f1873625c09b4ea1e224",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19f1873625c09b4ea1e226",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1001\",\"email\":\"ana.souza@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-004512\",\"alergias\":\"Dipirona\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:43.976Z\",\"updatedAt\":\"2026-12-10T00:25:43.976Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19f1873625c09b4ea1e230\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1002\",\"email\":\"carlos.lima@email.dev\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:43.982Z\",\"updatedAt\":\"2026-12-10T00:25:43.982Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19f1873625c09b4ea1e234\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1003\",\"email\":\"fernanda.rocha@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-007733\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:43.987Z\",\"updatedAt\":\"2026-12-10T00:25:43.987Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19f1883625c09b4ea1e244\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1009\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-90311\",\"alergias\":\"\",\"observacoes\":\"Responsável: Marcos Ramos (pai)\",\"createdAt\":\"2026-12-10T00:25:44.004Z\",\"updatedAt\":\"2026-12-10T00:25:44.004Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19f1883625c09b4ea1e246\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1010\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-11002\",\"alergias\":\"Ácido acetilsalicílico\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:44.006Z\",\"updatedAt\":\"2026-12-10T00:25:44.006Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19f1873625c09b4ea1e23…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19f1873625c09b4ea1e224",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19f1873625c09b4ea1e226",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1001\",\"email\":\"ana.souza@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-004512\",\"alergias\":\"Dipirona\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:43.976Z\",\"updatedAt\":\"2026-12-10T00:25:43.976Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19f1873625c09b4ea1e230\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1002\",\"email\":\"carlos.lima@email.dev\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:43.982Z\",\"updatedAt\":\"2026-12-10T00:25:43.982Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19f1873625c09b4ea1e234\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1003\",\"email\":\"fernanda.rocha@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-007733\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:43.987Z\",\"updatedAt\":\"2026-12-10T00:25:43.987Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19f1883625c09b4ea1e244\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1009\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-90311\",\"alergias\":\"\",\"observacoes\":\"Responsável: Marcos Ramos (pai)\",\"createdAt\":\"2026-12-10T00:25:44.004Z\",\"updatedAt\":\"2026-12-10T00:25:44.004Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19f1883625c09b4ea1e246\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1010\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-11002\",\"alergias\":\"Ácido acetilsalicílico\",\"observacoes\":\"\",\"createdAt\":\"2026-12-10T00:25:44.006Z\",\"updatedAt\":\"2026-12-10T00:25:44.006Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19f1873625c09b4ea1e23…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?pacienteId=6b19f1873625c09b4ea1e22c&medicoId=6b19f1873625c09b4ea1e222",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19f1883625c09b4ea1e248\",\"paciente\":{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19f1873625c09b4ea1e222\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-12T12:30:00.000Z\",\"fim\":\"2026-10-12T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1873625c09b4ea1e228\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:44.125Z\",\"updatedAt\":\"2026-12-10T00:25:44.125Z\"},{\"_id\":\"6b19f1883625c09b4ea1e24a\",\"paciente\":{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19f1873625c09b4ea1e222\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-13T14:00:00.000Z\",\"fim\":\"2026-10-13T14:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1873625c09b4ea1e228\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:44.126Z\",\"updatedAt\":\"2026-12-10T00:25:44.126Z\"},{\"_id\":\"6b19f1883625c09b4ea1e26a\",\"paciente\":{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19f1873625c09b4ea1e222\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-22T12:00:00.000Z\",\"fim\":\"2026-10-22T12:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1873625c09b4…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e248",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e248",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-10-12T12:30:00.000Z",
+    "fim": "2026-10-12T13:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Febre e dor de garganta",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Faringite viral",
+     "conduta": "Sintomáticos e hidratação",
+     "prescricao": [
+      {
+       "medicamento": "Ibuprofeno 400 mg",
+       "posologia": "1 comprimido de 8/8 h por 3 dias, após as refeições"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-10-12T13:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.125Z",
+    "updatedAt": "2026-12-10T00:25:44.125Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e24a",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e24a",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-10-13T14:00:00.000Z",
+    "fim": "2026-10-13T14:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Tosse e coriza",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Resfriado comum",
+     "conduta": "Repouso, hidratação e lavagem nasal",
+     "prescricao": [
+      {
+       "medicamento": "Soro fisiológico 0,9%",
+       "posologia": "Lavagem nasal 3 vezes ao dia"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-10-13T14:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.126Z",
+    "updatedAt": "2026-12-10T00:25:44.126Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e26a",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e26a",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-10-22T12:00:00.000Z",
+    "fim": "2026-10-22T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Check-up anual",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Paciente hígido",
+     "conduta": "Exames laboratoriais de rotina",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-10-22T12:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.128Z",
+    "updatedAt": "2026-12-10T00:25:44.128Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e277",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e277",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-10-27T14:30:00.000Z",
+    "fim": "2026-10-27T15:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Check-up anual",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Paciente hígido",
+     "conduta": "Exames laboratoriais de rotina",
+     "prescricao": [],
+     "atestadoDias": 1,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-10-27T15:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.128Z",
+    "updatedAt": "2026-12-10T00:25:44.128Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e285",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e285",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-10-30T14:00:00.000Z",
+    "fim": "2026-10-30T14:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Febre e dor de garganta",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Faringite viral",
+     "conduta": "Sintomáticos e hidratação",
+     "prescricao": [
+      {
+       "medicamento": "Ibuprofeno 400 mg",
+       "posologia": "1 comprimido de 8/8 h por 3 dias, após as refeições"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-10-30T14:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.129Z",
+    "updatedAt": "2026-12-10T00:25:44.129Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e290",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e290",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-03T14:30:00.000Z",
+    "fim": "2026-11-03T15:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça há 3 dias",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "Analgésico, hidratação e orientação postural",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "1 comprimido de 8/8 h se dor, por até 3 dias"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-03T15:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.130Z",
+    "updatedAt": "2026-12-10T00:25:44.130Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e295",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e295",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-04T18:30:00.000Z",
+    "fim": "2026-11-04T19:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Check-up anual",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Paciente hígido",
+     "conduta": "Exames laboratoriais de rotina",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-04T19:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.130Z",
+    "updatedAt": "2026-12-10T00:25:44.130Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e29a",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e29a",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-05T19:00:00.000Z",
+    "fim": "2026-11-05T19:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Febre e dor de garganta",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Faringite viral",
+     "conduta": "Sintomáticos e hidratação",
+     "prescricao": [
+      {
+       "medicamento": "Ibuprofeno 400 mg",
+       "posologia": "1 comprimido de 8/8 h por 3 dias, após as refeições"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-05T19:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.131Z",
+    "updatedAt": "2026-12-10T00:25:44.131Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e29d",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e29d",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-06T19:30:00.000Z",
+    "fim": "2026-11-06T20:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça há 3 dias",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "Analgésico, hidratação e orientação postural",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "1 comprimido de 8/8 h se dor, por até 3 dias"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-06T20:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.131Z",
+    "updatedAt": "2026-12-10T00:25:44.131Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e2a5",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e2a5",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-10T14:30:00.000Z",
+    "fim": "2026-11-10T15:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Check-up anual",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Paciente hígido",
+     "conduta": "Exames laboratoriais de rotina",
+     "prescricao": [],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-10T15:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.131Z",
+    "updatedAt": "2026-12-10T00:25:44.131Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e2c9",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e2c9",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-24T17:30:00.000Z",
+    "fim": "2026-11-24T18:00:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça há 3 dias",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "Analgésico, hidratação e orientação postural",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "1 comprimido de 8/8 h se dor, por até 3 dias"
+      }
+     ],
+     "atestadoDias": 0,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-24T18:00:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.134Z",
+    "updatedAt": "2026-12-10T00:25:44.134Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e2f4",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e2f4",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-27T12:00:00.000Z",
+    "fim": "2026-11-27T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "Dor de cabeça frequente",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça há 3 dias",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "Analgésico, hidratação e orientação postural",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "1 comprimido de 8/8 h se dor, por até 3 dias"
+      }
+     ],
+     "atestadoDias": 2,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-27T12:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.136Z",
+    "updatedAt": "2026-12-10T00:25:44.136Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "sec",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e2f4",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e2f4",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-27T12:00:00.000Z",
+    "fim": "2026-11-27T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "Dor de cabeça frequente",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça há 3 dias",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "Analgésico, hidratação e orientação postural",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "1 comprimido de 8/8 h se dor, por até 3 dias"
+      }
+     ],
+     "atestadoDias": 2,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-27T12:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.136Z",
+    "updatedAt": "2026-12-10T00:25:44.136Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "sec",
+   "metodo": "GET",
+   "rota": "/consultas?pacienteId=6b19f1873625c09b4ea1e22c",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19f1883625c09b4ea1e248\",\"paciente\":{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19f1873625c09b4ea1e222\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-12T12:30:00.000Z\",\"fim\":\"2026-10-12T13:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1873625c09b4ea1e228\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:44.125Z\",\"updatedAt\":\"2026-12-10T00:25:44.125Z\"},{\"_id\":\"6b19f1883625c09b4ea1e24a\",\"paciente\":{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19f1873625c09b4ea1e222\",\"nome\":\"Dra. Helena Costa\",\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\"},\"inicio\":\"2026-10-13T14:00:00.000Z\",\"fim\":\"2026-10-13T14:30:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":200,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1873625c09b4ea1e228\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-10T00:25:44.126Z\",\"updatedAt\":\"2026-12-10T00:25:44.126Z\"},{\"_id\":\"6b19f1883625c09b4ea1e24d\",\"paciente\":{\"_id\":\"6b19f1873625c09b4ea1e22c\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"telefone\":\"(83) 99901-1001\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"Dipirona\"},\"medico\":{\"_id\":\"6b19f1873625c09b4ea1e224\",\"nome\":\"Dr. Ricardo Alves\",\"crm\":\"CRM/PB 20456\",\"especialidade\":\"Cardiologia\"},\"inicio\":\"2026-10-13T15:00:00.000Z\",\"fim\":\"2026-10-13T15:40:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":350,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19f1873625c09b4ea…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "ric",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e2f4",
+   "status": 403,
+   "resposta": {
+    "erro": "Consulta de outro paciente ou médico"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:44",
+   "perfil": "ana",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e2f4",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e2f4",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-27T12:00:00.000Z",
+    "fim": "2026-11-27T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "Dor de cabeça frequente",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça há 3 dias",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "Analgésico, hidratação e orientação postural",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "1 comprimido de 8/8 h se dor, por até 3 dias"
+      }
+     ],
+     "atestadoDias": 2,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-27T12:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.136Z",
+    "updatedAt": "2026-12-10T00:25:44.136Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:25:45",
+   "perfil": "hel",
+   "metodo": "GET",
+   "rota": "/consultas/6b19f1883625c09b4ea1e2f4",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19f1883625c09b4ea1e2f4",
+    "paciente": {
+     "_id": "6b19f1873625c09b4ea1e22c",
+     "nome": "Ana Beatriz Souza",
+     "cpf": "123.456.700-88",
+     "dataNascimento": "1990-03-14T15:00:00.000Z",
+     "telefone": "(83) 99901-1001",
+     "convenio": "Plano Saúde Vida",
+     "alergias": "Dipirona"
+    },
+    "medico": {
+     "_id": "6b19f1873625c09b4ea1e222",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral"
+    },
+    "inicio": "2026-11-27T12:00:00.000Z",
+    "fim": "2026-11-27T12:30:00.000Z",
+    "tipo": "PRIMEIRA",
+    "status": "REALIZADA",
+    "motivo": "Dor de cabeça frequente",
+    "valor": 200,
+    "convenio": "Plano Saúde Vida",
+    "criadaPor": "6b19f1873625c09b4ea1e228",
+    "motivoCancelamento": "",
+    "prontuario": {
+     "queixa": "Dor de cabeça há 3 dias",
+     "anamnese": "Paciente relata o quadro descrito, sem outras queixas. Nega comorbidades não registradas.",
+     "diagnostico": "Cefaleia tensional",
+     "conduta": "Analgésico, hidratação e orientação postural",
+     "prescricao": [
+      {
+       "medicamento": "Paracetamol 750 mg",
+       "posologia": "1 comprimido de 8/8 h se dor, por até 3 dias"
+      }
+     ],
+     "atestadoDias": 2,
+     "registradoPor": "6b19f1873625c09b4ea1e222",
+     "registradoEm": "2026-11-27T12:30:00.000Z"
+    },
+    "lembreteEnviado": true,
+    "__v": 0,
+    "createdAt": "2026-12-10T00:25:44.136Z",
+    "updatedAt": "2026-12-10T00:25:44.136Z"
+   }
+  }
+ ]
+}

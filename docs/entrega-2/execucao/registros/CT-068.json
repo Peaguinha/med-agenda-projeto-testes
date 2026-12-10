@@ -1,0 +1,157 @@
+{
+ "id": "CT-068",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "“Qual o horário de funcionamento?” → “A clínica funciona de segunda a sexta, das 7h às 19h. Os hor…”"
+  },
+  {
+   "passou": true,
+   "texto": "“Quais médicos atendem aqui?” → “Nossos médicos: Dr. Ricardo Alves (Cardiologia); Dra. Helena…”"
+  },
+  {
+   "passou": true,
+   "texto": "“Vocês atendem convênio?” → “Atendemos particular e os convênios cadastrados na recepção.…”"
+  },
+  {
+   "passou": true,
+   "texto": "“Como pego minha receita?” → “Depois da consulta, receita, atestado e comprovante ficam di…”"
+  },
+  {
+   "passou": true,
+   "texto": "mensagem vazia: 400"
+  },
+  {
+   "passou": true,
+   "texto": "500 caracteres: 201"
+  },
+  {
+   "passou": true,
+   "texto": "501 caracteres: 400"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:25:03",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Qual o horário de funcionamento?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e34e154b75c142beeaf4",
+    "autor": "ASSISTENTE",
+    "texto": "A clínica funciona de segunda a sexta, das 7h às 19h. Os horários de cada médico aparecem na tela de agendamento.",
+    "_id": "6b19e34f3e0bbbe7b614e7f9",
+    "createdAt": "2026-12-09T23:25:03.394Z",
+    "updatedAt": "2026-12-09T23:25:03.394Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:25:03",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Quais médicos atendem aqui?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e34e154b75c142beeaf4",
+    "autor": "ASSISTENTE",
+    "texto": "Nossos médicos: Dr. Ricardo Alves (Cardiologia); Dra. Helena Costa (Clínica Geral); Dra. Marina Duarte (Pediatria).",
+    "_id": "6b19e34f3e0bbbe7b614e7fe",
+    "createdAt": "2026-12-09T23:25:03.405Z",
+    "updatedAt": "2026-12-09T23:25:03.405Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:25:03",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Vocês atendem convênio?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e34e154b75c142beeaf4",
+    "autor": "ASSISTENTE",
+    "texto": "Atendemos particular e os convênios cadastrados na recepção. O valor da consulta particular aparece ao escolher o médico. Retornos em até 30 dias são gratuitos.",
+    "_id": "6b19e34f3e0bbbe7b614e802",
+    "createdAt": "2026-12-09T23:25:03.413Z",
+    "updatedAt": "2026-12-09T23:25:03.413Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:25:03",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Como pego minha receita?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e34e154b75c142beeaf4",
+    "autor": "ASSISTENTE",
+    "texto": "Depois da consulta, receita, atestado e comprovante ficam disponíveis em Minhas consultas, no botão de cada documento, em PDF.",
+    "_id": "6b19e34f3e0bbbe7b614e806",
+    "createdAt": "2026-12-09T23:25:03.423Z",
+    "updatedAt": "2026-12-09T23:25:03.423Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:25:03",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": ""
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Escreva uma mensagem"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:25:03",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e34e154b75c142beeaf4",
+    "autor": "ASSISTENTE",
+    "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+    "_id": "6b19e34f3e0bbbe7b614e80a",
+    "createdAt": "2026-12-09T23:25:03.437Z",
+    "updatedAt": "2026-12-09T23:25:03.437Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:25:03",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Mensagem com no máximo 500 caracteres"
+   }
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "id": "CT-009",
+ "verificacoes": [
+  {
+   "passou": false,
+   "texto": "sec criando PACIENTE: 201 (esperado 403)"
+  },
+  {
+   "passou": true,
+   "texto": "16 combinações executadas"
+  }
+ ],
+ "notas": [
+  "adm: MEDICO 201, SECRETARIA 201, PACIENTE 201, ADMIN 400",
+  "sec: MEDICO 403, SECRETARIA 403, PACIENTE 201 (esperado 403), ADMIN 403",
+  "hel: MEDICO 403, SECRETARIA 403, PACIENTE 403, ADMIN 403",
+  "ana: MEDICO 403, SECRETARIA 403, PACIENTE 403, ADMIN 403"
+ ],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:11:33",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxtft1@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 54321",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxtft1@medagenda.dev",
+    "perfil": "MEDICO",
+    "telefone": "",
+    "ativo": true,
+    "crm": "CRM/PB 54321",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ],
+    "_id": "6b19ee353e0bbbe7b615762d",
+    "createdAt": "2026-12-10T00:11:33.564Z",
+    "updatedAt": "2026-12-10T00:11:33.564Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:33",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxtu02@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "SECRETARIA"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxtu02@medagenda.dev",
+    "perfil": "SECRETARIA",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "_id": "6b19ee353e0bbbe7b6157630",
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:33.823Z",
+    "updatedAt": "2026-12-10T00:11:33.823Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:33",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsxu123",
+    "cpf": "249.383.104-73",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsxu123",
+    "cpf": "249.383.104-73",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee353e0bbbe7b6157632",
+    "createdAt": "2026-12-10T00:11:33.842Z",
+    "updatedAt": "2026-12-10T00:11:33.842Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxu1k5@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "PACIENTE",
+    "pacienteId": "6b19ee353e0bbbe7b6157632"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxu1k5@medagenda.dev",
+    "perfil": "PACIENTE",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "paciente": "6b19ee353e0bbbe7b6157632",
+    "_id": "6b19ee363e0bbbe7b6157637",
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:34.059Z",
+    "updatedAt": "2026-12-10T00:11:34.059Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxu7l6@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "ADMIN"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "perfil: MEDICO, SECRETARIA ou PACIENTE"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxu7w7@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 54321",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxufn8@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "SECRETARIA"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsxufv9",
+    "cpf": "249.436.310-10",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsxufv9",
+    "cpf": "249.436.310-10",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee363e0bbbe7b615763a",
+    "createdAt": "2026-12-10T00:11:34.370Z",
+    "updatedAt": "2026-12-10T00:11:34.370Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxug811@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "PACIENTE",
+    "pacienteId": "6b19ee363e0bbbe7b615763a"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxug811@medagenda.dev",
+    "perfil": "PACIENTE",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "paciente": "6b19ee363e0bbbe7b615763a",
+    "_id": "6b19ee363e0bbbe7b615763f",
+    "agenda": [],
+    "createdAt": "2026-12-10T00:11:34.603Z",
+    "updatedAt": "2026-12-10T00:11:34.603Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxun412@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "ADMIN"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "hel",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxund13@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 54321",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "hel",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxusx14@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "SECRETARIA"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsxut615",
+    "cpf": "249.484.316-21",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsxut615",
+    "cpf": "249.484.316-21",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee363e0bbbe7b6157642",
+    "createdAt": "2026-12-10T00:11:34.850Z",
+    "updatedAt": "2026-12-10T00:11:34.850Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "hel",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxutk17@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "PACIENTE",
+    "pacienteId": "6b19ee363e0bbbe7b6157642"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:34",
+   "perfil": "hel",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxutu18@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "ADMIN"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:35",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxuu519@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "MEDICO",
+    "crm": "CRM/PB 54321",
+    "especialidade": "Clínica Geral",
+    "valorConsulta": 100,
+    "duracaoConsulta": 30,
+    "agenda": [
+     {
+      "diaSemana": 1,
+      "inicio": "08:00",
+      "fim": "12:00"
+     }
+    ]
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:35",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxuzb20@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "SECRETARIA"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:35",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsxuzj21",
+    "cpf": "249.507.122-84",
+    "dataNascimento": "2000-01-01",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsxuzj21",
+    "cpf": "249.507.122-84",
+    "dataNascimento": "2000-01-01T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee373e0bbbe7b6157645",
+    "createdAt": "2026-12-10T00:11:35.078Z",
+    "updatedAt": "2026-12-10T00:11:35.078Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:35",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxuzu23@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "PACIENTE",
+    "pacienteId": "6b19ee373e0bbbe7b6157645"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:35",
+   "perfil": "ana",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Conta Teste",
+    "email": "c.mxgsxv0424@medagenda.dev",
+    "senha": "Senha@2026",
+    "perfil": "ADMIN"
+   },
+   "status": 403,
+   "resposta": {
+    "erro": "Apenas o administrador pode criar contas"
+   }
+  }
+ ]
+}

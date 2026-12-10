@@ -1,0 +1,226 @@
+{
+ "id": "CT-078",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "lista com 2 paciente(s), todos atendidos pela Dra. Marina: Helena Vitória Ramos, Miguel Duarte Neves"
+  },
+  {
+   "passou": true,
+   "texto": "ficha de Miguel: 200"
+  },
+  {
+   "passou": true,
+   "texto": "ficha de Roberto: 403"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:25:56",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/medicos",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e383baab236da6aec945",
+     "nome": "Dr. Ricardo Alves",
+     "crm": "CRM/PB 20456",
+     "especialidade": "Cardiologia",
+     "valorConsulta": 350,
+     "duracaoConsulta": 40,
+     "agenda": [
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "17:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "17:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e383baab236da6aec943",
+     "nome": "Dra. Helena Costa",
+     "crm": "CRM/PB 10234",
+     "especialidade": "Clínica Geral",
+     "valorConsulta": 200,
+     "duracaoConsulta": 30,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 1,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 2,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 4,
+       "inicio": "14:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "08:00",
+       "fim": "12:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "14:00",
+       "fim": "18:00"
+      }
+     ]
+    },
+    {
+     "_id": "6b19e383baab236da6aec947",
+     "nome": "Dra. Marina Duarte",
+     "crm": "CRM/PB 30789",
+     "especialidade": "Pediatria",
+     "valorConsulta": 250,
+     "duracaoConsulta": 20,
+     "agenda": [
+      {
+       "diaSemana": 1,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 3,
+       "inicio": "13:00",
+       "fim": "18:00"
+      },
+      {
+       "diaSemana": 5,
+       "inicio": "13:00",
+       "fim": "18:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 20:25:56",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e383baab236da6aec94d\",\"nome\":\"Ana Beatriz Souza\",\"cpf\":\"123.456.700-88\",\"dataNascimento\":\"1990-03-14T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1001\",\"email\":\"ana.souza@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-004512\",\"alergias\":\"Dipirona\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:25:55.693Z\",\"updatedAt\":\"2026-12-09T23:25:55.693Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e383baab236da6aec951\",\"nome\":\"Carlos Eduardo Lima\",\"cpf\":\"123.457.817-42\",\"dataNascimento\":\"1978-11-02T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1002\",\"email\":\"carlos.lima@email.dev\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:25:55.700Z\",\"updatedAt\":\"2026-12-09T23:25:55.700Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e383baab236da6aec955\",\"nome\":\"Fernanda Rocha Alves\",\"cpf\":\"123.458.934-60\",\"dataNascimento\":\"1985-07-21T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1003\",\"email\":\"fernanda.rocha@email.dev\",\"convenio\":\"Plano Saúde Vida\",\"carteirinha\":\"PSV-007733\",\"alergias\":\"\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:25:55.704Z\",\"updatedAt\":\"2026-12-09T23:25:55.704Z\",\"__v\":0,\"temConta\":true},{\"_id\":\"6b19e383baab236da6aec965\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"sexo\":\"F\",\"telefone\":\"(83) 99901-1009\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-90311\",\"alergias\":\"\",\"observacoes\":\"Responsável: Marcos Ramos (pai)\",\"createdAt\":\"2026-12-09T23:25:55.731Z\",\"updatedAt\":\"2026-12-09T23:25:55.731Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e383baab236da6aec967\",\"nome\":\"José Antônio Pereira\",\"cpf\":\"123.466.753-34\",\"dataNascimento\":\"1948-06-25T15:00:00.000Z\",\"sexo\":\"M\",\"telefone\":\"(83) 99901-1010\",\"email\":\"\",\"convenio\":\"Bem Estar Saúde\",\"carteirinha\":\"BES-11002\",\"alergias\":\"Ácido acetilsalicílico\",\"observacoes\":\"\",\"createdAt\":\"2026-12-09T23:25:55.733Z\",\"updatedAt\":\"2026-12-09T23:25:55.733Z\",\"__v\":0,\"temConta\":false},{\"_id\":\"6b19e383baab236da6aec95…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:25:56",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/consultas?medicoId=6b19e383baab236da6aec947",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19e383baab236da6aec96a\",\"paciente\":{\"_id\":\"6b19e383baab236da6aec965\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"telefone\":\"(83) 99901-1009\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e383baab236da6aec947\",\"nome\":\"Dra. Marina Duarte\",\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-12T16:40:00.000Z\",\"fim\":\"2026-10-12T17:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19e383baab236da6aec949\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-09T23:25:55.885Z\",\"updatedAt\":\"2026-12-09T23:25:55.885Z\"},{\"_id\":\"6b19e383baab236da6aec971\",\"paciente\":{\"_id\":\"6b19e383baab236da6aec95d\",\"nome\":\"Miguel Duarte Neves\",\"cpf\":\"123.461.168-66\",\"dataNascimento\":\"2019-05-09T15:00:00.000Z\",\"telefone\":\"(83) 99901-1005\",\"convenio\":\"Plano Saúde Vida\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e383baab236da6aec947\",\"nome\":\"Dra. Marina Duarte\",\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-14T18:40:00.000Z\",\"fim\":\"2026-10-14T19:00:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"REALIZADA\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Plano Saúde Vida\",\"criadaPor\":\"6b19e383baab236da6aec949\",\"motivoCancelamento\":\"\",\"lembreteEnviado\":true,\"__v\":0,\"createdAt\":\"2026-12-09T23:25:55.885Z\",\"updatedAt\":\"2026-12-09T23:25:55.885Z\"},{\"_id\":\"6b19e383baab236da6aec972\",\"paciente\":{\"_id\":\"6b19e383baab236da6aec965\",\"nome\":\"Helena Vitória Ramos\",\"cpf\":\"123.465.636-17\",\"dataNascimento\":\"2021-08-01T15:00:00.000Z\",\"telefone\":\"(83) 99901-1009\",\"convenio\":\"Bem Estar Saúde\",\"alergias\":\"\"},\"medico\":{\"_id\":\"6b19e383baab236da6aec947\",\"nome\":\"Dra. Marina Duarte\",\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\"},\"inicio\":\"2026-10-14T19:00:00.000Z\",\"fim\":\"2026-10-14T19:20:00.000Z\",\"tipo\":\"PRIMEIRA\",\"status\":\"FALTOU\",\"motivo\":\"\",\"valor\":250,\"convenio\":\"Bem Estar Saúde\",\"criadaPor\":\"6b19e383baab236da6aec949\",\"motivoCancelamento\":\"\",\"l…(cortado)"
+  },
+  {
+   "quando": "09/12/2026, 20:25:56",
+   "perfil": "mar",
+   "metodo": "GET",
+   "rota": "/pacientes",
+   "status": 200,
+   "resposta": [
+    {
+     "_id": "6b19e383baab236da6aec965",
+     "nome": "Helena Vitória Ramos",
+     "cpf": "123.465.636-17",
+     "dataNascimento": "2021-08-01T15:00:00.000Z",
+     "sexo": "F",
+     "telefone": "(83) 99901-1009",
+     "email": "",
+     "convenio": "Bem Estar Saúde",
+     "carteirinha": "BES-90311",
+     "alergias": "",
+     "observacoes": "Responsável: Marcos Ramos (pai)",
+     "createdAt": "2026-12-09T23:25:55.731Z",
+     "updatedAt": "2026-12-09T23:25:55.731Z",
+     "__v": 0,
+     "temConta": false
+    },
+    {
+     "_id": "6b19e383baab236da6aec95d",
+     "nome": "Miguel Duarte Neves",
+     "cpf": "123.461.168-66",
+     "dataNascimento": "2019-05-09T15:00:00.000Z",
+     "sexo": "M",
+     "telefone": "(83) 99901-1005",
+     "email": "",
+     "convenio": "Plano Saúde Vida",
+     "carteirinha": "PSV-010020",
+     "alergias": "",
+     "observacoes": "Responsável: Carla Neves (mãe)",
+     "createdAt": "2026-12-09T23:25:55.721Z",
+     "updatedAt": "2026-12-09T23:25:55.721Z",
+     "__v": 0,
+     "temConta": false
+    }
+   ]
+  },
+  {
+   "quando": "09/12/2026, 20:25:56",
+   "perfil": "mar",
+   "metodo": "GET",
+   "rota": "/pacientes/6b19e383baab236da6aec95d",
+   "status": 200,
+   "resposta": {
+    "_id": "6b19e383baab236da6aec95d",
+    "nome": "Miguel Duarte Neves",
+    "cpf": "123.461.168-66",
+    "dataNascimento": "2019-05-09T15:00:00.000Z",
+    "sexo": "M",
+    "telefone": "(83) 99901-1005",
+    "email": "",
+    "convenio": "Plano Saúde Vida",
+    "carteirinha": "PSV-010020",
+    "alergias": "",
+    "observacoes": "Responsável: Carla Neves (mãe)",
+    "createdAt": "2026-12-09T23:25:55.721Z",
+    "updatedAt": "2026-12-09T23:25:55.721Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:25:56",
+   "perfil": "mar",
+   "metodo": "GET",
+   "rota": "/pacientes/6b19e383baab236da6aec95f",
+   "status": 403,
+   "resposta": {
+    "erro": "Paciente sem consultas com você"
+   }
+  }
+ ]
+}

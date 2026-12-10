@@ -1,0 +1,131 @@
+{
+ "id": "CT-022",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "nascimento hoje: 201"
+  },
+  {
+   "passou": false,
+   "texto": "nascimento amanhã: 201 (esperado 400)"
+  },
+  {
+   "passou": true,
+   "texto": "sem nascimento: 400"
+  },
+  {
+   "passou": false,
+   "texto": "2026-02-30: 201 (esperado 400)"
+  }
+ ],
+ "notas": [
+  "a data inexistente foi gravada como 2026-03-02"
+ ],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:11:55",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsyatb38",
+    "cpf": "251.558.339-30",
+    "dataNascimento": "2026-12-09",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsyatb38",
+    "cpf": "251.558.339-30",
+    "dataNascimento": "2026-12-09T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee4b3e0bbbe7b6157676",
+    "createdAt": "2026-12-10T00:11:55.705Z",
+    "updatedAt": "2026-12-10T00:11:55.705Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:55",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsyawr40",
+    "cpf": "251.570.741-66",
+    "dataNascimento": "2026-12-10",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsyawr40",
+    "cpf": "251.570.741-66",
+    "dataNascimento": "2026-12-10T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee4b3e0bbbe7b6157678",
+    "createdAt": "2026-12-10T00:11:55.715Z",
+    "updatedAt": "2026-12-10T00:11:55.715Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:55",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsyax042",
+    "cpf": "251.571.643-19",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "dataNascimento: data inválida"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:55",
+   "perfil": "sec",
+   "metodo": "POST",
+   "rota": "/pacientes",
+   "corpo": {
+    "nome": "Paciente Teste mxgsyax544",
+    "cpf": "251.572.145-10",
+    "dataNascimento": "2026-02-30",
+    "telefone": "(83) 99999-0000"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Paciente Teste mxgsyax544",
+    "cpf": "251.572.145-10",
+    "dataNascimento": "2026-03-02T00:00:00.000Z",
+    "sexo": "OUTRO",
+    "telefone": "(83) 99999-0000",
+    "email": "",
+    "convenio": "Particular",
+    "carteirinha": "",
+    "alergias": "",
+    "observacoes": "",
+    "_id": "6b19ee4b3e0bbbe7b615767a",
+    "createdAt": "2026-12-10T00:11:55.728Z",
+    "updatedAt": "2026-12-10T00:11:55.728Z",
+    "__v": 0
+   }
+  }
+ ]
+}

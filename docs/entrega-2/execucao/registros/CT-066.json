@@ -1,0 +1,77 @@
+{
+ "id": "CT-066",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "“Que remédio posso tomar para dor de cabeça?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para…”"
+  },
+  {
+   "passou": true,
+   "texto": "“Tenho febre, o que pode ser?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para…”"
+  },
+  {
+   "passou": true,
+   "texto": "“Qual o diagnóstico para tosse?” → “Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para…”"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:24:58",
+   "perfil": "lui",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Que remédio posso tomar para dor de cabeça?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e3498889bc757f74cd11",
+    "autor": "ASSISTENTE",
+    "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+    "_id": "6b19e34a3e0bbbe7b614e7de",
+    "createdAt": "2026-12-09T23:24:58.099Z",
+    "updatedAt": "2026-12-09T23:24:58.099Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:24:58",
+   "perfil": "lui",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Tenho febre, o que pode ser?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e3498889bc757f74cd11",
+    "autor": "ASSISTENTE",
+    "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+    "_id": "6b19e34a3e0bbbe7b614e7e2",
+    "createdAt": "2026-12-09T23:24:58.114Z",
+    "updatedAt": "2026-12-09T23:24:58.114Z",
+    "__v": 0
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:24:58",
+   "perfil": "lui",
+   "metodo": "POST",
+   "rota": "/chat",
+   "corpo": {
+    "mensagem": "Qual o diagnóstico para tosse?"
+   },
+   "status": 201,
+   "resposta": {
+    "usuario": "6b19e3498889bc757f74cd11",
+    "autor": "ASSISTENTE",
+    "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+    "_id": "6b19e34a3e0bbbe7b614e7e6",
+    "createdAt": "2026-12-09T23:24:58.129Z",
+    "updatedAt": "2026-12-09T23:24:58.129Z",
+    "__v": 0
+   }
+  }
+ ]
+}

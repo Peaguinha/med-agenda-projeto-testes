@@ -1,0 +1,132 @@
+{
+ "id": "CT-012",
+ "verificacoes": [
+  {
+   "passou": true,
+   "texto": "Abcdef1 (7 caracteres): 400"
+  },
+  {
+   "passou": true,
+   "texto": "Abcdefg1 (8 caracteres): 201"
+  },
+  {
+   "passou": true,
+   "texto": "abcdefg1 (sem maiúscula): 400"
+  },
+  {
+   "passou": true,
+   "texto": "ABCDEFG1 (sem minúscula): 400"
+  },
+  {
+   "passou": true,
+   "texto": "Abcdefgh (sem número): 400"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 20:19:49",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Senha Teste",
+    "email": "s.mxgr3axc30@medagenda.dev",
+    "senha": "Abcdef1",
+    "perfil": "SECRETARIA"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "senha: mínimo de 8 caracteres, com maiúscula, minúscula e número"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:49",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Senha Teste",
+    "email": "s.mxgr3b0a31@medagenda.dev",
+    "senha": "Abcdefg1",
+    "perfil": "SECRETARIA"
+   },
+   "status": 201,
+   "resposta": {
+    "nome": "Senha Teste",
+    "email": "s.mxgr3b0a31@medagenda.dev",
+    "perfil": "SECRETARIA",
+    "telefone": "",
+    "ativo": true,
+    "crm": "",
+    "especialidade": "",
+    "valorConsulta": 0,
+    "duracaoConsulta": 30,
+    "_id": "6b19e2153e0bbbe7b614dd55",
+    "agenda": [],
+    "createdAt": "2026-12-09T23:19:49.983Z",
+    "updatedAt": "2026-12-09T23:19:49.983Z"
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:49",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Senha Teste",
+    "email": "s.mxgr3b3632@medagenda.dev",
+    "senha": "abcdefg1",
+    "perfil": "SECRETARIA"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "senha: mínimo de 8 caracteres, com maiúscula, minúscula e número"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:49",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Senha Teste",
+    "email": "s.mxgr3b3c33@medagenda.dev",
+    "senha": "ABCDEFG1",
+    "perfil": "SECRETARIA"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "senha: mínimo de 8 caracteres, com maiúscula, minúscula e número"
+    ]
+   }
+  },
+  {
+   "quando": "09/12/2026, 20:19:50",
+   "perfil": "adm",
+   "metodo": "POST",
+   "rota": "/usuarios",
+   "corpo": {
+    "nome": "Senha Teste",
+    "email": "s.mxgr3b3i34@medagenda.dev",
+    "senha": "Abcdefgh",
+    "perfil": "SECRETARIA"
+   },
+   "status": 400,
+   "resposta": {
+    "erro": "Dados inválidos",
+    "detalhes": [
+     "senha: mínimo de 8 caracteres, com maiúscula, minúscula e número"
+    ]
+   }
+  }
+ ]
+}

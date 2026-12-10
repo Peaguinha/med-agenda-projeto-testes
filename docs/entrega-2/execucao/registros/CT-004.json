@@ -1,0 +1,57 @@
+{
+ "id": "CT-004",
+ "verificacoes": [
+  {
+   "passou": false,
+   "texto": "tela com a conta desativada: 200, entra no sistema (Olá, Pedro)"
+  },
+  {
+   "passou": false,
+   "texto": "API (token emitido): 200 (esperado 401 ou 403)"
+  },
+  {
+   "passou": true,
+   "texto": "conta continua desativada (ativo): false"
+  }
+ ],
+ "notas": [],
+ "requisicoes": [
+  {
+   "quando": "09/12/2026, 21:11:28",
+   "perfil": "anônimo",
+   "metodo": "POST",
+   "rota": "/auth/login",
+   "corpo": {
+    "email": "pedro.santos@medagenda.dev",
+    "senha": "Secretaria@2026"
+   },
+   "status": 200,
+   "resposta": {
+    "token": "(token omitido)",
+    "usuario": {
+     "_id": "6b19ee2b7b5c0c8a51488670",
+     "nome": "Pedro Santos",
+     "email": "pedro.santos@medagenda.dev",
+     "perfil": "SECRETARIA",
+     "telefone": "(83) 98822-3002",
+     "ativo": false,
+     "crm": "",
+     "especialidade": "",
+     "valorConsulta": 0,
+     "duracaoConsulta": 30,
+     "agenda": [],
+     "createdAt": "2026-12-10T00:11:23.757Z",
+     "updatedAt": "2026-12-10T00:11:23.757Z"
+    }
+   }
+  },
+  {
+   "quando": "09/12/2026, 21:11:28",
+   "perfil": "adm",
+   "metodo": "GET",
+   "rota": "/usuarios",
+   "status": 200,
+   "resposta": "[{\"_id\":\"6b19ee2b7b5c0c8a51488666\",\"nome\":\"Administrador do Sistema\",\"email\":\"admin@medagenda.dev\",\"perfil\":\"ADMIN\",\"telefone\":\"(83) 3333-0000\",\"ativo\":true,\"crm\":\"\",\"especialidade\":\"\",\"valorConsulta\":0,\"duracaoConsulta\":30,\"agenda\":[],\"createdAt\":\"2026-12-10T00:11:23.254Z\",\"updatedAt\":\"2026-12-10T00:11:23.254Z\"},{\"_id\":\"6b19ee2b7b5c0c8a5148866a\",\"nome\":\"Dr. Ricardo Alves\",\"email\":\"ricardo.alves@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2002\",\"ativo\":true,\"crm\":\"CRM/PB 20456\",\"especialidade\":\"Cardiologia\",\"valorConsulta\":350,\"duracaoConsulta\":40,\"agenda\":[{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"17:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"17:00\"}],\"createdAt\":\"2026-12-10T00:11:23.479Z\",\"updatedAt\":\"2026-12-10T00:11:23.479Z\"},{\"_id\":\"6b19ee2b7b5c0c8a51488668\",\"nome\":\"Dra. Helena Costa\",\"email\":\"helena.costa@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2001\",\"ativo\":true,\"crm\":\"CRM/PB 10234\",\"especialidade\":\"Clínica Geral\",\"valorConsulta\":200,\"duracaoConsulta\":30,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":1,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":2,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":2,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":3,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":3,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":4,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":4,\"inicio\":\"14:00\",\"fim\":\"18:00\"},{\"diaSemana\":5,\"inicio\":\"08:00\",\"fim\":\"12:00\"},{\"diaSemana\":5,\"inicio\":\"14:00\",\"fim\":\"18:00\"}],\"createdAt\":\"2026-12-10T00:11:23.467Z\",\"updatedAt\":\"2026-12-10T00:11:23.467Z\"},{\"_id\":\"6b19ee2b7b5c0c8a5148866c\",\"nome\":\"Dra. Marina Duarte\",\"email\":\"marina.duarte@medagenda.dev\",\"perfil\":\"MEDICO\",\"telefone\":\"(83) 98811-2003\",\"ativo\":true,\"crm\":\"CRM/PB 30789\",\"especialidade\":\"Pediatria\",\"valorConsulta\":250,\"duracaoConsulta\":20,\"agenda\":[{\"diaSemana\":1,\"inicio\":\"13:00\",\"fim\":\"18:00\"},{\"diaSemana\":3,\"inicio\":\"13:00\",\"fim\":\"18:00\"},{\"diaSemana\":5,\"inicio\":\"13:00\",\"fim\":\"18:00\"}],\"createdAt\":\"2026-12-10T00:11:23.494…(cortado)"
+  }
+ ]
+}
